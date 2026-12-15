@@ -1,202 +1,208 @@
 [
   {
     "repo": "kajisho5/ffmpeg-skill",
-    "status": "todo",
+    "status": "added",
     "source": "AI Fire research, 2026-12-15"
   },
   {
     "repo": "louisedesadeleer/clipify",
-    "status": "todo",
+    "status": "added",
     "source": "AI Fire research, 2026-12-15"
   },
   {
     "repo": "Melvynx/video-agent-skills",
-    "status": "todo",
+    "status": "added",
     "source": "AI Fire research, 2026-12-15"
   },
   {
     "repo": "0xsline/OpenChatCut",
-    "status": "todo",
+    "status": "added",
     "source": "AI Fire research, 2026-12-15"
   },
   {
     "repo": "heygen-com/hyperframes",
-    "status": "todo",
+    "status": "added",
     "source": "AI Fire research, 2026-12-15"
   },
   {
     "repo": "Vibha-Ramprakash/claude-video-effects",
-    "status": "todo",
+    "status": "added",
     "source": "AI Fire research, 2026-12-15"
   },
   {
     "repo": "digitalsamba/claude-code-video-toolkit",
-    "status": "todo",
+    "status": "added",
     "source": "AI Fire research, 2026-12-15"
   },
   {
     "repo": "FireRedTeam/FireRed-OpenStoryline",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Editing in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "Agentchengfeng/chengfeng-videocut-skills",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Editing in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "JimLiu/baocut",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Editing in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "Barty-Bart/motion-graphics",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Editing in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "pireel/pireel",
-    "status": "todo",
-    "source": "Listed under Editing in zhuyansen/awesome-claude-video-skills"
+    "status": "rejected",
+    "source": "Listed under Editing in zhuyansen/awesome-claude-video-skills",
+    "reason": "no agent angle in this repo: it is an embeddable editor component; the MCP connector (pireel/pireel-agent) drives the hosted pireel.com service, not this code"
   },
   {
     "repo": "kurbaitaev/ghost-editor",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Editing in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "hetpatel-11/Adobe_Premiere_Pro_MCP",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Editing in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "cartesiancs/cartcut",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Editing in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "zenstory-ai/video-recap-skills",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Editing in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "Jaycheng1103/chatgpt-video-editing-skills",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Editing in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "leancoderkavy/premiere-pro-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Editing in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "YeJe-cpu/SeeCut",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Editing in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "sakuraoxo-clio/weiyu-vibevideo-skills",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Editing in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "hassancs91/claude-youtube-editor",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Editing in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "erduo1998-cell/erduo-broll-loop-engineering",
-    "status": "todo",
-    "source": "Listed under Editing in zhuyansen/awesome-claude-video-skills"
+    "status": "rejected",
+    "source": "Listed under Editing in zhuyansen/awesome-claude-video-skills",
+    "reason": "generation only, builds motion-graphic B-roll from an SRT with no source footage edited; README also says the project is no longer maintained"
   },
   {
     "repo": "mrpaidsocial/mrpaidsocial-video-editor-agent",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Editing in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "Cassette-Editor/oh-my-cassette",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Editing in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "znyupup/ai-video-editing-skill",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Editing in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "Xiangyu-CAS/rea-capcut",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Editing in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "0xpratzyy/subtle",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Editing in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "alisadiq-ai/favstash-ai-video-editing-skills",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Editing in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "artemnovitckii/claude-editing-skills",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Editing in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "ayushozha/AdobePremiereProMCP",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Editing in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "naive-kun/naive-video-skill",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Editing in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "RoverEva/eva-video-style",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Editing in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "louisedesadeleer/cut-video",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Editing in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "Monet-AI-Editor/Monet",
-    "status": "todo",
-    "source": "Listed under Editing in zhuyansen/awesome-claude-video-skills"
+    "status": "rejected",
+    "source": "Listed under Editing in zhuyansen/awesome-claude-video-skills",
+    "reason": "archived"
   },
   {
     "repo": "JUNKDOGE-JOE/after-effects-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Editing in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "naomimetzger/cookbook",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Editing in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "AKMessi/vex",
-    "status": "todo",
-    "source": "Listed under Editing in zhuyansen/awesome-claude-video-skills"
+    "status": "rejected",
+    "source": "Listed under Editing in zhuyansen/awesome-claude-video-skills",
+    "reason": "standalone app with its own built-in LLM agent; no skill, MCP or coding-agent integration documented (also PolyForm non-commercial)"
   },
   {
     "repo": "whystrohm/shotkit",
-    "status": "todo",
-    "source": "Listed under Editing in zhuyansen/awesome-claude-video-skills"
+    "status": "rejected",
+    "source": "Listed under Editing in zhuyansen/awesome-claude-video-skills",
+    "reason": "pre-production storyboard and AI generation tool; own footage is only placed into a plan and assembled into a silent hard-cut rough cut"
   },
   {
     "repo": "Jadouminou/final-phase-lite",
-    "status": "todo",
-    "source": "Listed under Editing in zhuyansen/awesome-claude-video-skills"
+    "status": "rejected",
+    "source": "Listed under Editing in zhuyansen/awesome-claude-video-skills",
+    "reason": "preview and feedback window for HyperFrames compositions; does not edit footage itself"
   },
   {
     "repo": "soyenriquerocha/video-editor-architect",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Editing in zhuyansen/awesome-claude-video-skills"
   },
   {

@@ -29,3 +29,13 @@ topic:video-editing topic:mcp
 topic:video-editing topic:agent-skills
 topic:claude-skills video
 topic:agent-skills video
+ChatCut alternative
+topic:agent-skills video editing
+talking head filler words skill
+jianying draft skill
+hyperframes video editing skill
+capcut draft mcp
+hyperframes talking head skill
+capcut agent plugin codex
+after effects mcp
+talking-head reel claude skill captions
