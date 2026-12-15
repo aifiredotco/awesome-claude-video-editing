@@ -749,350 +749,387 @@
   },
   {
     "repo": "beatra-ai/viral-video-remake-skill",
-    "status": "todo",
-    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
+    "status": "rejected",
+    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills",
+    "reason": "generation only, no source footage (analyzes a reference video, then generates new frames and clips on the paid Beatra service)"
   },
   {
     "repo": "dan2756/ReelForge",
-    "status": "todo",
-    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
+    "status": "rejected",
+    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills",
+    "reason": "generation only, no source footage (faceless 2D/3D videos made from scratch)"
   },
   {
     "repo": "ninestonelee/youtube-shorts-factory",
-    "status": "todo",
-    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
+    "status": "rejected",
+    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills",
+    "reason": "generation only, no source footage (analyzes a reference Short, then plans AI-generated video)"
   },
   {
     "repo": "rafiimanggala/paper-collage-skill",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "AskEditor/video-skills",
-    "status": "todo",
-    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
+    "status": "rejected",
+    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills",
+    "reason": "generation only, no source footage (drawn-eyes Shorts built from generated pictures and voice)"
   },
   {
     "repo": "DeaglePC/ai-video-workflow-skills",
-    "status": "todo",
-    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
+    "status": "rejected",
+    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills",
+    "reason": "generation only, no source footage (topic-to-video code-rendered shorts and publishing)"
   },
   {
     "repo": "kvrancic/cutroom",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "suiyang-meta/sui-motion-graphic-reel",
-    "status": "todo",
-    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
+    "status": "rejected",
+    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills",
+    "reason": "generation only, no source footage (motion-graphics reels drawn in code)"
   },
   {
     "repo": "Dryxio/effects-skill",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "adunext/3d-motion-video",
-    "status": "todo",
-    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
+    "status": "rejected",
+    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills",
+    "reason": "plans 3D storyboards and checks only; does not edit or render footage"
   },
   {
     "repo": "artemiimillier/cartoon-skill",
-    "status": "todo",
-    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
+    "status": "rejected",
+    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills",
+    "reason": "generation only, no source footage (Remotion animated explainers)"
   },
   {
     "repo": "yigitozbahar/reels-motion-kit",
-    "status": "todo",
-    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
+    "status": "rejected",
+    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills",
+    "reason": "generation only, no source footage (script to animated reels)"
   },
   {
     "repo": "zoglmk/codex-video-pipeline",
-    "status": "todo",
-    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
+    "status": "rejected",
+    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills",
+    "reason": "generation only, no source footage (topic to HyperFrames explainer; stock clips only as backgrounds)"
   },
   {
     "repo": "inematds/skill-video-plan-editor",
-    "status": "todo",
-    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
+    "status": "rejected",
+    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills",
+    "reason": "generation only, no source footage; real-footage ingest and cutting is still on the roadmap"
   },
   {
     "repo": "jabbarlee/open-papertrail",
-    "status": "todo",
-    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
+    "status": "rejected",
+    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills",
+    "reason": "generation only, no source footage (code-drawn animated shorts)"
   },
   {
     "repo": "liangdabiao/wechat-article-remotion",
-    "status": "todo",
-    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
+    "status": "rejected",
+    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills",
+    "reason": "generation only, no source footage (WeChat article to Remotion video)"
   },
   {
     "repo": "riffkit/skill",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "dovudhusan/viral-hook-reels-skill",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "Abhinav-murugan1/Aria",
-    "status": "todo",
-    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
+    "status": "rejected",
+    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills",
+    "reason": "generation only, no source footage (launch videos from code)"
   },
   {
     "repo": "mahamsultana/polycast",
-    "status": "todo",
-    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
+    "status": "rejected",
+    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills",
+    "reason": "generation only, no source footage (script to 3D podcast video)"
   },
   {
     "repo": "marketcalls/story-telling",
-    "status": "todo",
-    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
+    "status": "rejected",
+    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills",
+    "reason": "generation only, no source footage"
   },
   {
     "repo": "mikelix/gstack-tutorial-5-agi-race-v2",
-    "status": "todo",
-    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
+    "status": "rejected",
+    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills",
+    "reason": "tutorial and slide decks only, no working tool"
   },
   {
     "repo": "neurolena1/video-effects-pack",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "rkstory1/shortcast",
-    "status": "todo",
-    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
+    "status": "rejected",
+    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills",
+    "reason": "generation only, no source footage"
   },
   {
     "repo": "xdis/opus-video-studio",
-    "status": "todo",
-    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
+    "status": "rejected",
+    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills",
+    "reason": "generation only, no source footage"
   },
   {
     "repo": "AIBiz-Automatyzacje/maszynka-do-shortsow",
-    "status": "todo",
-    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
+    "status": "rejected",
+    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills",
+    "reason": "generation only, no source footage"
   },
   {
     "repo": "Ahsuu27488/edit-recreator",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "aituberapp/ai-video-skill",
-    "status": "todo",
-    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
+    "status": "rejected",
+    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills",
+    "reason": "generation only, no source footage (hosted AITuber API)"
   },
   {
     "repo": "cclank/lanshu-sticker-presenter-video",
-    "status": "todo",
-    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
+    "status": "rejected",
+    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills",
+    "reason": "generation only, no source footage"
   },
   {
     "repo": "celticmatheus/claude-motion-graphics-v3",
-    "status": "todo",
-    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
+    "status": "rejected",
+    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills",
+    "reason": "generation only, no source footage"
   },
   {
     "repo": "clipugc/ClipUGC-CLI",
-    "status": "todo",
-    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
+    "status": "rejected",
+    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills",
+    "reason": "generation only (AI influencer UGC videos on a hosted service), no source footage editing"
   },
   {
     "repo": "icytear-svg/podcast-to-video",
-    "status": "todo",
-    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
+    "status": "rejected",
+    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills",
+    "reason": "turns podcast audio and cover art into a video; no source video footage"
   },
   {
     "repo": "ozguryrr-design/map-shorts",
-    "status": "todo",
-    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
+    "status": "rejected",
+    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills",
+    "reason": "generation only, no source footage (map animations from narration)"
   },
   {
     "repo": "sravinp-art/Repo2Reels",
-    "status": "todo",
-    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
+    "status": "rejected",
+    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills",
+    "reason": "generation only, no source footage (product reels from text lines)"
   },
   {
     "repo": "srvjha/reel-animated-explainer",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "Vincentwei1021/video-shotcraft",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: video editing claude skill",
     "stars": 27148,
-    "description": "AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench & JianYing (CapCut CN) "
+    "description": "AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench & JianYing (CapCut CN) ",
+    "reason": "generation only, no source footage (motion-graphics promos from screenshots)"
   },
   {
     "repo": "nateherkai/herk-edit-kit",
-    "status": "todo",
+    "status": "added",
     "source": "search: video editing claude skill",
     "stars": 3597,
     "description": "Herk Edit Kit by Nate Herk: edit videos, reels, and YouTube Shorts with Codex or Claude Code. 15 skills, transcript-driven cuts, storytelling, 406 motion-graphics cards, and HyperFrames templates."
   },
   {
     "repo": "andyhuo520/digital-human-koubo",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: video editing claude skill",
     "stars": 2355,
-    "description": "AI digital-human talking-head videos from one photo: Renoise MCP generation + 5 editing styles + 48 creator-grade packaging components. Agent skill for Claude Code / Codex / OpenClaw / WorkBuddy …"
+    "description": "AI digital-human talking-head videos from one photo: Renoise MCP generation + 5 editing styles + 48 creator-grade packaging components. Agent skill for Claude Code / Codex / OpenClaw / WorkBuddy …",
+    "reason": "generation only (AI avatar talking-head videos), no source footage"
   },
   {
     "repo": "haidrrrry/claude-remotion-skill",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: video editing claude skill",
     "stars": 1825,
-    "description": "Open-source Claude agent skill that teaches Claude Code, Claude Desktop & Claude AI to create and edit professional motion graphics videos with Remotion. AI video editing, B-roll, captions, sound desi"
+    "description": "Open-source Claude agent skill that teaches Claude Code, Claude Desktop & Claude AI to create and edit professional motion graphics videos with Remotion. AI video editing, B-roll, captions, sound desi",
+    "reason": "generation only, no source footage (Remotion motion-graphics skill)"
   },
   {
     "repo": "artokun/comfyui-mcp",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: video editing claude skill",
     "stars": 1010,
-    "description": "Local-first, agent-native control plane for ComfyUI — MCP server + sidebar agent that generates images, video & audio, authors and runs workflows, and edits your live graph in natural language on ANY "
+    "description": "Local-first, agent-native control plane for ComfyUI — MCP server + sidebar agent that generates images, video & audio, authors and runs workflows, and edits your live graph in natural language on ANY ",
+    "reason": "generation-focused ComfyUI control plane; editing existing footage is not a documented feature"
   },
   {
     "repo": "talsiach/take-one",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: video editing claude skill",
     "stars": 555,
-    "description": "Claude Code skill that makes launch videos, ads and music videos from one line: idea, script, visuals, voice, music, edit and review, then a review room where your notes make the next take"
+    "description": "Claude Code skill that makes launch videos, ads and music videos from one line: idea, script, visuals, voice, music, edit and review, then a review room where your notes make the next take",
+    "reason": "generation only, no source footage"
   },
   {
     "repo": "Clipwing/skills",
-    "status": "todo",
+    "status": "added",
     "source": "search: video editing claude skill",
     "stars": 335,
     "description": "Claude Skills for video editing"
   },
   {
     "repo": "Jakeschincariol/master-skills",
-    "status": "todo",
+    "status": "added",
     "source": "search: video editing claude skill",
     "stars": 246,
     "description": "Three Claude master skills: edit your videos, make them go viral, and build anything. Free, MIT."
   },
   {
     "repo": "Mohcen56/ytb-edit-kit",
-    "status": "todo",
+    "status": "added",
     "source": "search: video editing claude skill",
     "stars": 227,
     "description": "Skills and tools that let Claude Code or Antigravity edit your YouTube videos in code, in your own design system (HyperFrames)"
   },
   {
     "repo": "jasonc00person/claude-copy-style",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: video editing claude skill",
     "stars": 195,
-    "description": "Free Claude Code skill: paste any video, Claude copies its editing style into a style card and renders an original example in that style."
+    "description": "Free Claude Code skill: paste any video, Claude copies its editing style into a style card and renders an original example in that style.",
+    "reason": "generation only, no source footage (README says it does not edit your own videos)"
   },
   {
     "repo": "Anil-matcha/zack-d-films-ai-video-generator",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: video editing claude skill",
     "stars": 177,
-    "description": "🎬 Turn any topic into a finished Zack D Films-style 3D animated short — curiosity-loop script, character sheets, 3D keyframes, Veo 3.1 motion, voiceover, captions & punchy edits, all automated. An ag"
+    "description": "🎬 Turn any topic into a finished Zack D Films-style 3D animated short — curiosity-loop script, character sheets, 3D keyframes, Veo 3.1 motion, voiceover, captions & punchy edits, all automated. An ag",
+    "reason": "generation only, no source footage"
   },
   {
     "repo": "video-db/skills",
-    "status": "todo",
+    "status": "added",
     "source": "search: video editing claude skill",
     "stars": 162,
     "description": "Server-side video workflows for agents: ingest, understand, search, edit, stream."
   },
   {
     "repo": "gnawbit/tabretake",
-    "status": "todo",
+    "status": "added",
     "source": "search: video editing claude skill",
     "stars": 140,
     "description": "Create repeatable web app demos, README GIFs and 9:16 videos from editable JSON steps or existing screen recordings. Local CLI and Agent Skill for Claude Code, Codex and Cursor."
   },
   {
     "repo": "vargHQ/skills",
-    "status": "todo",
+    "status": "added",
     "source": "search: video editing claude skill",
     "stars": 94,
     "description": "Video skills for Claude Code, Codex, Grok, Cursor and Gemini CLI: 83 AI video skills for UGC ads, product videos, music videos, consistent characters, captions, motion graphics and FFmpeg edits. Seeda"
   },
   {
     "repo": "subclip-app/community-video-editing-skills",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: video editing claude skill",
     "stars": 87,
-    "description": "The largest free directory of video editing skills for AI agents: Claude Code, Codex, Cursor and Subclip. Looping previews, one command install, open to submissions."
+    "description": "The largest free directory of video editing skills for AI agents: Claude Code, Codex, Cursor and Subclip. Looping previews, one command install, open to submissions.",
+    "reason": "directory of mostly generation skills, largely adapted copies of other repos, built for the Subclip app timeline"
   },
   {
     "repo": "nopefallacy/vertical-video-editing-skills",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: video editing claude skill",
     "stars": 83,
-    "description": "Claude Code skill for AI-assisted vertical (9:16) and multi-ratio video editing — captions, b-roll, transitions, and reusable style presets."
+    "description": "Claude Code skill for AI-assisted vertical (9:16) and multi-ratio video editing — captions, b-roll, transitions, and reusable style presets.",
+    "reason": "copy of adriiita/vertical-video-editing-skill"
   },
   {
     "repo": "kevinbadi/open-edits",
-    "status": "todo",
+    "status": "added",
     "source": "search: video editing claude skill",
     "stars": 78,
     "description": "OPEN VIDEO EDIT: the world's best AI video editing harness. Claude Code skills that turn a raw talking-head clip into a fully animated short."
   },
   {
     "repo": "YildizDikme/claude-video-edit",
-    "status": "todo",
+    "status": "added",
     "source": "search: video editing claude skill",
     "stars": 74,
     "description": "A Claude Code skill for editing talking-head, tutorial, explainer and Short videos: word-accurate cuts, GSAP scenes, synthesized sound effects, honest loudness."
   },
   {
     "repo": "Viprasol-Tech/claude-video-editing-skills",
-    "status": "todo",
+    "status": "added",
     "source": "search: video editing claude skill",
     "stars": 61,
     "description": "Free, local AI video editor for Claude Code: 95 skills turn raw footage into finished Reels, Shorts and YouTube edits - auto cuts, captions (Hindi/Devanagari too), motion graphics, scene sequences, co"
   },
   {
     "repo": "6missedcalls/video-editing-skill",
-    "status": "todo",
+    "status": "added",
     "source": "search: video editing claude skill",
     "stars": 59,
     "description": "Video editing skill for OpenClaw, Claude Code, and Codex — trim, jump cut, caption (Hormozi/standard/minimal), text overlay, and speed change videos using natural language. Pure Bash + FFmpeg + Whispe"
   },
   {
     "repo": "social-media-skills/video-editing-skill",
-    "status": "todo",
+    "status": "added",
     "source": "search: video editing claude skill",
     "stars": 58,
     "description": "Video editing skill, free: Claude Code, Codex, Cursor and OpenClaw edit talking-head videos: cut silences, ums and retakes, punch-ins, clean audio, captions, chapters. Mac, Windows, Linux."
   },
   {
     "repo": "EditAtlas/skills",
-    "status": "todo",
+    "status": "added",
     "source": "search: video editing claude skill",
     "stars": 57,
     "description": "Agent skills for video editing with EditAtlas, for Claude Code, Claude apps and other agents. Each skill runs one step of an edit on your own machine. The README and edit.trysometh.ing/skills list eve"
   },
   {
     "repo": "vibegameengine/video-motion-craft",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: video editing claude skill",
     "stars": 54,
-    "description": "Claude Code skill for making and editing video with cinematic motion — Remotion + FFmpeg. Assembled from four open skills, keeping their case law intact."
+    "description": "Claude Code skill for making and editing video with cinematic motion — Remotion + FFmpeg. Assembled from four open skills, keeping their case law intact.",
+    "reason": "editing scripts copied from 6missedcalls/video-editing-skill; own part is Remotion generation"
   },
   {
     "repo": "artemisln/edit-reel",
-    "status": "todo",
+    "status": "added",
     "source": "search: video editing claude skill",
     "stars": 48,
     "description": "Claude skills that edit your reels for you: karaoke subtitles in any language, retakes and silence cut, zooms, SFX. I haven't edited a video by hand in 8 months."
   },
   {
     "repo": "berlinify/motion-lab",
-    "status": "todo",
+    "status": "added",
     "source": "search: video editing claude skill",
     "stars": 42,
     "description": "A lab for making videos in code. It holds three rendering pipelines that share one package.json, plus a set of Claude Code skills for analyzing, transcribing and editing real footage."
@@ -6955,6 +6992,16 @@
   },
   {
     "repo": "robonuggets/hyperframes-helper",
+    "status": "todo",
+    "source": "Found while reviewing another candidate, 2026-12-15"
+  },
+  {
+    "repo": "riffkit/riffsheet",
+    "status": "todo",
+    "source": "Found while reviewing another candidate, 2026-12-15"
+  },
+  {
+    "repo": "iamajmeena/neonclipping",
     "status": "todo",
     "source": "Found while reviewing another candidate, 2026-12-15"
   }
