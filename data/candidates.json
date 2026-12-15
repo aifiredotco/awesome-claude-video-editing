@@ -207,203 +207,207 @@
   },
   {
     "repo": "AISEO-VirtualabDigital/mcp-video-editor",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Editing in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "zhouyuechuan2025-ui/aipacking",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Editing in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "frankShan001/CutVoke",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Editing in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "pedroxcardoso/maquina-cortes-gta",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Editing in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "hahadu4520/vlog-cut",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Editing in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "ops120/video-recap-skills-plus",
-    "status": "todo",
-    "source": "Listed under Editing in zhuyansen/awesome-claude-video-skills"
+    "status": "rejected",
+    "source": "Listed under Editing in zhuyansen/awesome-claude-video-skills",
+    "reason": "already listed (copy of zenstory-ai/video-recap-skills with small additions)"
   },
   {
     "repo": "darrenli6/JJKoubo",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Editing in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "Kappaemme-git/codex-video-short-maker-skill",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Editing in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "skailabinfo/claude-video-harness",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Editing in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "jasonc00person/claude-video-effects",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Editing in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "jasonlee-breadcrumb/motion-reel",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Editing in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "rtadewald/agent-video-editor",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Editing in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "denyakortunov/family-travel-editor",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Editing in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "rahlquist/hermes-video-toolchain",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Editing in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "davidbfrogman/davecto-cutroom",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Editing in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "jincheng2026/jc-remotion-skills",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Editing in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "nomicsadmin/editor-video-ia",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Editing in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "onuryildriim/claude-kurgu-atolyesi",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Editing in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "d4niel-fr/shdw-video-editor",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Editing in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "griffinwooldridge/talking-head-editor",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Editing in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "kajisho5/remotion-ffmpeg-skill",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Editing in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "ZiadAbdelkarim/beat-synced-edit",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Editing in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "Fagan1024/smart-video-editor",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Editing in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "PoetCoderJun/MotionTalk",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Editing in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "brookejlacey/boring-tools",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Editing in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "cocolayuan/videoclip-AI-skill",
-    "status": "todo",
-    "source": "Listed under Editing in zhuyansen/awesome-claude-video-skills"
+    "status": "rejected",
+    "source": "Listed under Editing in zhuyansen/awesome-claude-video-skills",
+    "reason": "older copy of the already-listed Agentchengfeng/chengfeng-videocut-skills with a highlight add-on; install link 404s"
   },
   {
     "repo": "yerinsabraham/video-edit-skill",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Editing in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "ctskool/claude-edit",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Editing in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "qingyunAGI/qingyun-cine-skill",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Editing in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "HibaBenzahra/HibAi-Editing-Studio",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Editing in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "ekanshvcpkg/VBASE",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Editing in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "vincentventalon/claude-code-video-editing-skill",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Editing in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "hahadu4520/newcut-video-clipping-skill",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Editing in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "jackjls/jtxvideo-skill",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Editing in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "OpenOrbitLabs/Vedit",
-    "status": "todo",
-    "source": "Listed under Editing in zhuyansen/awesome-claude-video-skills"
+    "status": "rejected",
+    "source": "Listed under Editing in zhuyansen/awesome-claude-video-skills",
+    "reason": "copy of onetwothird/Vedit by the same author; the original is newer and should be reviewed instead"
   },
   {
     "repo": "UgurKeskekci/claude-video-kit",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Editing in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "kyleherbel/Longplay",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Editing in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "mrsanguo/animated-video-workflow",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Editing in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "shasshhaank/ClipIt",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Editing in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "doorlessai/stickman-video-director",
-    "status": "todo",
-    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
+    "status": "rejected",
+    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills",
+    "reason": "generation only, no source footage"
   },
   {
     "repo": "artemnovitckii/claude-animation-skills",
@@ -6885,5 +6889,15 @@
     "source": "search: topic:agent-skills video",
     "stars": 790,
     "description": "Motion capture for any creature from one AI video: two cameras in one frame, a DINOv2 joint reader, the rig fitted in both views, a GLB out."
+  },
+  {
+    "repo": "majedphotos/video-ad-editor",
+    "status": "todo",
+    "source": "Found while reviewing another candidate, 2026-12-15"
+  },
+  {
+    "repo": "kajisho5/transcription-skill",
+    "status": "todo",
+    "source": "Found while reviewing another candidate, 2026-12-15"
   }
 ]

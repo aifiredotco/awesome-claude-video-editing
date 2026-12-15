@@ -850,5 +850,811 @@
     "pushed": "2026-12-10",
     "license": "MIT",
     "checked": "2026-12-15"
+  },
+  {
+    "repo": "AISEO-VirtualabDigital/mcp-video-editor",
+    "category": "editor",
+    "what": "Lets an agent open your CapCut or OpenCut projects and edit the timeline over MCP: split, trim and move clips, add text, transitions, filters and audio fades, then save with a backup.",
+    "input": "An existing CapCut draft or OpenCut project",
+    "output": "The same project with your edits saved, ready to open in the editor",
+    "needs": [
+      "node",
+      "desktop-app"
+    ],
+    "works_with": [
+      "mcp",
+      "cursor",
+      "codex"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "The README says MIT, but the repo has no license file. Paths and setup are written for Windows first. Close CapCut before saving, since it locks its draft files. export_project only queues a request and does not make a video; real renders go through Remotion or HyperFrames. Voiceover needs an OpenAI or ElevenLabs key. The Premiere and Filmora XML export is marked beta and untested.",
+    "stars": 85,
+    "pushed": "2026-10-29",
+    "license": "See repo",
+    "checked": "2026-12-15"
+  },
+  {
+    "repo": "Kappaemme-git/codex-video-short-maker-skill",
+    "category": "cut",
+    "what": "Removes dead air and pauses from a local video to hit a target length in Codex, and can crop it to 9:16 and burn in captions made locally with whisper.cpp.",
+    "input": "A local video file",
+    "output": "A shortened MP4, an optional SRT and captioned MP4, and an edit report",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "node"
+    ],
+    "works_with": [
+      "codex"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "It does not understand the content: it keeps the earliest non-silent parts until the target length is reached. Automatic caption setup uses Homebrew on macOS; elsewhere install whisper.cpp and Pillow yourself. The SKILL.md points to scripts under the author's own home folder, so the agent may need to fix those paths.",
+    "stars": 37,
+    "pushed": "2026-05-01",
+    "license": "MIT",
+    "checked": "2026-12-15"
+  },
+  {
+    "repo": "darrenli6/JJKoubo",
+    "category": "cut",
+    "what": "Cleans up a talking-head video by cutting breaths, filler and repeated lines, moves a strong hook to the start, then adds motion captions and a matching cover image.",
+    "input": "A raw talking-head or interview video",
+    "output": "A cleaned edit, a captioned 9:16 (or 3:4, 1:1) version and a cover PNG",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "node"
+    ],
+    "works_with": [
+      "codex",
+      "claude-code",
+      "any-agent"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "License is CC BY-NC 4.0: no commercial use without the author's permission. The skill files are in Chinese and transcription defaults to Chinese with a local Whisper medium model, which must be downloaded. Captions and covers need the separate HyperFrames skill installed.",
+    "stars": 42,
+    "pushed": "2026-08-20",
+    "license": "See repo",
+    "checked": "2026-12-15"
+  },
+  {
+    "repo": "frankShan001/CutVoke",
+    "category": "engine",
+    "what": "Runs a local desktop video editor with a built-in MCP server, so an agent can cut, caption and add effects on the same multi-track timeline that you then fix by hand.",
+    "input": "Your clips imported into a CutVoke project",
+    "output": "An edited timeline you can keep editing, plus an exported MP4 or WebM",
+    "needs": [
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "cursor",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Releases are previews with known issues listed in the README (intermittent playback timeouts, some caption clipping in Linux exports). macOS packages are not notarized. You copy an entry from the app's MCP config file into your agent's config. Auto captions and stem separation use optional local models. Running from source needs Python 3.10+, Node 20+ and FFmpeg.",
+    "stars": 71,
+    "pushed": "2026-12-13",
+    "license": "MIT",
+    "checked": "2026-12-15"
+  },
+  {
+    "repo": "hahadu4520/vlog-cut",
+    "category": "engine",
+    "what": "Takes a script and a folder of footage, makes or aligns the voiceover, picks matching shots, cuts the video and burns in Chinese subtitles, stopping at five review points.",
+    "input": "A narration script (or your own recording) and a folder of clips",
+    "output": "A rough-cut vlog MP4 with Chinese subtitles",
+    "needs": [
+      "ffmpeg",
+      "python"
+    ],
+    "works_with": [
+      "claude-code"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "README is in Chinese. License is PolyForm Noncommercial: commercial or company use needs a paid license from the author. Tested on macOS. Using your own recording installs openai-whisper, which adds about 3 GB of PyTorch plus a model download. Subtitles are built for Chinese text.",
+    "stars": 47,
+    "pushed": "2026-05-08",
+    "license": "See repo",
+    "checked": "2026-12-15"
+  },
+  {
+    "repo": "jasonc00person/claude-video-effects",
+    "category": "broll",
+    "what": "Puts one of 17 effects (orbiting phones, a wall of thumbnails, a magazine cover, punch-in zooms and more) on a few seconds of your own talking-head video.",
+    "input": "A video of you talking and the second where the effect should start",
+    "output": "A short MP4 (about 3 seconds) with the effect and your audio, to lay over that spot in your edit",
+    "needs": [
+      "node",
+      "ffmpeg"
+    ],
+    "works_with": [
+      "claude-code"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "Needs Node 22 or newer. The first run downloads HyperFrames, a render browser of about 200 MB and a local cutout model. The license file is MIT with an extra paragraph about the bundled fonts, so GitHub does not detect it.",
+    "stars": 28,
+    "pushed": "2026-11-25",
+    "license": "See repo",
+    "checked": "2026-12-15"
+  },
+  {
+    "repo": "pedroxcardoso/maquina-cortes-gta",
+    "category": "shorts",
+    "what": "Transcribes a long streamer or podcast video, picks 3 to 5 GTA 6 moments by hook, and renders split-screen vertical clips with word-by-word captions and your channel watermark.",
+    "input": "A YouTube link or video file, plus an optional gameplay or trailer video for the bottom half",
+    "output": "3 to 5 vertical 1080x1920 MP4 clips and a table of hooks",
+    "needs": [
+      "node",
+      "ffmpeg"
+    ],
+    "works_with": [
+      "claude-code"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "README is in Portuguese and the skill is built for GTA 6 content. The first run downloads about 1 GB (Remotion, its headless Chrome, whisper.cpp). Links need yt-dlp. Tested only on Windows 11; on macOS and Linux whisper.cpp is compiled locally and needs build tools. Optional sound effects use ElevenLabs credits. Rendering uses Remotion; check Remotion's license terms for company use.",
+    "stars": 55,
+    "pushed": "2026-11-12",
+    "license": "MIT",
+    "checked": "2026-12-15"
+  },
+  {
+    "repo": "skailabinfo/claude-video-harness",
+    "category": "engine",
+    "what": "Interviews you about your style, then edits each phone take into a vertical reel: cuts pauses and retakes, adds subtitles, cards, stickers and a title behind your head, and renders a cover.",
+    "input": "A raw talking-head take from your phone",
+    "output": "A finished vertical MP4 and a cover image",
+    "needs": [
+      "node",
+      "ffmpeg",
+      "python"
+    ],
+    "works_with": [
+      "claude-code"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "README is in Russian. Transcription runs locally with whisper.cpp (model about 1.6 GB) or uses a paid ElevenLabs key. The title-behind-head cutout uses rembg (model about 1 GB, about 30 minutes per video on CPU). On Windows it needs WSL. Optional Higgsfield, 21st.dev and Buffer hookups need accounts. Rendering uses Remotion, which needs a paid company license for teams larger than 3.",
+    "stars": 32,
+    "pushed": "2026-10-18",
+    "license": "MIT",
+    "checked": "2026-12-15"
+  },
+  {
+    "repo": "zhouyuechuan2025-ui/aipacking",
+    "category": "broll",
+    "what": "Adds a chapter bar, key-point titles, diagrams, screenshots and presenter window moves to an edited 16:9 talking-head video, following its subtitle file and keeping the original audio.",
+    "input": "A 16:9 talking-head MP4 and its matching SRT",
+    "output": "A packaged MP4 with motion graphics and a chapter timeline",
+    "needs": [
+      "node",
+      "ffmpeg"
+    ],
+    "works_with": [
+      "codex",
+      "any-agent"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "README is in Chinese. Only 16:9 horizontal video is supported. The full skill needs a separate, compatible Motion Studio / Remotion project; the older CLI in the repo root runs on its own. It does not cut retakes or pauses, so edit the video first. Rendering uses Remotion; check Remotion's license terms for company use.",
+    "stars": 75,
+    "pushed": "2026-12-02",
+    "license": "MIT",
+    "checked": "2026-12-15"
+  },
+  {
+    "repo": "jasonlee-breadcrumb/motion-reel",
+    "category": "broll",
+    "what": "Turns one talking-head recording into a vertical 9:16 reel: it jump-cuts the pauses, plans split-screen and full-screen motion graphics shot by shot, builds them in Remotion, and walks you through storyboard, proxy and final renders.",
+    "input": "A talking-head recording, plus optional links to videos whose graphics style you like",
+    "output": "A 1080x1920 reel with motion graphics and word-by-word captions",
+    "needs": [
+      "ffmpeg",
+      "node",
+      "python"
+    ],
+    "works_with": [
+      "claude-code"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Needs yt-dlp and either mlx_whisper (Apple Silicon) or faster-whisper installed first. macOS or Linux only. Rendering uses Remotion, which needs a paid company license above a small team size.",
+    "stars": 25,
+    "pushed": "2026-11-27",
+    "license": "MIT",
+    "checked": "2026-12-15"
+  },
+  {
+    "repo": "rtadewald/agent-video-editor",
+    "category": "engine",
+    "what": "Edits a raw recording into a 9:16 Reel with cuts, framing, a color look, inserts, motion graphics, transitions, audio and captions, then applies the notes you leave in a local review app and exports the final in 4K.",
+    "input": "A raw video file and an optional brief",
+    "output": "A reviewed Reel exported in 4K, with optional alternate endings for different calls to action",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "paid-api"
+    ],
+    "works_with": [
+      "claude-code"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "README is in Portuguese. Transcription uses ElevenLabs Scribe, and the README also asks for an OpenRouter key in a .env file. Needs uv. One framing script uses Apple's Vision framework, so some steps may need a Mac. The optional publish skill posts to Google Drive, Notion, Obsidian, Metricool and ManyChat. The repo has no license file.",
+    "stars": 25,
+    "pushed": "2026-11-24",
+    "license": "See repo",
+    "checked": "2026-12-15"
+  },
+  {
+    "repo": "denyakortunov/family-travel-editor",
+    "category": "editor",
+    "what": "Helps your agent sort travel clips, work out the story of the trip, plan scenes and assemble an editable timeline for Final Cut Pro, CapCut Web or DaVinci Resolve, then revise it from your timecoded notes.",
+    "input": "A folder of travel footage and your answers about the trip",
+    "output": "A scene plan, silent preview renders and an editable timeline (FCPXML or Resolve XML) to finish in your editor",
+    "needs": [
+      "python",
+      "ffmpeg",
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "any-agent"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "Not a standalone editor: you finish the film in your own editor. The bundled helpers only make silent previews and video-only Resolve XML; sound mixing, titles and direct editor control need other tools. The Resolve import and export route is not yet validated. Final Cut Pro is Mac only, and CapCut Web needs its optional plugin.",
+    "stars": 22,
+    "pushed": "2026-11-29",
+    "license": "MIT",
+    "checked": "2026-12-15"
+  },
+  {
+    "repo": "rahlquist/hermes-video-toolchain",
+    "category": "engine",
+    "what": "Installs and wires together OpenScreen, HyperFrames and the hermes-video-editing skill so an agent can trim, remove silences, reframe, caption and export existing footage, as well as record screen demos and build animated titles.",
+    "input": "A video file or a screen recording request",
+    "output": "A finished MP4 sized for a chosen platform (TikTok, Reels, Shorts, YouTube and others)",
+    "needs": [
+      "ffmpeg",
+      "node",
+      "python"
+    ],
+    "works_with": [
+      "any-agent"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Built for Hermes Agent: the installer writes into ~/.hermes, edits its config.yaml and patches the upstream editing skill, so other agents need manual setup. It writes no video code of its own. Linux is fully automated, macOS is guided, and Windows is not covered. The full install takes about 7 GB of disk. GitHub cannot detect the license; the README says MIT.",
+    "stars": 21,
+    "pushed": "2026-10-20",
+    "license": "See repo",
+    "checked": "2026-12-15"
+  },
+  {
+    "repo": "davidbfrogman/davecto-cutroom",
+    "category": "engine",
+    "what": "Edits talking-head videos on your Mac: it transcribes the take, cuts pauses, filler and retakes, adds titles, captions, animations, B-roll and a color look in your brand, then makes the changes you write as notes in a browser editor.",
+    "input": "A video file or a YouTube link",
+    "output": "An MP4 with .srt captions, YouTube chapters and the edit list",
+    "needs": [
+      "ffmpeg",
+      "node",
+      "python",
+      "mac"
+    ],
+    "works_with": [
+      "claude-code",
+      "mcp"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "Setup uses Homebrew to install ffmpeg, Node and uv, then downloads Whisper and headless browsers. It edits by speech, so silent sections are cut as pauses unless you change project.json. No face tracking. The repo has no license file.",
+    "stars": 20,
+    "pushed": "2026-12-14",
+    "license": "See repo",
+    "checked": "2026-12-15"
+  },
+  {
+    "repo": "jincheng2026/jc-remotion-skills",
+    "category": "broll",
+    "what": "Takes a rough-cut talking-head video and its SRT file and adds sentence-matched motion graphics, B-roll, sound effects and audio mastering in Remotion, with automatic quality checks and re-renders of only the parts you change.",
+    "input": "A rough-cut talking-head MP4 and its SRT subtitles",
+    "output": "A finished video with motion graphics, sound effects and mastered audio",
+    "needs": [
+      "node",
+      "ffmpeg"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "any-agent"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "README is in Chinese. The README says the license is CC BY-NC 4.0, so commercial use needs permission from the author. Remotion also needs a paid company license above a small team size. No sound effect library is included; you build your own. You must cut the video and make the SRT first.",
+    "stars": 20,
+    "pushed": "2026-08-22",
+    "license": "See repo",
+    "checked": "2026-12-15"
+  },
+  {
+    "repo": "nomicsadmin/editor-video-ia",
+    "category": "engine",
+    "what": "Edits a raw phone video into a Reel: it cuts on speech pauses, adds word-by-word captions, places screenshots, counters and other effects on the word you name, and adds sound effects, following a reference video if you give one.",
+    "input": "A raw video, a short brief and an optional reference Reel link",
+    "output": "An edited vertical Reel",
+    "needs": [
+      "ffmpeg",
+      "node",
+      "python"
+    ],
+    "works_with": [
+      "claude-code"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "README is in Portuguese. Needs about 10 GB of free disk; the local transcription model is about 2 GB. On Windows, effects that place you in front of the background are not available because the cutout uses Apple's Vision framework. Downloading an Instagram reference uses your browser's login. GitHub cannot detect the license; the README says MIT.",
+    "stars": 19,
+    "pushed": "2026-11-02",
+    "license": "See repo",
+    "checked": "2026-12-15"
+  },
+  {
+    "repo": "onuryildriim/claude-kurgu-atolyesi",
+    "category": "broll",
+    "what": "Adds word-synced graphics, full-screen animations, sound effects and music to an already-cut talking-head YouTube video in your own channel style, and re-renders only the parts you ask to change.",
+    "input": "A cut talking-head video plus your screen recordings, screenshots and music",
+    "output": "A final video with captions (.srt), separate audio stems and a YouTube chapter list",
+    "needs": [
+      "ffmpeg",
+      "node"
+    ],
+    "works_with": [
+      "claude-code"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "README is in Turkish and the setup interview defaults to Turkish. A Mac with Apple Silicon is recommended and setup uses Homebrew. Downloads a 1.6 GB Whisper model. Tuned for iPhone 4K HDR footage; a 7 to 8 minute 4K video takes 3 to 4 hours, mostly rendering. Remotion needs a paid company license for companies with more than 3 employees.",
+    "stars": 19,
+    "pushed": "2026-10-08",
+    "license": "MIT",
+    "checked": "2026-12-15"
+  },
+  {
+    "repo": "d4niel-fr/shdw-video-editor",
+    "category": "engine",
+    "what": "Gives you a desktop video editor with a timeline, color, audio and export pages, where a built-in Claude Code or Codex panel cuts footage, removes silences, grades, captions and writes motion graphics as code.",
+    "input": "Your footage, audio and a request typed into the agent panel",
+    "output": "An editable project and exports in MP4, H.265, ProRes, WebM with alpha, GIF or SRT",
+    "needs": [
+      "ffmpeg",
+      "node",
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "License is AGPL-3.0 with extra attribution terms. Installers for Windows and macOS come from Releases; macOS builds are not notarized and need an xattr command before first launch. No Linux build yet. Needs a Chromium-based browser for rendering. Most README examples are generated motion graphics, but footage editing tools are included.",
+    "stars": 18,
+    "pushed": "2026-10-16",
+    "license": "AGPL-3.0",
+    "checked": "2026-12-15"
+  },
+  {
+    "repo": "griffinwooldridge/talking-head-editor",
+    "category": "engine",
+    "what": "Edits a raw talking-head take into a finished video: it cleans the voice, cuts between takes without clipping words, reframes on the face, adds word-timed captions and renders motion graphics written as code.",
+    "input": "A raw talking-head recording",
+    "output": "out/final.mp4 with cuts, clean audio, captions and graphics",
+    "needs": [
+      "ffmpeg",
+      "node",
+      "python"
+    ],
+    "works_with": [
+      "claude-code"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "macOS or Linux only. Needs Python 3.9 to 3.12; newer Python needs a setup flag. GSAP is downloaded at setup under its own license. GitHub cannot detect the license; the README says MIT.",
+    "stars": 17,
+    "pushed": "2026-10-27",
+    "license": "See repo",
+    "checked": "2026-12-15"
+  },
+  {
+    "repo": "kajisho5/remotion-ffmpeg-skill",
+    "category": "engine",
+    "what": "Draws Remotion graphics onto a real recording using measured timings: animated captions, jump cuts that drop measured silences, pulses on audio peaks, chapter cards, karaoke words and picture-in-picture, then checks every frame of the render.",
+    "input": "A video file, optionally with an SRT, word transcript or chapter list",
+    "output": "A rendered MP4 for YouTube, Reels, TikTok, Shorts or X, or a transparent graphics layer for your editor",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "node"
+    ],
+    "works_with": [
+      "claude-code",
+      "cursor",
+      "codex",
+      "mcp"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "Requires the companion kajisho5/ffmpeg-skill (already on this list), installed with its own npx command. Remotion has its own license: companies with more than 3 employees need a paid Remotion company license. Remotion's headless browser downloads itself on the first render, and renders run at roughly 2-3x the clip length on a small machine.",
+    "stars": 17,
+    "pushed": "2026-12-06",
+    "license": "MIT",
+    "checked": "2026-12-15"
+  },
+  {
+    "repo": "ZiadAbdelkarim/beat-synced-edit",
+    "category": "cut",
+    "what": "Cuts your raw footage to the beats of a song, matching high-energy shots to the loud parts, and lets Claude add flashes, punch-ins, speed ramps, color grades and a 9:16 version on beat.",
+    "input": "A song and one or more raw video files",
+    "output": "A beat-synced MP4, optionally vertical or square",
+    "needs": [
+      "ffmpeg",
+      "python"
+    ],
+    "works_with": [
+      "claude-code"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "The skill only loads when you open Claude Code inside the cloned repo folder. You install the Python packages (librosa, PySceneDetect, OpenCV) yourself.",
+    "stars": 15,
+    "pushed": "2026-08-08",
+    "license": "MIT",
+    "checked": "2026-12-15"
+  },
+  {
+    "repo": "Fagan1024/smart-video-editor",
+    "category": "engine",
+    "what": "Looks at sampled frames from each of your clips, drops blurry, shaky or repeated shots, reorders the rest into a story, then adds a grade, a title, free background music and renders a short vertical video.",
+    "input": "A folder of phone clips",
+    "output": "A short edited MP4 (9:16 or other ratios) plus an editable JSON edit list",
+    "needs": [
+      "ffmpeg",
+      "python"
+    ],
+    "works_with": [
+      "claude-code",
+      "any-agent"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "README is in Chinese; an English README is included. Title fonts are downloaded separately by hand. It does no speech transcription, so it does not remove filler words, and the README advises against videos over 5 minutes because frame analysis gets costly.",
+    "stars": 14,
+    "pushed": "2026-07-26",
+    "license": "MIT",
+    "checked": "2026-12-15"
+  },
+  {
+    "repo": "PoetCoderJun/DraftCut",
+    "category": "cut",
+    "what": "Removes filler words, slips and repeated retakes from a voice recording or talking-head video while keeping your own voice, shows you the cleaned script for approval, then exports a clean cut with subtitles and optional graphics.",
+    "input": "An audio recording or talking-head video, plus optional footage or a reference video",
+    "output": "edited-video.mp4 with a matching SRT, and an optional graphics-packaged version",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "node",
+      "paid-api"
+    ],
+    "works_with": [
+      "any-agent",
+      "codex"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "README is in Chinese; an English README is included. Licensed CC BY-NC-SA 4.0: non-commercial use only. The built-in transcription uploads audio to Alibaba DashScope and may cost money; you can import your own word-level transcript instead. Needs a full Google Chrome install. Verified on macOS only; Windows is not supported. Formerly named MotionTalk.",
+    "stars": 13,
+    "pushed": "2026-10-21",
+    "license": "See repo",
+    "checked": "2026-12-15"
+  },
+  {
+    "repo": "brookejlacey/boring-tools",
+    "category": "engine",
+    "what": "Turns one talking-head take into several finished cuts: removes dead air, picks the last good attempt of each line, frames by face, burns in word-by-word captions, places brand cards and screen recordings beside you, and checks lip sync.",
+    "input": "A recording of you talking to camera",
+    "output": "Finished MP4s in several lengths and aspect ratios",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "mac"
+    ],
+    "works_with": [
+      "claude-code"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "macOS only, and the built-in Python 3.9 is too old, so you install Python 3.12 with Homebrew. Setup downloads three models, including a speech model of about 488 MB. Running npx skills update overwrites any changes made inside the skill folder.",
+    "stars": 12,
+    "pushed": "2026-11-22",
+    "license": "MIT",
+    "checked": "2026-12-15"
+  },
+  {
+    "repo": "yerinsabraham/video-edit-skill",
+    "category": "engine",
+    "what": "Edits raw talking-head clips into a short-form video: picks your best take of each line, cuts dead air, adds moving captions, words behind your head, logos, zooms, sound effects and a grade, then checks the result.",
+    "input": "A folder of raw talking-head clips",
+    "output": "A phone-ready MP4 with SRT/VTT captions and a rough EDL for Premiere, Resolve or Final Cut",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "node"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "The first run installs ffmpeg, whisper.cpp, a speech model and a headless Chrome for motion graphics. Pulling your Instagram reels for one look needs a free Apify account; otherwise drop the files in yourself.",
+    "stars": 12,
+    "pushed": "2026-10-04",
+    "license": "Apache-2.0",
+    "checked": "2026-12-15"
+  },
+  {
+    "repo": "ctskool/claude-edit",
+    "category": "engine",
+    "what": "Cuts a raw talking-head take, builds a beat-by-beat edit with captions and cards in one of six looks, opens a browser player where you leave notes at exact frames, and re-renders only what you noted before adding sound and the final master.",
+    "input": "One or more raw takes (screen recording with face cam, or face only)",
+    "output": "A 1080p vertical short or a 4K 16:9 long-form MP4",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "node"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "Fully tested only on Windows 11; the current version has not had a full macOS run and Linux is untested. An NVIDIA GPU is optional but renders are several times slower without one. GitHub does not detect the license; the README says MIT.",
+    "stars": 11,
+    "pushed": "2026-12-15",
+    "license": "See repo",
+    "checked": "2026-12-15"
+  },
+  {
+    "repo": "qingyunAGI/qingyun-cine-skill",
+    "category": "cut",
+    "what": "Plans a trailer, montage or beat-synced recut from your footage, with a shot list, contact sheet and edit plan for you to approve, then renders the cut with ffmpeg and writes a quality report.",
+    "input": "Local video clips, music and optional title or logo assets",
+    "output": "A rendered trailer or promo MP4 and a QC report",
+    "needs": [
+      "ffmpeg",
+      "python"
+    ],
+    "works_with": [
+      "codex"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "The repo has no license file. The music-hit script imports Python's audioop module, which was removed in Python 3.13.",
+    "stars": 11,
+    "pushed": "2026-06-02",
+    "license": "See repo",
+    "checked": "2026-12-15"
+  },
+  {
+    "repo": "HibaBenzahra/HibAi-Editing-Studio",
+    "category": "engine",
+    "what": "Edits a talking-to-camera video into a 9:16 reel: cuts pauses and retakes, adds word-by-word captions in Darija, Arabic, English or French, motion graphics in your brand colours, sound effects and loudness fixes.",
+    "input": "A talking-head video, plus brand choices picked in a local dashboard page",
+    "output": "A 9:16 MP4, SRT subtitles, post caption text and an optional CapCut project",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "node"
+    ],
+    "works_with": [
+      "claude-code"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "License is custom (all rights reserved; personal use allowed, sharing or modified copies need permission); read it before company use. Needs Chrome or Edge. The skill instructions are written in Arabic.",
+    "stars": 10,
+    "pushed": "2026-11-09",
+    "license": "See repo",
+    "checked": "2026-12-15"
+  },
+  {
+    "repo": "ekanshvcpkg/VBASE",
+    "category": "engine",
+    "what": "Edits a raw talking-head take end to end: cuts pauses and fumbles, adds word-by-word captions, camera moves, 3D graphics and a cleaned-up voice, then opens a local review page where notes pinned to frames become the next take.",
+    "input": "One continuous talking-head recording",
+    "output": "An edited MP4 next to your video, plus an OpenTimelineIO timeline for Resolve or Premiere",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "node"
+    ],
+    "works_with": [
+      "claude-code"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "Tested only on macOS with Apple silicon; Linux is untested. Setup installs about 5 GB of models and tools and needs Homebrew and a Chromium browser. Graphics render with Remotion, which has its own license; the speaker cut-out model is GPL-3.0. Multi-camera footage is not supported yet.",
+    "stars": 9,
+    "pushed": "2026-11-21",
+    "license": "MIT",
+    "checked": "2026-12-15"
+  },
+  {
+    "repo": "vincentventalon/my-claude-skills",
+    "category": "shorts",
+    "what": "Turns a talking-head take into a 9:16 TikTok or Reels video with cuts, a title, text cards and word-by-word subtitles, and cuts a long video or YouTube link into finished shorts.",
+    "input": "A raw talking-head take, or a long video or YouTube link",
+    "output": "Vertical MP4s plus an .srt file for CapCut or Premiere",
+    "needs": [
+      "ffmpeg",
+      "python"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "any-agent"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "README is in French; the video, edit and clips skills also accept English. whisper.cpp downloads a 1.6 GB model, or you can use a paid ElevenLabs key instead. On Mac it needs ffmpeg-full for subtitles. Node is optional for animated titles. The same repo also holds SEO skills and a publishing skill that uses a third-party scheduling connector.",
+    "stars": 8,
+    "pushed": "2026-11-18",
+    "license": "MIT",
+    "checked": "2026-12-15"
+  },
+  {
+    "repo": "hahadu4520/newcut-video-clipping-skill",
+    "category": "shorts",
+    "what": "Cuts long Chinese livestreams, interviews and talks into standalone clips, picking complete viewpoints, removing stumbles and retakes, and adding subtitles and a two-line title.",
+    "input": "A long Chinese video, optionally with an existing subtitle file",
+    "output": "Rendered short clips plus an edit plan you can check",
+    "needs": [
+      "ffmpeg",
+      "node"
+    ],
+    "works_with": [
+      "codex"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "README is in Chinese and the skill targets Chinese speech. Transcription uses local Whisper (model download on first run) or Doubao speech recognition, a paid Volcengine service that needs its own API key.",
+    "stars": 6,
+    "pushed": "2026-07-12",
+    "license": "MIT",
+    "checked": "2026-12-15"
+  },
+  {
+    "repo": "jackjls/jtxvideo-skill",
+    "category": "broll",
+    "what": "Walks an agent through packaging a recorded Chinese talking-head video with subtitles, keyword animations and source images in HyperFrames, pausing for you to approve the transcript, structure and storyboard before it renders.",
+    "input": "A recorded talking-head video, plus optional images or screenshots",
+    "output": "A HyperFrames project with a review render and a 2K 60fps final video",
+    "needs": [
+      "ffmpeg",
+      "node"
+    ],
+    "works_with": [
+      "codex",
+      "claude-code",
+      "any-agent"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "README is in Chinese. The skill is instructions only, with no scripts of its own; it relies on HyperFrames and ffmpeg. Its default look is a fixed black-and-gold finance style.",
+    "stars": 6,
+    "pushed": "2026-06-26",
+    "license": "MIT",
+    "checked": "2026-12-15"
+  },
+  {
+    "repo": "UgurKeskekci/claude-video-kit",
+    "category": "engine",
+    "what": "Rough-cuts horizontal YouTube recordings by removing pauses and restarts, syncs a camera take with a screen recording, and turns camera footage into vertical Reels with synced cards and word-by-word captions.",
+    "input": "A camera recording, optionally with a screen recording",
+    "output": "A 16:9 rough cut or a 9:16 Reels MP4",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "node"
+    ],
+    "works_with": [
+      "claude-code"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "README is in Turkish. Built and tested on macOS with Homebrew; Windows is untested. The first transcription downloads a 3 GB Whisper model. Node is only needed for the animation skills, which use Remotion and its own license. The LICENSE file is MIT with an added note, so GitHub does not detect it.",
+    "stars": 5,
+    "pushed": "2026-10-05",
+    "license": "See repo",
+    "checked": "2026-12-15"
+  },
+  {
+    "repo": "kyleherbel/Longplay",
+    "category": "engine",
+    "what": "Cuts a raw long-form talking-head recording by removing silences, breaths, retakes and fillers, checks the cut by re-transcribing it, then adds word-timed graphics, camera moves and mastered audio in Remotion.",
+    "input": "A raw talking-head recording",
+    "output": "A finished long-form YouTube video at -14 LUFS",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "node",
+      "mac"
+    ],
+    "works_with": [
+      "claude-code"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "Needs a Mac with Apple silicon, Homebrew and about 10 GB of disk per project. Graphics use Remotion, which needs a paid company license above 3 employees. Burned-in captions are on the roadmap, not done. The LICENSE file is MIT with an added note, so GitHub does not detect it.",
+    "stars": 5,
+    "pushed": "2026-12-01",
+    "license": "See repo",
+    "checked": "2026-12-15"
+  },
+  {
+    "repo": "mrsanguo/animated-video-workflow",
+    "category": "broll",
+    "what": "Adds animation, screenshots, charts and found images around a presenter video while keeping overlays off the speaker's face, and builds separate 16:9 and 9:16 versions.",
+    "input": "A presenter video, or audio, subtitles or a script",
+    "output": "16:9 and 9:16 videos plus storyboard, asset and QC files",
+    "needs": [
+      "ffmpeg",
+      "python"
+    ],
+    "works_with": [
+      "codex",
+      "claude-code",
+      "cursor",
+      "any-agent"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "Mainly tested on Windows. The skill instructions are in Chinese; an English README is included. Rough cutting is handed to a separate ai-video-editing skill that is not in this repo. HyperFrames and Remotion are optional. Found online assets are marked for your own copyright review.",
+    "stars": 5,
+    "pushed": "2026-08-19",
+    "license": "MIT",
+    "checked": "2026-12-15"
+  },
+  {
+    "repo": "shasshhaank/ClipIt",
+    "category": "shorts",
+    "what": "Finds the strongest moments in a long video and cuts them into vertical clips with face framing, trimmed silences, word-by-word captions and a music bed, or builds beat-synced fan edits from your clips and a song.",
+    "input": "Video files or YouTube links, plus an optional song",
+    "output": "9:16, 4:5, 3:4 or 1:1 clips in ./output",
+    "needs": [
+      "ffmpeg",
+      "python"
+    ],
+    "works_with": [
+      "claude-code"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "First use installs about 700 MB of tools into ~/.clipit, and the speech model (about 1.5 GB) downloads when a job needs it. A claude.ai upload version exists but is limited to short edits and cannot download from YouTube. You need the rights to the footage and music you edit.",
+    "stars": 5,
+    "pushed": "2026-10-07",
+    "license": "MIT",
+    "checked": "2026-12-15"
   }
 ]

@@ -39,3 +39,7 @@ hyperframes talking head skill
 capcut agent plugin codex
 after effects mcp
 talking-head reel claude skill captions
+hyperframes skill talking head
+opencut mcp
+remotion talking head claude skill
+npx skills add video editing
