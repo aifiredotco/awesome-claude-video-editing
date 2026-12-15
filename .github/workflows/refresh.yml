@@ -1,0 +1,29 @@
+name: Refresh stats
+
+on:
+  schedule:
+    - cron: '0 3 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node scripts/refresh-stats.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - run: npm test
+      - run: npm run build
+      - name: Commit if changed
+        run: |
+          git config user.name "AI Fire"
+          git config user.email "noreply@aifire.co"
+          git add data/repos.json README.md
+          git diff --cached --quiet || (git commit -m "Weekly refresh of stars and dates" && git push)

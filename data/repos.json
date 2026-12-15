@@ -1,0 +1,50 @@
+[
+  {
+    "repo": "browser-use/video-use",
+    "category": "engine",
+    "what": "Chat with your agent about a folder of raw takes and get a finished edit back: it cuts filler words and dead space, color grades, adds audio fades and burns in subtitles.",
+    "input": "A folder of raw footage",
+    "output": "edit/final.mp4 next to your sources",
+    "needs": ["ffmpeg", "python", "paid-api"],
+    "works_with": ["claude-code", "codex", "any-agent"],
+    "non_coder": true,
+    "tested": false,
+    "note": "Transcription uses ElevenLabs Scribe, so you need an ElevenLabs API key. The setup is a prompt you paste into your agent.",
+    "stars": 32370,
+    "pushed": "2026-10-08",
+    "license": "MIT",
+    "checked": "2026-12-15"
+  },
+  {
+    "repo": "mutonby/openshorts",
+    "category": "shorts",
+    "what": "Finds the strongest moments in a podcast, webinar or interview and returns finished 9:16 clips: reframed with face tracking, captioned, with a hook line and titles.",
+    "input": "A YouTube link or a video file",
+    "output": "Several vertical clips with captions",
+    "needs": ["free-api-key", "desktop-app"],
+    "works_with": ["mcp", "claude-code"],
+    "non_coder": false,
+    "tested": false,
+    "note": "Self-hosting runs in Docker and needs 8 GB+ RAM. The moment picker uses a Gemini key or a local model. Dubbing needs an ElevenLabs key. A hosted version exists with a watermarked free plan.",
+    "stars": 10577,
+    "pushed": "2026-12-14",
+    "license": "MIT",
+    "checked": "2026-12-15"
+  },
+  {
+    "repo": "AgriciDaniel/claude-shorts",
+    "category": "shorts",
+    "what": "A step-by-step Claude Code skill that scores 8 to 12 candidate moments in a long video, lets you pick, then renders vertical clips with animated word-by-word captions.",
+    "input": "A long video (talking head, podcast or screen recording)",
+    "output": "1080x1920 clips for Shorts, TikTok or Reels",
+    "needs": ["ffmpeg", "python", "node", "gpu"],
+    "works_with": ["claude-code"],
+    "non_coder": false,
+    "tested": false,
+    "note": "A GPU is recommended, not required: it falls back to CPU. On Windows it needs WSL 2. Rendering uses Remotion; check Remotion's license terms for company use.",
+    "stars": 838,
+    "pushed": "2026-07-11",
+    "license": "MIT",
+    "checked": "2026-12-15"
+  }
+]

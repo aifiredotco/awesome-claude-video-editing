@@ -1,0 +1,31 @@
+# One GitHub search per line. Lines starting with # are skipped.
+# Add queries when you find a pattern that turns up good repos.
+video editing claude skill
+video edit agent skill
+claude code video editor
+video editing mcp
+ffmpeg mcp
+ffmpeg skill claude
+subtitles claude skill
+captions agent skill
+auto captions mcp
+remove silence video agent
+filler words video cut
+long video to shorts agent
+shorts clipper claude
+podcast clips agent
+reels tiktok clipper open source agent
+b-roll agent skill
+video dubbing agent
+video translation mcp
+premiere pro mcp
+davinci resolve mcp
+capcut mcp
+final cut pro mcp
+jianying mcp
+video timeline mcp
+topic:video-editing topic:claude
+topic:video-editing topic:mcp
+topic:video-editing topic:agent-skills
+topic:claude-skills video
+topic:agent-skills video
