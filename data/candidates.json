@@ -411,302 +411,340 @@
   },
   {
     "repo": "artemnovitckii/claude-animation-skills",
-    "status": "todo",
-    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
+    "status": "rejected",
+    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills",
+    "reason": "generation only, no source footage"
   },
   {
     "repo": "adunext/adu-motion-video",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "lumtekvn/lumreels",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "fendouai/ViralForge",
-    "status": "todo",
-    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
+    "status": "rejected",
+    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills",
+    "reason": "generation only: replicates a reference's structure as new content, no source footage editing"
   },
   {
     "repo": "hassancs91/claude-faceless-shorts-creator",
-    "status": "todo",
-    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
+    "status": "rejected",
+    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills",
+    "reason": "generation only, no source footage"
   },
   {
     "repo": "Yuuhann1999/agent-storyboard",
-    "status": "todo",
-    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
+    "status": "rejected",
+    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills",
+    "reason": "storyboard and asset generation only, no footage editing"
   },
   {
     "repo": "PopostAI/popost",
-    "status": "todo",
-    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
+    "status": "rejected",
+    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills",
+    "reason": "generation only: remakes a reference post as new content, no editing of your footage"
   },
   {
     "repo": "soyenriquerocha/editor-pro-max",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "0xS4N4TG/papercut-explainer",
-    "status": "todo",
-    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
+    "status": "rejected",
+    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills",
+    "reason": "generation only, no source footage"
   },
   {
     "repo": "mattypark/Motion-graphics-skill",
-    "status": "todo",
-    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
+    "status": "rejected",
+    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills",
+    "reason": "copy of Miftahul-Islam-Efaz/Motion-graphics-skill (original now 404); all rights reserved, no license"
   },
   {
     "repo": "Cuongyd196/remotion-cuongit-template",
-    "status": "todo",
-    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
+    "status": "rejected",
+    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills",
+    "reason": "generation only, no source footage (Remotion explainer templates)"
   },
   {
     "repo": "openclaw-easy/ViralMint",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "haiderfarooq3/paper-reel",
-    "status": "todo",
-    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
+    "status": "rejected",
+    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills",
+    "reason": "generation only, no source footage (cut-paper explainer reels from a topic)"
   },
   {
     "repo": "Chamanrajragu/purffle-shorts",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "SpaceZephyr/map-motion",
-    "status": "todo",
-    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
+    "status": "rejected",
+    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills",
+    "reason": "generation only, no source footage (map animations)"
   },
   {
     "repo": "pddamq/ReelFlow",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "pycodebr/heditor",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "jaxxchen003/book-video-factory",
-    "status": "todo",
-    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
+    "status": "rejected",
+    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills",
+    "reason": "generation only, no source footage (book-review videos from generated/collected assets)"
   },
   {
     "repo": "luispablovillasenor-afk/shorts-animados-claude",
-    "status": "todo",
-    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
+    "status": "rejected",
+    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills",
+    "reason": "generation only, no source footage (3D animated shorts)"
   },
   {
     "repo": "BetaVersionHQ/beta-version-toon-studio",
-    "status": "todo",
-    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
+    "status": "rejected",
+    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills",
+    "reason": "generation only, no source footage (Blender cartoon shorts)"
   },
   {
     "repo": "HeyChengC/bighead-collage",
-    "status": "todo",
-    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
+    "status": "rejected",
+    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills",
+    "reason": "generation only, no source footage (character collage shorts from a script)"
   },
   {
     "repo": "gitroomhq/postiz-content-skills",
-    "status": "todo",
-    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
+    "status": "rejected",
+    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills",
+    "reason": "generation only, no source footage (AI avatar presenter and generated b-roll from an article)"
   },
   {
     "repo": "enraidev/lyricsenrai",
-    "status": "todo",
-    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
+    "status": "rejected",
+    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills",
+    "reason": "generation only, no source footage (lyric videos from a song; reference video only used for style)"
   },
   {
     "repo": "ymybxx/SoloMCN",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "Maartenlouis/remotion-ads",
-    "status": "todo",
-    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
+    "status": "rejected",
+    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills",
+    "reason": "generation only, no source footage (Remotion ads and explainers)"
   },
   {
     "repo": "threeaus/creator-style-kit",
-    "status": "todo",
-    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
+    "status": "rejected",
+    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills",
+    "reason": "generation only, no source footage (HyperFrames motion-graphic styles)"
   },
   {
     "repo": "liangdabiao/story-handdrawn-video",
-    "status": "todo",
-    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
+    "status": "rejected",
+    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills",
+    "reason": "generation only, no source footage (text-to-video story shorts)"
   },
   {
     "repo": "pyang5166/gbro-collage-info",
-    "status": "todo",
-    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
+    "status": "rejected",
+    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills",
+    "reason": "generation only, no source footage (info animations from a voiceover script)"
   },
   {
     "repo": "Phucanh-MRT/mrtkeyword",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "SyedBahjat/claude-stickman-shorts",
-    "status": "todo",
-    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
+    "status": "rejected",
+    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills",
+    "reason": "generation only, no source footage (stick-figure animated shorts; reference video only analyzed)"
   },
   {
     "repo": "iart-ai/tiktok-video-skills",
-    "status": "todo",
-    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
+    "status": "rejected",
+    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills",
+    "reason": "generation only, no source footage (captions render over a voiceover, not existing video)"
   },
   {
     "repo": "aaksa/facecammaxxing",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "Matteoikarieth96/cartoon-shorts-skill",
-    "status": "todo",
-    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
+    "status": "rejected",
+    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills",
+    "reason": "generation only, no source footage"
   },
   {
     "repo": "klsoen/opus-js-animations",
-    "status": "todo",
-    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
+    "status": "rejected",
+    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills",
+    "reason": "generation only, no source footage"
   },
   {
     "repo": "yammaku/typewriter-video",
-    "status": "todo",
-    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
+    "status": "rejected",
+    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills",
+    "reason": "generation only, no source footage (A-roll auto editing is only on the roadmap)"
   },
   {
     "repo": "TryWorld2026/paper-algorithm",
-    "status": "todo",
-    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
+    "status": "rejected",
+    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills",
+    "reason": "generation only, no source footage (TTS voiceover videos)"
   },
   {
     "repo": "social-media-skills/remotion-shorts-skill",
-    "status": "todo",
-    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
+    "status": "rejected",
+    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills",
+    "reason": "generation only, no source footage (README says it does not edit existing footage)"
   },
   {
     "repo": "Dancan254/shenghua",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "playlikemen/roblox-reels-skill",
-    "status": "todo",
-    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
+    "status": "rejected",
+    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills",
+    "reason": "generation only, no source footage"
   },
   {
     "repo": "ww-w-ai/super-video-agent",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "artemiimillier/skill-multik",
-    "status": "todo",
-    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
+    "status": "rejected",
+    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills",
+    "reason": "generation only, no source footage (Remotion explainer cartoons)"
   },
   {
     "repo": "ghost1412/shorts-generator",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "MuhammadaliMS/pixel-studio",
-    "status": "todo",
-    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
+    "status": "rejected",
+    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills",
+    "reason": "generation only, no source footage (pixel-art animations drawn in code)"
   },
   {
     "repo": "ouerf-man/kinetic-editorial-skill",
-    "status": "todo",
-    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
+    "status": "rejected",
+    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills",
+    "reason": "generation only, no source footage (kinetic caption reels from a voiceover and images)"
   },
   {
     "repo": "V413havai/vaibhav-video-editor",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "TheNoumanDev/zero-dollar-studio",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "RahmanBuildsAI/ravyn-reel-kit",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "intelligent-iterations/ii-content-engine",
-    "status": "todo",
-    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
+    "status": "rejected",
+    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills",
+    "reason": "generation only, no source footage (Grok-generated clips and carousels)"
   },
   {
     "repo": "iamajmeena/pro-motion-editor-skill",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "isaachang/motion-video-workflow",
-    "status": "todo",
-    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
+    "status": "rejected",
+    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills",
+    "reason": "generation only, no source footage (code-rendered motion video from a voiceover)"
   },
   {
     "repo": "yuwenbin121/book-video-production-skill",
-    "status": "todo",
-    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
+    "status": "rejected",
+    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills",
+    "reason": "generation only, no source footage (book videos built from research, TTS and new visuals)"
   },
   {
     "repo": "generalizingai/shadowcast",
-    "status": "todo",
-    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
+    "status": "rejected",
+    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills",
+    "reason": "generation only, no source footage (faceless channel episodes from scripts, TTS and code graphics)"
   },
   {
     "repo": "JosuaZxz/ricks-clip-skill",
-    "status": "todo",
-    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
+    "status": "rejected",
+    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills",
+    "reason": "generation only, no source footage (animated story shorts from Blender/Remotion)"
   },
   {
     "repo": "adriiita/vertical-video-editing-skill",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "wendymardigian-prog/Editor-IA-Pro",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "Samin12/samin-reel-engine-plugin",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "miguelcotrinaia/claude-skills-shorts-animados",
-    "status": "todo",
-    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
+    "status": "rejected",
+    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills",
+    "reason": "generation only, no source footage (animated character shorts from a topic)"
   },
   {
     "repo": "XuHo-IT/Content-Agent-Kit",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
   },
   {
     "repo": "enraidev/antigravity-animation-skills",
-    "status": "todo",
-    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
+    "status": "rejected",
+    "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills",
+    "reason": "generation only, no source footage (3D cartoon and Minecraft shorts; captions skill outputs a green-screen overlay)"
   },
   {
     "repo": "mcdenil-skills/AutoMontage-Agent",
-    "status": "todo",
+    "status": "added",
     "source": "Listed under Shorts & social in zhuyansen/awesome-claude-video-skills"
   },
   {
@@ -6897,6 +6935,26 @@
   },
   {
     "repo": "kajisho5/transcription-skill",
+    "status": "todo",
+    "source": "Found while reviewing another candidate, 2026-12-15"
+  },
+  {
+    "repo": "iart-ai/talking-head-skills",
+    "status": "todo",
+    "source": "Found while reviewing another candidate, 2026-12-15"
+  },
+  {
+    "repo": "feitangyuan/onetake",
+    "status": "todo",
+    "source": "Found while reviewing another candidate, 2026-12-15"
+  },
+  {
+    "repo": "aipauloshimas/kinetic-multicam",
+    "status": "todo",
+    "source": "Found while reviewing another candidate, 2026-12-15"
+  },
+  {
+    "repo": "robonuggets/hyperframes-helper",
     "status": "todo",
     "source": "Found while reviewing another candidate, 2026-12-15"
   }

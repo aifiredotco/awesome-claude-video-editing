@@ -43,3 +43,15 @@ hyperframes skill talking head
 opencut mcp
 remotion talking head claude skill
 npx skills add video editing
+talking head motion graphics skill topic:agent-skills
+douyin mcp clip highlight
+talking head reel agent skill hyperframes
+podcast clipping mcp server
+talking head effects skill claude code codex
+直拍 混剪 卡点 skill
+fancam montage beat sync agent
+talking head effects skill remotion
+green screen presenter agent skill
+topic:agent-skills talking-head
+topic:claude-skills talking-head reel edit
+codex plugin reel editing b-roll
