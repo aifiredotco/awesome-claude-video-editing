@@ -1206,73 +1206,78 @@
   },
   {
     "repo": "yuzhang-zhong/roblox-style-video",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: video editing claude skill",
     "stars": 24,
-    "description": "Make Roblox-style videos from a script. Free local MP4 rendering, R6/R15 character direction, storyboards, optional AI video prompts and clip editing. Agent Skill for Claude Code and Codex."
+    "description": "Make Roblox-style videos from a script. Free local MP4 rendering, R6/R15 character direction, storyboards, optional AI video prompts and clip editing. Agent Skill for Claude Code and Codex.",
+    "reason": "generation only, no source footage (renders Roblox-style videos from a script and assembles AI clips it planned)"
   },
   {
     "repo": "iamaanahmad/agents-video-editing-skills",
-    "status": "todo",
+    "status": "added",
     "source": "search: video editing claude skill",
     "stars": 23,
     "description": "AI Video editing skills for agents: Claude Code, Codex, Kiro, Copilot, Antigravity, Windsurf, Cursor, Zed. FFmpeg, Remotion, moviepy, captions, voiceover, export."
   },
   {
     "repo": "rahadexe/agent-video-editor",
-    "status": "todo",
+    "status": "added",
     "source": "search: video editing claude skill",
     "stars": 23,
     "description": "Local, open-source video editing pipeline and agent skills for Antigravity, Claude Code, Cursor, and Codex. Dual-mode raw cut, motion graphics, and Remotion 4."
   },
   {
     "repo": "charlie947/reel-editing-skills",
-    "status": "todo",
+    "status": "added",
     "source": "search: video editing claude skill",
     "stars": 22,
     "description": "41 Claude Code skills to edit to-camera videos: 21 editing skills plus 20 one-command effects on your own clip."
   },
   {
     "repo": "generalizingai/claude-animated-documentary-skill",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: video editing claude skill",
     "stars": 21,
-    "description": "Free Claude skill: make cartoon documentaries entirely in code (no AI video). Characters, layered sets, camera and edit in Remotion; ElevenLabs narration."
+    "description": "Free Claude skill: make cartoon documentaries entirely in code (no AI video). Characters, layered sets, camera and edit in Remotion; ElevenLabs narration.",
+    "reason": "generation only, no source footage"
   },
   {
     "repo": "codewithsuraj33-sketch/suraj-ai-skills",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: video editing claude skill",
     "stars": 21,
-    "description": "66 AI Agent Skills Mega Pack (AntiGem, Antigravity, Claude Code, Codex, OpenCode) - Video Editing, Motion Graphics, REA, Coding & Cloud"
+    "description": "66 AI Agent Skills Mega Pack (AntiGem, Antigravity, Claude Code, Codex, OpenCode) - Video Editing, Motion Graphics, REA, Coding & Cloud",
+    "reason": "generation only, no source footage (general skill bundle; video skills are motion graphics, mostly third-party skills)"
   },
   {
     "repo": "Erickuby/Social-Media-Autoposting-With-Claude-Code",
-    "status": "todo",
+    "status": "added",
     "source": "search: video editing claude skill",
     "stars": 19,
     "description": "AI-powered social media content creation and distribution system built on Claude Code. Post to YouTube, Instagram, TikTok, and Facebook with 17 skills, face-tracking video editing, and brand voice DNA"
   },
   {
     "repo": "Devin-AXIS/iPolloWork",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: video edit agent skill",
     "stars": 7506,
-    "description": "An enterprise collaboration platform for people and multi-agent teams, built on the open-source DeepSeek Harness. Shared projects, plugins and Skills, integrated messaging, and editable code, document"
+    "description": "An enterprise collaboration platform for people and multi-agent teams, built on the open-source DeepSeek Harness. Shared projects, plugins and Skills, integrated messaging, and editable code, document",
+    "reason": "general agent workspace; editing existing video is not a documented feature"
   },
   {
     "repo": "blotato/contentskills",
-    "status": "todo",
+    "status": "added",
     "source": "search: video edit agent skill",
     "stars": 818,
     "description": "Content Skills for AI Agents: create videos, edit videos, full video editor, write scripts, 1000+ effects, post to social media, and create DM automations. Ready-to-deploy whitelabel for your agency &"
   },
   {
     "repo": "mirage-hq/Tesseract",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: video edit agent skill",
     "stars": 412,
-    "description": "Tesseract by Mirage — CLI releases and agent skills for creating and editing videos."
+    "description": "Tesseract by Mirage — CLI releases and agent skills for creating and editing videos.",
+    "reason": "core CLI is a closed-source binary; the repo holds only the skill"
   },
   {
     "repo": "gokayfem/video-to-blender",
@@ -1346,70 +1351,73 @@
   },
   {
     "repo": "MendesCorporation/ai-promo-video",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: video edit agent skill",
     "stars": 20,
-    "description": "A skill and MCP server that enables AI agents to autonomously create complete promotional videos, including scripts, visuals, editing and final export."
+    "description": "A skill and MCP server that enables AI agents to autonomously create complete promotional videos, including scripts, visuals, editing and final export.",
+    "reason": "generation only: builds promo videos from a product URL with motion graphics; footage editing is a side step, not the purpose"
   },
   {
     "repo": "kmilo93sd/agent-video-editor",
-    "status": "todo",
+    "status": "added",
     "source": "search: video edit agent skill",
     "stars": 19,
     "description": "Editing judgment for AI agents: pacing, cuts, captions, audio, color and thumbnails for any video type, plus 128 CC0 sounds, 26 CC0 graphics and a meme rights reference. Agent Skills format."
   },
   {
     "repo": "euri16/ai-skills",
-    "status": "todo",
+    "status": "added",
     "source": "search: video edit agent skill",
     "stars": 19,
     "description": "Reusable Agent Skills for building with AI beyond code: video editing, writing and content workflows"
   },
   {
     "repo": "Mrmppro/persian-video-skill",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: video edit agent skill",
     "stars": 17,
-    "description": "Free skill: edit Persian (Farsi) videos with AI agents (Antigravity, Claude Code, Codex) and HyperFrames — RTL, joined letters, correct captions, brand interview, notes as rules"
+    "description": "Free skill: edit Persian (Farsi) videos with AI agents (Antigravity, Claude Code, Codex) and HyperFrames — RTL, joined letters, correct captions, brand interview, notes as rules",
+    "reason": "input is a voice file, script and images rendered with HyperFrames; no source video (talking-head editing listed as future work)"
   },
   {
     "repo": "timurkhakhalev/video-production-cli",
-    "status": "todo",
+    "status": "added",
     "source": "search: video edit agent skill",
     "stars": 16,
     "description": "Go CLI for agent-driven video editing, with bundled skills"
   },
   {
     "repo": "kingbootoshi/video-alchemy",
-    "status": "todo",
+    "status": "added",
     "source": "search: video edit agent skill",
     "stars": 16,
     "description": "Talk into a camera, get back a publish-ready video. AI-agent video editing: word-level transcription, cuts as JSON, Remotion captions + b-roll. Claude Code skill + ChatGPT instructions included."
   },
   {
     "repo": "playlikeboy/video-studio",
-    "status": "todo",
+    "status": "added",
     "source": "search: video edit agent skill",
     "stars": 16,
     "description": "AI-native video editing toolkit and Claude Code Skill for fast, repeatable, agentic video workflows."
   },
   {
     "repo": "kajisho5/video-editing-skill",
-    "status": "todo",
+    "status": "added",
     "source": "search: video edit agent skill",
     "stars": 15,
     "description": "Agent skill that executes typed video-edit requests deterministically via ffmpeg-skill and validates the result."
   },
   {
     "repo": "speechlab0210/tutorial-video-skill",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: video edit agent skill",
     "stars": 14,
-    "description": "A general AI agent skill for coherent, accurate, editable course videos across subjects."
+    "description": "A general AI agent skill for coherent, accurate, editable course videos across subjects.",
+    "reason": "generation only: builds course videos from notes, slides and narration; no source footage"
   },
   {
     "repo": "argus-metis/hermes-video-editing",
-    "status": "todo",
+    "status": "added",
     "source": "search: video edit agent skill",
     "stars": 13,
     "description": "Professional video editing skill for Hermes Agent — AI captioning, silence removal, scene detection, stabilisation, smart reframing, and more. All free and open source."
@@ -1486,73 +1494,77 @@
   },
   {
     "repo": "cathrynlavery/yap-studio",
-    "status": "todo",
+    "status": "added",
     "source": "search: claude code video editor",
     "stars": 95,
     "description": "The video editor you never have to learn. An agent in Claude Code edits your videos on your Mac, and you leave notes from your phone."
   },
   {
     "repo": "dongnguyenvie/BashCut",
-    "status": "todo",
+    "status": "added",
     "source": "search: claude code video editor",
     "stars": 80,
     "description": "Native macOS video editor that coding agents can drive: everything the UI does, Claude Code and Codex can do through the bashcut CLI or MCP server. Layered timeline, captions, voiceover, plugins."
   },
   {
     "repo": "imgly/codesign",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: claude code video editor",
     "stars": 50,
-    "description": "CoDesign gives AI agents like Claude Code, Codex and PI a real design engine for genuine, editable designs, not flat images. Bring in what you have: InDesign, Photoshop, PowerPoint and PDF files stay "
+    "description": "CoDesign gives AI agents like Claude Code, Codex and PI a real design engine for genuine, editable designs, not flat images. Bring in what you have: InDesign, Photoshop, PowerPoint and PDF files stay ",
+    "reason": "design engine for posters and layouts; no editing of existing footage"
   },
   {
     "repo": "metiutek/editorvideo-ai",
-    "status": "todo",
+    "status": "added",
     "source": "search: claude code video editor",
     "stars": 48,
     "description": "Tell an AI to edit your video and watch it happen. A real non-linear editor with a timeline, plus 83 tools an agent can call over MCP — works with Claude Code, Cursor and Codex. Runs locally on a dete"
   },
   {
     "repo": "blazejkustra/uncut",
-    "status": "todo",
+    "status": "added",
     "source": "search: claude code video editor",
     "stars": 42,
     "description": "Open-source AI video editor for macOS: your Claude Code or Codex edits on a real timeline"
   },
   {
     "repo": "brewed-ops/KapeCut",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: claude code video editor",
     "stars": 30,
-    "description": "A motion design and video editor for Claude Code: Claude writes every Scene as code"
+    "description": "A motion design and video editor for Claude Code: Claude writes every Scene as code",
+    "reason": "generation only, no source footage (motion design written as code)"
   },
   {
     "repo": "Mas-inx/lumen-ai-video-editor",
-    "status": "todo",
+    "status": "added",
     "source": "search: claude code video editor",
     "stars": 25,
     "description": "Open-source AI video editor for Windows: timeline editing, frame-exact export, on-device Whisper captions, Blender and HyperFrames motion graphics, and an AI Copilot (Claude Code, Codex, OpenAI, Gemin"
   },
   {
     "repo": "mackswendhell/motion-code",
-    "status": "todo",
+    "status": "added",
     "source": "search: claude code video editor",
     "stars": 23,
     "description": "Vídeos animados feitos 100% em código, com voz por IA, e um editor para os vídeos que você grava (Studio, em Remotion). Estilos 2D em Canvas e 3D no Blender, conduzidos pelo Claude Code."
   },
   {
     "repo": "mikehalleen/the-halleen-machine",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: claude code video editor",
     "stars": 20,
-    "description": "Agent-first, mobile-first AI video studio on ComfyUI. Go from a brief to a finished video — generate, edit, and publish to YouTube. More than a generation manager: an AI-driven editor a client-neutral"
+    "description": "Agent-first, mobile-first AI video studio on ComfyUI. Go from a brief to a finished video — generate, edit, and publish to YouTube. More than a generation manager: an AI-driven editor a client-neutral",
+    "reason": "generation only, no source footage (ComfyUI generation manager)"
   },
   {
     "repo": "mostafaibrahem847-sudo/motion-skill",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: claude code video editor",
     "stars": 19,
-    "description": "A working library of motion-graphics technique records: frame-accurate breakdowns of real videos and complete build guides you can hand straight to a human editor or an AI coding agent.  Every number "
+    "description": "A working library of motion-graphics technique records: frame-accurate breakdowns of real videos and complete build guides you can hand straight to a human editor or an AI coding agent.  Every number ",
+    "reason": "generation only, no source footage (motion-graphics build guides)"
   },
   {
     "repo": "leodavincs/kurgu",
@@ -7002,6 +7014,11 @@
   },
   {
     "repo": "iamajmeena/neonclipping",
+    "status": "todo",
+    "source": "Found while reviewing another candidate, 2026-12-15"
+  },
+  {
+    "repo": "kajisho5/media-analysis-skill",
     "status": "todo",
     "source": "Found while reviewing another candidate, 2026-12-15"
   }

@@ -73,7 +73,7 @@ function row(e) {
   return `| [${e.repo}](https://github.com/${e.repo})<br><sub>⭐ ${k(e.stars)} · ${e.pushed} · ${esc(e.license)}</sub> | ${esc(e.what)}<br><sub>**In:** ${esc(e.input)} → **Out:** ${esc(e.output)}</sub><br><sub>${esc(tags)}</sub>${note} | ${needs} | ${works} |`;
 }
 
-export function render(entries) {
+export function render(entries, queue) {
   const by = new Map(CATEGORIES.map(c => [c.id, []]));
   for (const e of entries) by.get(e.category)?.push(e);
   for (const list of by.values()) list.sort((a, b) => b.stars - a.stars || a.repo.localeCompare(b.repo));
@@ -82,7 +82,14 @@ export function render(entries) {
   const picks = entries.filter(e => e.pick).sort((a, b) => a.pick - b.pick);
 
   const out = [];
-  out.push(`**${entries.length} repos** reviewed so far · ${tested} tested by hand · notes checked against each repo's own README.`, '');
+  out.push(`**${entries.length} repos** listed · ${tested} tested by hand · every note checked against the repo's own README.`, '');
+  if (queue) {
+    const n = x => x.toLocaleString('en-US');
+    out.push(
+      `**Review progress:** ${n(entries.length + queue.rejected)} repos reviewed: ${n(entries.length)} listed, ${n(queue.rejected)} not included (each with its reason in [data/candidates.json](data/candidates.json)). ${n(queue.todo)} candidates are still in the queue.`,
+      '',
+    );
+  }
   if (picks.length) {
     out.push('## Start here', '');
     const medal = ['🥇', '🥈', '🥉'];
@@ -108,4 +115,10 @@ export function splice(readme, block) {
   const j = readme.indexOf(b);
   if (i < 0 || j < i) throw new Error('README is missing the LIST markers');
   return readme.slice(0, i + a.length) + '\n' + block + '\n' + readme.slice(j);
+}
+
+export function queueStats(candidates) {
+  const count = s => candidates.filter(c => c.status === s).length;
+  const todo = count('todo') + count('blocked');
+  return { todo, rejected: count('rejected') };
 }

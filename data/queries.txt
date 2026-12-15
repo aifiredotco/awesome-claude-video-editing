@@ -70,3 +70,10 @@ screen recording zoom captions agent skill
 talking head skill punch-in filler removal
 claude skill karaoke subtitles reel
 agent skill retakes cut whisper word timestamps
+raw-cut retakes silence agent skill
+tsrct video editing skill
+hermes agent video editing skill
+screencast retake removal agent cli
+agent skills video edit decision list json ffmpeg
+topic:video-editor topic:mcp-server
+agent video editor timeline claude code codex

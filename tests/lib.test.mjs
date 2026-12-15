@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { validate, render, splice, CATEGORIES } from '../scripts/lib.mjs';
+import { validate, render, splice, queueStats, CATEGORIES } from '../scripts/lib.mjs';
 
 const ok = (over = {}) => ({
   repo: 'acme/cutter',
@@ -69,4 +69,18 @@ test('splice replaces only the generated block', () => {
   const out = splice(readme, 'new');
   assert.equal(out, 'head\n<!-- LIST:START -->\nnew\n<!-- LIST:END -->\ntail');
   assert.throws(() => splice('no markers', 'x'));
+});
+
+test('review progress counts the queue and is left out when no queue is given', () => {
+  const q = queueStats([
+    { repo: 'a/1', status: 'added' },
+    { repo: 'a/2', status: 'rejected' },
+    { repo: 'a/3', status: 'todo' },
+    { repo: 'a/4', status: 'blocked' },
+  ]);
+  assert.deepEqual(q, { todo: 2, rejected: 1 });
+  const md = render([ok()], { todo: 1500, rejected: 1 });
+  assert.ok(md.includes('**Review progress:** 2 repos reviewed: 1 listed, 1 not included'));
+  assert.ok(md.includes('1,500 candidates are still in the queue.'));
+  assert.ok(!render([ok()]).includes('Review progress'));
 });

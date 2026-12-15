@@ -3,7 +3,7 @@
 // Usage: node scripts/build-readme.mjs [--check]
 //   --check  fail if the README is out of date (no write)
 import { readFileSync, writeFileSync } from 'node:fs';
-import { validate, render, splice } from './lib.mjs';
+import { validate, render, splice, queueStats } from './lib.mjs';
 
 const root = new URL('..', import.meta.url);
 const entries = JSON.parse(readFileSync(new URL('data/repos.json', root), 'utf8'));
@@ -14,7 +14,8 @@ if (errs.length) {
 }
 const path = new URL('README.md', root);
 const before = readFileSync(path, 'utf8');
-const after = splice(before, render(entries));
+const candidates = JSON.parse(readFileSync(new URL('data/candidates.json', root), 'utf8'));
+const after = splice(before, render(entries, queueStats(candidates)));
 if (process.argv.includes('--check')) {
   if (before !== after) {
     console.error('README.md is out of date. Run: npm run build');
