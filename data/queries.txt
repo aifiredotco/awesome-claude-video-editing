@@ -110,3 +110,13 @@ agent skill reels talking head editor ffmpeg whisper
 davinci resolve mcp server
 bilingual subtitle burn-in claude skill
 talking-head video post-production claude code skill
+MCP server video editor timeline agent
+Apify actor video captions whisper
+claude code skill remove filler words talking head
+fcpxml export agent skill silence removal
+FocuSee screen recording agent skill
+talking head retake removal skill
+mcp server long video to vertical shorts
+claude code skill clip podcast into shorts captions
+claude code skill podcast clips ffmpeg whisper
+agent skill vertical reframe face tracking captions

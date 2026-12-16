@@ -2853,644 +2853,692 @@
   },
   {
     "repo": "muayadjamal/flow-video-recorder",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: captions agent skill",
     "stars": 13,
-    "description": "Agent skill: record narrated, captioned demo videos of web (Playwright) and native iOS (Maestro) apps, with ElevenLabs voice-over and motion graphics"
+    "description": "Agent skill: record narrated, captioned demo videos of web (Playwright) and native iOS (Maestro) apps, with ElevenLabs voice-over and motion graphics",
+    "reason": "generation only, no source footage (records its own app demos; SKILL.md says it is not for editing existing video)"
   },
   {
     "repo": "OthmanAdi/humanizer-semitic",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: captions agent skill",
     "stars": 12,
-    "description": "Arabic and Hebrew AI text humanizer and writing skills. Draft and edit articles, ads, captions, online posts and emails in Modern Standard Arabic, Egyptian Arabic, Levantine Arabic and Modern Hebrew. "
+    "description": "Arabic and Hebrew AI text humanizer and writing skills. Draft and edit articles, ads, captions, online posts and emails in Modern Standard Arabic, Egyptian Arabic, Levantine Arabic and Modern Hebrew. ",
+    "reason": "not a video editing tool"
   },
   {
     "repo": "hadi-a-azeez/viral-agent",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: captions agent skill",
     "stars": 11,
-    "description": "Five free Claude skills that make faceless reels: find what's working, write the script, animate it in code, add voice and captions, and check the hook before you post."
+    "description": "Five free Claude skills that make faceless reels: find what's working, write the script, animate it in code, add voice and captions, and check the hook before you post.",
+    "reason": "generation only, no source footage"
   },
   {
     "repo": "TomGranot/watch-video",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: captions agent skill",
     "stars": 11,
-    "description": "An Agent Skill that understands local and directly downloadable videos using platform captions and timestamped frame analysis."
+    "description": "An Agent Skill that understands local and directly downloadable videos using platform captions and timestamped frame analysis.",
+    "reason": "not a video editing tool"
   },
   {
     "repo": "muhammad-hassan-ahmad/scriptreel",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: captions agent skill",
     "stars": 11,
-    "description": "Make launch, promo & sale videos from a script — free and local on macOS, Windows & Linux. AI voiceover, word-timed captions, 3D models, music. Agent Skill for Claude Code."
+    "description": "Make launch, promo & sale videos from a script — free and local on macOS, Windows & Linux. AI voiceover, word-timed captions, 3D models, music. Agent Skill for Claude Code.",
+    "reason": "generation only, no source footage"
   },
   {
     "repo": "tonyprots/motion-film-skill",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: captions agent skill",
     "stars": 10,
-    "description": "Turn a report, a deck or a product into a voice-led motion film, written in code by your AI agent. Skill for Claude Code, Codex and any agent: AI voiceover, beat-synced animation, captions, critic rou"
+    "description": "Turn a report, a deck or a product into a voice-led motion film, written in code by your AI agent. Skill for Claude Code, Codex and any agent: AI voiceover, beat-synced animation, captions, critic rou",
+    "reason": "generation only, no source footage"
   },
   {
     "repo": "AlexAnsart/demo-studio",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: captions agent skill",
     "stars": 10,
-    "description": "Agent skills that turn any web app into a polished, narrated demo video — Playwright capture, smart zooms, ElevenLabs voiceover, Whisper sync and burned captions."
+    "description": "Agent skills that turn any web app into a polished, narrated demo video — Playwright capture, smart zooms, ElevenLabs voiceover, Whisper sync and burned captions.",
+    "reason": "generation only, no source footage (records a web app with Playwright to make a new demo video)"
   },
   {
     "repo": "dylan-buck/Clippos",
-    "status": "todo",
+    "status": "added",
     "source": "search: captions agent skill",
     "stars": 9,
     "description": "Hermes-first agent skill that turns long videos into captioned, viral-ready social clips — local engine, agent does the editorial."
   },
   {
     "repo": "tubeagentkit/youtube-transcript-hermes-plugin",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: captions agent skill",
     "stars": 9,
-    "description": "Hermes Agent plugin: YouTube transcripts, video search, channel and playlist browsing via a remote MCP server, with four skills."
+    "description": "Hermes Agent plugin: YouTube transcripts, video search, channel and playlist browsing via a remote MCP server, with four skills.",
+    "reason": "not a video editing tool"
   },
   {
     "repo": "amliuyong/html-to-explainer-video",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: captions agent skill",
     "stars": 8,
-    "description": "Agent Skill：把任意主题做成带配音、词级字幕和 HTML/GSAP 动效画面的讲解视频（MP4）与封面；逐帧确定性渲染，画面按吐字时刻对位。Turn any topic into a narrated explainer video with word-level captions."
+    "description": "Agent Skill：把任意主题做成带配音、词级字幕和 HTML/GSAP 动效画面的讲解视频（MP4）与封面；逐帧确定性渲染，画面按吐字时刻对位。Turn any topic into a narrated explainer video with word-level captions.",
+    "reason": "generation only, no source footage"
   },
   {
     "repo": "btahir/reelbird",
-    "status": "todo",
+    "status": "added",
     "source": "search: auto captions mcp",
     "stars": 55,
     "description": "Free, open-source screen recorder for macOS. A share link the moment you stop, then auto-zoom, smooth cursor and captions under the same link. Native Swift, your own S3/R2 bucket, CLI and MCP server. "
   },
   {
     "repo": "maitrungduc1410/NativeScreen",
-    "status": "todo",
+    "status": "added",
     "source": "search: auto captions mcp",
     "stars": 46,
     "description": "Free, open-source screen recorder and demo video editor for macOS and Windows. Auto zooms, smooth cursor, captions, and a multi-track timeline."
   },
   {
     "repo": "yubraaj11/ffmpeg-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: auto captions mcp",
     "stars": 14,
     "description": "AI video editor MCP server powered by FFmpeg: auto captions, Instagram Reels / YouTube Shorts / TikTok formatting, beat-synced cuts, jump cuts, transitions, music and one-call video production for Cla"
   },
   {
     "repo": "brajendrak00068/agentic-ai-video-production",
-    "status": "todo",
+    "status": "added",
     "source": "search: auto captions mcp",
     "stars": 14,
     "description": "Levea OpenClaw AI Video Editor & MCP Server: autonomous natural-language video editing for viral clips, TikTok, Reels, YouTube Shorts, auto captions, subtitles, 9:16 vertical reframe, silence removal,"
   },
   {
     "repo": "mrxehmad/rednote-instagram-auto-uploader",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: auto captions mcp",
     "stars": 13,
-    "description": "A Python-based automation tool that bridges RedNote and Instagram. Automatically downloads videos from RedNote, processes them for Instagram compatibility, and uploads them as reels with smart caption"
+    "description": "A Python-based automation tool that bridges RedNote and Instagram. Automatically downloads videos from RedNote, processes them for Instagram compatibility, and uploads them as reels with smart caption",
+    "reason": "no agent angle; downloads and uploads reels, no editing"
   },
   {
     "repo": "AmirS2411/agentcut",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: auto captions mcp",
     "stars": 9,
-    "description": "Screen recorder built for AI agents, for macOS and Windows. MCP server for Claude Code and any MCP client: auto-zoom, click effects, step captions. Get a demo video and a step-by-step guide from one t"
+    "description": "Screen recorder built for AI agents, for macOS and Windows. MCP server for Claude Code and any MCP client: auto-zoom, click effects, step captions. Get a demo video and a step-by-step guide from one t",
+    "reason": "screen recorder that captures its own takes; does not edit existing footage"
   },
   {
     "repo": "Domica/CapRust",
-    "status": "todo",
+    "status": "added",
     "source": "search: auto captions mcp",
     "stars": 8,
     "description": "Fast free CapCut Windows alternative for short/long-form creators. Features: AI captions, auto-reframe, overlay stickers, overlay text, CLAP/OTIO plugins, LUT import, video shorts templates/presets, o"
   },
   {
     "repo": "laaielichter/Ai-edit-studio",
-    "status": "todo",
+    "status": "added",
     "source": "search: auto captions mcp",
     "stars": 7,
     "description": "Local-first video editor for AI agents and creators. 57 MCP tools: auto-edit, shorts, captions, music, QC. Footage never leaves your PC."
   },
   {
     "repo": "boqo-ai/boqo-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: auto captions mcp",
     "stars": 3,
     "description": "boqo, the autonomous AI agent for social media, over MCP for any agent harness: Claude, Claude Code, ChatGPT, Cursor, VS Code, Codex, Gemini CLI. Find videos, make captioned vertical clips, schedule a"
   },
   {
     "repo": "Aero25x/clipcut",
-    "status": "todo",
+    "status": "added",
     "source": "search: auto captions mcp",
     "stars": 2,
     "description": "Free, self-hosted AI video editor: edit video by editing text. Auto-picks the best take, cuts Shorts / Reels / TikTok, adds graphics and captions, writes YouTube titles and tags. Built-in MCP"
   },
   {
     "repo": "TaricaTarica/instagram-edits-agent-skills",
-    "status": "todo",
+    "status": "added",
     "source": "search: auto captions mcp",
     "stars": 2,
     "description": "The complete agent skill set for Instagram Edits for Mac. SKILL.md skills for Claude Code, Codex and Cursor that edit Instagram Reels with AI through the Edits MCP automation server: Cut Silences, aut"
   },
   {
     "repo": "saassteve/relay-studio",
-    "status": "todo",
+    "status": "added",
     "source": "search: auto captions mcp",
     "stars": 2,
     "description": "Open-source screen recorder and editor for Mac. Record screen and camera, trim on a timeline or edit by deleting words, auto-zoom, captions and titles, bring your own AI. Free, local-first, no time li"
   },
   {
     "repo": "jonathanmoore/tldl",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: auto captions mcp",
     "stars": 1,
-    "description": "TLDR for podcasts. MCP server that returns YouTube and Spotify podcast transcripts as markdown — using platform auto-captions, no LLM transcription."
+    "description": "TLDR for podcasts. MCP server that returns YouTube and Spotify podcast transcripts as markdown — using platform auto-captions, no LLM transcription.",
+    "reason": "not a video editing tool"
   },
   {
     "repo": "vaibhav-barman/live-clipper",
-    "status": "todo",
+    "status": "added",
     "source": "search: auto captions mcp",
     "stars": 1,
     "description": "Claude Code plugin: paste a stream link, get finished vertical shorts. 15 sub-agents, auto captions, approval-gated posting to YouTube & Instagram."
   },
   {
     "repo": "airdropfi/autoshort-mcp",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: auto captions mcp",
     "stars": 0,
-    "description": "AutoShort remote MCP server: turn an idea into a faceless short video (script, voiceover, captions, scenes) from any AI assistant"
+    "description": "AutoShort remote MCP server: turn an idea into a faceless short video (script, voiceover, captions, scenes) from any AI assistant",
+    "reason": "generation only, no source footage"
   },
   {
     "repo": "profblackie001-sys/PulseCut",
-    "status": "todo",
+    "status": "blocked",
     "source": "search: auto captions mcp",
     "stars": 0,
-    "description": "Full-stack AI multi-track video auto-editor with beat-to-SRT matching, ElevenLabs sound design, auto-captions, and a Remote MCP server (/mcp)."
+    "description": "Full-stack AI multi-track video auto-editor with beat-to-SRT matching, ElevenLabs sound design, auto-captions, and a Remote MCP server (/mcp).",
+    "reason": "No README (404); cannot tell how to run it or whether it has an agent angle."
   },
   {
     "repo": "Falcsdaniel101/autoclip-studio",
-    "status": "todo",
+    "status": "added",
     "source": "search: auto captions mcp",
     "stars": 0,
     "description": "Local short-form video editor with pause removal, Whisper captions, timeline editor, and an MCP server for AI coding agents (Claude Code, Codex and other MCP clients)."
   },
   {
     "repo": "ackhmez/automatedvideoapp-mcp",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: auto captions mcp",
     "stars": 0,
-    "description": "Docs for the Automated Video App MCP server — a hosted remote MCP server that makes narrated, captioned videos and edits them scene by scene."
+    "description": "Docs for the Automated Video App MCP server — a hosted remote MCP server that makes narrated, captioned videos and edits them scene by scene.",
+    "reason": "generation only, no source footage"
   },
   {
     "repo": "NoBanks/mux-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: auto captions mcp",
     "stars": 0,
     "description": "MCP server for Mux, the video infrastructure platform. 5 tools for fetching assets, clipping videos into shorts, monitoring live streams, pulling viewer analytics, and triggering auto-captions."
   },
   {
     "repo": "marizombie/screenrecords",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: auto captions mcp",
     "stars": 0,
-    "description": "Native macOS screen recorder with editor, teleprompter, auto-zooms, captions, voiceover, MCP for AI editing and more"
+    "description": "Native macOS screen recorder with editor, teleprompter, auto-zooms, captions, voiceover, MCP for AI editing and more",
+    "reason": "core is a closed-source binary"
   },
   {
     "repo": "ENT-E-Pro/video-to-captions-whisper",
-    "status": "todo",
+    "status": "added",
     "source": "search: auto captions mcp",
     "stars": 0,
     "description": "Video to SRT, VTT, TXT and word-level JSON from any video or audio URL with Whisper: auto language detection, translation, trim. Apify Actor for AI agents and automations."
   },
   {
     "repo": "eliftsolution-svg/automated-facebook-posting",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: auto captions mcp",
     "stars": 0,
-    "description": "A local Playwright MCP automation dashboard that monitors cricket news, creates Gemini graphics and SEO captions, and publishes verified posts to Facebook Pages on a schedule."
+    "description": "A local Playwright MCP automation dashboard that monitors cricket news, creates Gemini graphics and SEO captions, and publishes verified posts to Facebook Pages on a schedule.",
+    "reason": "not a video editing tool"
   },
   {
     "repo": "hojicha39/subtitle-qc-burnin-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: auto captions mcp",
     "stars": 0,
     "description": "Hosted MCP server docs for deterministic Subtitle QC (CPS/CPL/overlaps), SRT/VTT auto-repair, and FFmpeg caption burn-in."
   },
   {
     "repo": "DrBenedictPorkins/TitleCut",
-    "status": "todo",
+    "status": "added",
     "source": "search: auto captions mcp",
     "stars": 0,
     "description": "Native macOS editor for short social videos: timed titles, auto-captions, silence removal, and an MCP server for Claude Code."
   },
   {
     "repo": "auto-clipper/autoclipper-gemini-extension",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: auto captions mcp",
     "stars": 0,
-    "description": "Autoclipper for Gemini CLI: turn long videos into captioned short clips and publish them to TikTok, Instagram, and YouTube."
+    "description": "Autoclipper for Gemini CLI: turn long videos into captioned short clips and publish them to TikTok, Instagram, and YouTube.",
+    "reason": "core is a closed-source hosted service; repo only holds a Gemini CLI connector config"
   },
   {
     "repo": "shubhankar360/clip-shorts",
-    "status": "todo",
+    "status": "added",
     "source": "search: auto captions mcp",
     "stars": 0,
     "description": "Free auto-clipper: long videos → scored, captioned YouTube Shorts. Claude Code skills + MCP server."
   },
   {
     "repo": "FairoozAlamMahi/AutoShorts_AI",
-    "status": "todo",
+    "status": "added",
     "source": "search: auto captions mcp",
     "stars": 0,
     "description": "100% local AI pipeline to convert long-form videos into viral 9:16 Shorts & Reels. Orchestrated via AI agents (MCP/Claude) or run fully offline on 8GB VRAM with zero token costs. Faster-Whisper, kinet"
   },
   {
     "repo": "derhderhderh/generate-clips-for-tiktok-and-instagram",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: auto captions mcp",
     "stars": 0,
-    "description": "Generate viral-ready vertical clips from YouTube or local videos with auto-captions, smart cropping, and zero cloud dependency."
+    "description": "Generate viral-ready vertical clips from YouTube or local videos with auto-captions, smart cropping, and zero cloud dependency.",
+    "reason": "suspicious: README only says to download a zip, no agent angle"
   },
   {
     "repo": "deonmenezes/edit-ai",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: remove silence video agent",
     "stars": 4,
-    "description": "An AI harness for video editing. Describe the edit; an agent makes it on your real timeline through 16 MCP tools: remove silences, caption every clip with parallel sub-agents, cut to the beat, or writ"
+    "description": "An AI harness for video editing. Describe the edit; an agent makes it on your real timeline through 16 MCP tools: remove silences, caption every clip with parallel sub-agents, cut to the beat, or writ",
+    "reason": "no documented way to load your own footage; web editor demo built on a sample timeline"
   },
   {
     "repo": "agentino-os/agentino-skill-video-cut-silences",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: remove silence video agent",
     "stars": 0,
-    "description": "Remove silences from a video with inaudible crossfades. ffmpeg-only, no cloud."
+    "description": "Remove silences from a video with inaudible crossfades. ffmpeg-only, no cloud.",
+    "reason": "no agent angle: skill is for the Agentino runtime only, not Claude Code, Codex or MCP"
   },
   {
     "repo": "Huoshiyao/auto-video-editor",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: remove silence video agent",
     "stars": 0,
-    "description": "An intelligent video editing agent for personal vloggers - automatically cuts, removes silences, detects key moments, and generates optimized MP4 outputs."
+    "description": "An intelligent video editing agent for personal vloggers - automatically cuts, removes silences, detects key moments, and generates optimized MP4 outputs.",
+    "reason": "README is one line and the repo is a stub with no agent angle"
   },
   {
     "repo": "itsajchan/video-editor-powered-by-claude",
-    "status": "todo",
+    "status": "added",
     "source": "search: remove silence video agent",
     "stars": 0,
     "description": "AI-powered video cleanup agent built with Claude Agent SDK. Removes filler words, reduces echo/reverb, trims dead silence, and generates transcripts from raw MP4 recordings."
   },
   {
     "repo": "wang-builds/cutword",
-    "status": "todo",
+    "status": "added",
     "source": "search: filler words video cut",
     "stars": 17,
     "description": "CutWord (剪字) — 2.2MB native macOS transcript-based video editor & CLI: cut silence, filler words (um/uh) & NG retakes 100% offline"
   },
   {
     "repo": "grafup/Tribe-Video-Cleaner",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: filler words video cut",
     "stars": 13,
-    "description": "AI-powered video editor that automatically detects and removes filler words, silences, and double takes. Upload a video, review the transcript, and export a clean cut - no timeline editing needed."
+    "description": "AI-powered video editor that automatically detects and removes filler words, silences, and double takes. Upload a video, review the transcript, and export a clean cut - no timeline editing needed.",
+    "reason": "no agent angle; web app operated by hand"
   },
   {
     "repo": "AndersonAdelino/skills",
-    "status": "todo",
+    "status": "added",
     "source": "search: filler words video cut",
     "stars": 7,
     "description": "Claude Code skills for content creators. Cut silence from video, normalize audio, remove filler words."
   },
   {
     "repo": "matsumotoryosuke-dev/vidtighten",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: filler words video cut",
     "stars": 4,
-    "description": "Remove dead air and filler words from raw video, transcribe it, and export straight to Final Cut Pro."
+    "description": "Remove dead air and filler words from raw video, transcribe it, and export straight to Final Cut Pro.",
+    "reason": "no agent angle; desktop app"
   },
   {
     "repo": "aion88/derush",
-    "status": "todo",
+    "status": "added",
     "source": "search: filler words video cut",
     "stars": 4,
     "description": "Cut silences, filler words, stutters and false starts out of talking-head videos and audio. macOS, local, one-click app."
   },
   {
     "repo": "Draggypy/raw-to-reel",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: filler words video cut",
     "stars": 3,
-    "description": "Automatic talking-head video editor: cuts silences and filler words, burns in word-by-word subtitles, all local. Python + faster-whisper + ffmpeg. For Reels, TikTok, and Instagram."
+    "description": "Automatic talking-head video editor: cuts silences and filler words, burns in word-by-word subtitles, all local. Python + faster-whisper + ffmpeg. For Reels, TikTok, and Instagram.",
+    "reason": "no agent angle; standalone script"
   },
   {
     "repo": "aiwithmo/lesson-cut",
-    "status": "todo",
+    "status": "added",
     "source": "search: filler words video cut",
     "stars": 2,
     "description": "Claude Code plugin that cuts a long recorded lesson or screencast into a tight, captioned video: retakes, repeats, fillers, spoken \"delete this\" and dead air removed, cut edges kept out of words, chec"
   },
   {
     "repo": "qkirara/Smart-Cut",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: filler words video cut",
     "stars": 1,
-    "description": "AI-powered smart video editing for teaching recordings. Removes silence, stutters, filler words, and repeated sentences."
+    "description": "AI-powered smart video editing for teaching recordings. Removes silence, stutters, filler words, and repeated sentences.",
+    "reason": "no agent angle; standalone script"
   },
   {
     "repo": "Railly/vcut",
-    "status": "todo",
+    "status": "added",
     "source": "search: filler words video cut",
     "stars": 1,
     "description": "Agent-first CLI that cuts silences and filler words out of a recording."
   },
   {
     "repo": "Xiayuxuann/CutScript",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: filler words video cut",
     "stars": 1,
-    "description": "Edit video like a document — 100% local, open-source AI rough-cut studio that removes silences, filler words & bad takes, exporting to MP4, DaVinci & Premiere."
+    "description": "Edit video like a document — 100% local, open-source AI rough-cut studio that removes silences, filler words & bad takes, exporting to MP4, DaVinci & Premiere.",
+    "reason": "no agent angle"
   },
   {
     "repo": "astrospacelive-maker/cutscript",
-    "status": "todo",
+    "status": "added",
     "source": "search: filler words video cut",
     "stars": 1,
     "description": "Edit video by editing text. Remove filler words and pauses, clean up the sound, export losslessly. Runs on your computer, works with Claude (MCP). Free and open source."
   },
   {
     "repo": "maksims-sics/flowcut",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: filler words video cut",
     "stars": 1,
-    "description": "Desktop video editor that cuts silences and filler words for you to review: word timeline, smooth 6x review, one-pass renders"
+    "description": "Desktop video editor that cuts silences and filler words for you to review: word timeline, smooth 6x review, one-pass renders",
+    "reason": "no agent angle"
   },
   {
     "repo": "ather-techie/deadair",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: filler words video cut",
     "stars": 1,
-    "description": "Automated video-editing pipeline: upload a video, transcribe it, detect silence/filler words, and auto-render a tightened cut. FastAPI + ffmpeg + faster-whisper, hexagonal architecture."
+    "description": "Automated video-editing pipeline: upload a video, transcribe it, detect silence/filler words, and auto-render a tightened cut. FastAPI + ffmpeg + faster-whisper, hexagonal architecture.",
+    "reason": "no agent angle"
   },
   {
     "repo": "kevinreber/clip-cut-ai",
-    "status": "todo",
+    "status": "blocked",
     "source": "search: filler words video cut",
     "stars": 0,
-    "description": "Upload a video and let AI transcribe it, detect filler words, and highlight them in an interactive transcript. Click to delete or restore words, bulk-remove all fillers, and export a polished cut."
+    "description": "Upload a video and let AI transcribe it, detect filler words, and highlight them in an interactive transcript. Click to delete or restore words, bulk-remove all fillers, and export a polished cut.",
+    "reason": "No README in the repo (404); web app with no documented agent angle."
   },
   {
     "repo": "AnoushahWasif/video-auto-editor",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: filler words video cut",
     "stars": 0,
-    "description": "Local-first video editing: Whisper transcript, cut silences and filler words, pick chapters and clips, review before export"
+    "description": "Local-first video editing: Whisper transcript, cut silences and filler words, pick chapters and clips, review before export",
+    "reason": "no agent angle"
   },
   {
     "repo": "rafay99-epic/Crisp",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: filler words video cut",
     "stars": 0,
-    "description": "Native macOS app that auto-removes pauses and filler words from videos, producing tight jump-cuts."
+    "description": "Native macOS app that auto-removes pauses and filler words from videos, producing tight jump-cuts.",
+    "reason": "no agent angle"
   },
   {
     "repo": "zubu007/video_editor",
-    "status": "todo",
+    "status": "added",
     "source": "search: filler words video cut",
     "stars": 0,
     "description": "Automated podcast video editor: FastAPI + React. Transcribes video, detects filler words and silences, generates AI editing plans, burns animated captions, and renders cuts."
   },
   {
     "repo": "lagudafuadtosin/jump-cut",
-    "status": "todo",
+    "status": "added",
     "source": "search: filler words video cut",
     "stars": 0,
     "description": "Claude skill: auto edits your raw talking-head video. Cuts retakes, filler words and dead air, optional captions. YouTube 16:9 or Shorts, TikTok, Reels 9:16."
   },
   {
     "repo": "flyl1u/VideoCut",
-    "status": "todo",
+    "status": "added",
     "source": "search: filler words video cut",
     "stars": 0,
     "description": "An agent skill for Claude Code, Codex and other Agent Skills-compatible agents that rough-cuts FocuSee screen recordings from the transcript: cuts pauses, filler words and retakes, proofreads subtitle"
   },
   {
     "repo": "ZhehuanUnique/FlowCut",
-    "status": "todo",
+    "status": "added",
     "source": "search: filler words video cut",
     "stars": 0,
     "description": "A reusable AI skill for polishing Chinese talking-head videos: remove redundant filler words, refine pauses and breaths, and smooth jump cuts while preserving meaning, voice, and subtitles."
   },
   {
     "repo": "rajahmadkmal-bit/ai-video-editing-agent",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: filler words video cut",
     "stars": 0,
-    "description": "An AI-powered video editing agent that automatically cuts silences/filler words, generates captions, resizes for social media, inserts relevant B-roll footage, and adds background music — all from nat"
+    "description": "An AI-powered video editing agent that automatically cuts silences/filler words, generates captions, resizes for social media, inserts relevant B-roll footage, and adds background music — all from nat",
+    "reason": "no README"
   },
   {
     "repo": "lisenhuang/Umless",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: filler words video cut",
     "stars": 0,
-    "description": "✂️ On-device \"um\" remover for macOS and iOS. Finds filler words with Core ML, cuts them, keeps your video's exact format"
+    "description": "✂️ On-device \"um\" remover for macOS and iOS. Finds filler words with Core ML, cuts them, keeps your video's exact format",
+    "reason": "no agent angle (native macOS/iOS app)"
   },
   {
     "repo": "toprakminci-bit/sekans",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: filler words video cut",
     "stars": 0,
-    "description": "Sekans: free Windows video editor that cuts silences and filler words out of long recordings, writes captions and suggests chapters. Feedback and bug reports here."
+    "description": "Sekans: free Windows video editor that cuts silences and filler words out of long recordings, writes captions and suggests chapters. Feedback and bug reports here.",
+    "reason": "core is a closed-source binary; source not published"
   },
   {
     "repo": "helenlpang/talking-head-video-editor",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: filler words video cut",
     "stars": 0,
-    "description": "an AI-assisted video editor for talking head videos — the AI cuts filler words & bad takes, and captions, text effects, zoom/ken burns, sound effects & color all live in one tool (no more exporting ac"
+    "description": "an AI-assisted video editor for talking head videos — the AI cuts filler words & bad takes, and captions, text effects, zoom/ken burns, sound effects & color all live in one tool (no more exporting ac",
+    "reason": "no agent angle (web editor app)"
   },
   {
     "repo": "iliacoding/autocut",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: filler words video cut",
     "stars": 0,
-    "description": "auto cut is a web app for iOS to have a built in teleprompter which follows your words combined with a built in video editer and future plans to and a feature that cuts out filler words and breaks."
+    "description": "auto cut is a web app for iOS to have a built in teleprompter which follows your words combined with a built in video editer and future plans to and a feature that cuts out filler words and breaks.",
+    "reason": "no README; single HTML file, no agent angle"
   },
   {
     "repo": "victinjr199xs-cyber/openroughcut",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: filler words video cut",
     "stars": 0,
-    "description": "Open-source AI rough cuts for talking-head videos and podcasts: removes silences, filler words and repeated takes, captions, multicam podcast switching. Exports editable Premiere Pro / DaVinci Resolve"
+    "description": "Open-source AI rough cuts for talking-head videos and podcasts: removes silences, filler words and repeated takes, captions, multicam podcast switching. Exports editable Premiere Pro / DaVinci Resolve",
+    "reason": "no agent angle (CLI and Premiere panel for people)"
   },
   {
     "repo": "yogaandriram/MetisClip",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: long video to shorts agent",
     "stars": 3,
-    "description": "An autonomous AaaS (Agentic AI-as-a-Service) platform that automatically turns long-form YouTube videos into vertical Shorts, Reels, and TikToks. It handles everything end-to-end: from extraction and "
+    "description": "An autonomous AaaS (Agentic AI-as-a-Service) platform that automatically turns long-form YouTube videos into vertical Shorts, Reels, and TikToks. It handles everything end-to-end: from extraction and ",
+    "reason": "no agent angle (desktop app)"
   },
   {
     "repo": "FleoThing/LeMontage",
-    "status": "todo",
+    "status": "added",
     "source": "search: long video to shorts agent",
     "stars": 3,
     "description": "A pipeline-first workflow for clips, reels, TikToks, shorts, podcasts and long videos. Editing is plain YAML: an AI agent writes the pipeline, LeMontage renders it locally and never calls a model itse"
   },
   {
     "repo": "Longwave-Media/longwave-plugin",
-    "status": "todo",
+    "status": "added",
     "source": "search: long video to shorts agent",
     "stars": 1,
     "description": "Give any AI agent a creator's whole video pipeline: Shorts from long-form episodes, thumbnails, podcast RSS, and publishing to the creator's own YouTube. One MCP connection, no API key."
   },
   {
     "repo": "mihm88/long-video-to-shorts",
-    "status": "todo",
+    "status": "added",
     "source": "search: long video to shorts agent",
     "stars": 0,
     "description": "Agent skill: turn long videos (talks, webinars, podcasts) into short vertical clips with synced word-by-word captions, including correct Arabic/RTL rendering. For Claude Code, Codex and similar agents"
   },
   {
     "repo": "endu773/ai-auto-shorts-agent",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: long video to shorts agent",
     "stars": 0,
-    "description": "AI-powered automatic long video to shorts maker"
+    "description": "AI-powered automatic long video to shorts maker",
+    "reason": "no agent angle; plain web app prototype"
   },
   {
     "repo": "OmTir/youtube-shorts-agent",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: long video to shorts agent",
     "stars": 0,
-    "description": "Turn a long-form YouTube video into short, vertical (9:16), captioned clips ready to publish."
+    "description": "Turn a long-form YouTube video into short, vertical (9:16), captioned clips ready to publish.",
+    "reason": "no agent angle; local web app and CLI, mostly generation from topics and scripts"
   },
   {
     "repo": "codextde/autoclip-plugin",
-    "status": "todo",
+    "status": "added",
     "source": "search: long video to shorts agent",
     "stars": 0,
     "description": "AutoClip for Godmode agents: long videos to captioned vertical shorts, locally"
   },
   {
     "repo": "Orage-Agency/orage-video-agent",
-    "status": "todo",
+    "status": "added",
     "source": "search: long video to shorts agent",
     "stars": 0,
     "description": "Turn one talking-head recording into a finished long-form YouTube video + vertical shorts. ffmpeg + HyperFrames motion graphics. Swappable brand kit. Ready-to-post, never auto-published."
   },
   {
     "repo": "Rezaa13/YT-agent",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: long video to shorts agent",
     "stars": 0,
-    "description": "YT Agent: turns long gaming videos into YouTube Shorts & Instagram Reels with Claude, and uploads them to YouTube"
+    "description": "YT Agent: turns long gaming videos into YouTube Shorts & Instagram Reels with Claude, and uploads them to YouTube",
+    "reason": "no agent angle; standalone web app that calls the Claude API"
   },
   {
     "repo": "mahatosnehabala250-project/video-editing-skills",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: long video to shorts agent",
     "stars": 0,
-    "description": "Three AI-agent skills for making YouTube videos end to end: long-form videos, vertical Shorts/Reels, and thumbnails."
+    "description": "Three AI-agent skills for making YouTube videos end to end: long-form videos, vertical Shorts/Reels, and thumbnails.",
+    "reason": "generation only, no source footage"
   },
   {
     "repo": "Akshat96af/stream-to-shorts",
-    "status": "todo",
+    "status": "added",
     "source": "search: long video to shorts agent",
     "stars": 0,
     "description": "AI agent skill that turns Twitch, YouTube & Kick livestreams and long videos into viral YouTube Shorts, TikToks and Reels: auto-finds highlights, hook on frame 1, word-pop captions, facecam layout, be"
   },
   {
     "repo": "chandan578/youtube-shorts-clipper",
-    "status": "todo",
+    "status": "added",
     "source": "search: long video to shorts agent",
     "stars": 0,
     "description": "🎬 AI agent that turns long YouTube videos into vertical Shorts — picks the best moments from the transcript, cuts them with auto facecam split and word-by-word captions, and uploads straight to your "
   },
   {
     "repo": "phillipalcock/video-editing-skills",
-    "status": "todo",
+    "status": "added",
     "source": "search: long video to shorts agent",
     "stars": 0,
     "description": "Video Editing Skills by Phillip Alcock (PCA Media): a hub of video editing skills and style orchestras. Connect it to your AI agent, name a style such as Viral Shorts, and the orchestra installs the s"
   },
   {
     "repo": "ammarazez11/clipper",
-    "status": "todo",
+    "status": "added",
     "source": "search: long video to shorts agent",
     "stars": 0,
     "description": "Long video to reviewed vertical clips for TikTok, Reels and Shorts. Runs with Claude Code or any AI agent (Antigravity, Cursor...)."
   },
   {
     "repo": "kurakulabhargava-lgtm/CLIPVANTA",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: long video to shorts agent",
     "stars": 0,
-    "description": "ClipVanta is an autonomous AI video production agent designed to ingest long-form videos and automatically transform them into ready-to-publish, 30–60 second vertical shorts (9:16) for YouTube Shorts,"
+    "description": "ClipVanta is an autonomous AI video production agent designed to ingest long-form videos and automatically transform them into ready-to-publish, 30–60 second vertical shorts (9:16) for YouTube Shorts,",
+    "reason": "no agent angle; web app with built-in pipeline and no skill, plugin or MCP server"
   },
   {
     "repo": "raznies/Podcast-Clipper-Agent",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: long video to shorts agent",
     "stars": 0,
-    "description": "An AI that auto-watches your long podcast/video, finds the 8–12 viral-worthy moments, generates perfectly captioned clips (9:16), and posts them directly to TikTok, YouTube Shorts, Instagram Reels, an"
+    "description": "An AI that auto-watches your long podcast/video, finds the 8–12 viral-worthy moments, generates perfectly captioned clips (9:16), and posts them directly to TikTok, YouTube Shorts, Instagram Reels, an",
+    "reason": "no agent angle; hosted web app template needing Supabase, Stripe and OpenAI accounts"
   },
   {
     "repo": "0xbeastano/scriptreel-ai-documentary-maker",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: long video to shorts agent",
     "stars": 0,
-    "description": "ScriptReel: open-source AI documentary maker. Turn a script into long-form YouTube videos, Shorts and Reels, storyboards and motion graphics with captions. HTML to video with HyperFrames, free Kokoro "
+    "description": "ScriptReel: open-source AI documentary maker. Turn a script into long-form YouTube videos, Shorts and Reels, storyboards and motion graphics with captions. HTML to video with HyperFrames, free Kokoro ",
+    "reason": "generation only, no source footage"
   },
   {
     "repo": "julesjewels-ai/bachata-brain-breaks-analytics-advanced",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: long video to shorts agent",
     "stars": 0,
-    "description": "A comprehensive analytics dashboard for 'Bachata Brain Breaks' that ingests channel data to visualize audience demographics and retention curves. It implements statistical outlier detection to isolate"
+    "description": "A comprehensive analytics dashboard for 'Bachata Brain Breaks' that ingests channel data to visualize audience demographics and retention curves. It implements statistical outlier detection to isolate",
+    "reason": "not a video editing tool"
   },
   {
     "repo": "theoperatorlogs/operator-clipper",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: shorts clipper claude",
     "stars": 129,
-    "description": "Live and past stream clipper: finds the moments, judges them with Claude, posts Shorts and Reels from your own accounts."
+    "description": "Live and past stream clipper: finds the moments, judges them with Claude, posts Shorts and Reels from your own accounts.",
+    "reason": "no agent angle; standalone app that calls Claude internally, no skill, plugin or MCP server"
   },
   {
     "repo": "arcticloud/ai-stream-clipper",
-    "status": "todo",
+    "status": "added",
     "source": "search: shorts clipper claude",
     "stars": 46,
     "description": "Claude Code skill: turn a long Twitch / YouTube / Kick stream into ready-to-post vertical clips (facecam on top, captions, hook, post text). Windows and Mac, English and Russian, no API keys."
   },
   {
     "repo": "RealAdii/clipper-skill",
-    "status": "todo",
+    "status": "added",
     "source": "search: shorts clipper claude",
     "stars": 13,
     "description": "Claude Code skill that turns podcasts, interviews and X broadcasts into post-ready short clips. Local MLX Whisper transcription, ffmpeg cuts on word boundaries, QA-checked, Google Drive + Doc hand-off"
   },
   {
     "repo": "Mocdew/ai-clipper",
-    "status": "todo",
+    "status": "added",
     "source": "search: shorts clipper claude",
     "stars": 5,
     "description": "Clipsmith: turn long videos into captioned Shorts, Reels and TikToks in one command. Free, open source, runs locally, no watermark. Claude Code plugin."
   },
   {
     "repo": "nocodehack/gta6-clipper",
-    "status": "todo",
+    "status": "added",
     "source": "search: shorts clipper claude",
     "stars": 5,
     "description": "Free GTA 6 clipping machine for Claude Code (or any AI, or none): finds stream moments, makes 9:16 Shorts, review, schedule. Runs on your PC."
   },
   {
     "repo": "Plextrang/Claude-Video-Clipper",
-    "status": "todo",
+    "status": "added",
     "source": "search: shorts clipper claude",
     "stars": 4,
     "description": "Claude can now clip your long form edits and turn them into fully edited reels and shorts."
@@ -3861,10 +3909,11 @@
   },
   {
     "repo": "JCA374/a2c",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: podcast clips agent",
     "stars": 0,
-    "description": "A2C/PPO agent that learns to race CarRacing-v3 from 49 numbers. Live log, clips and podcast on the site."
+    "description": "A2C/PPO agent that learns to race CarRacing-v3 from 49 numbers. Live log, clips and podcast on the site.",
+    "reason": "not a video editing tool"
   },
   {
     "repo": "inhai-wiki/spark-audio-skills",
@@ -3924,24 +3973,27 @@
   },
   {
     "repo": "pyang5166/gbro-collage-broll",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: b-roll agent skill",
     "stars": 2151,
-    "description": "半调纸拼贴 B-roll 生成 skill：三闸门审批，Gemini Omni Flash 首尾帧组装动画 | Editorial halftone paper-collage B-roll agent skill"
+    "description": "半调纸拼贴 B-roll 生成 skill：三闸门审批，Gemini Omni Flash 首尾帧组装动画 | Editorial halftone paper-collage B-roll agent skill",
+    "reason": "generation only, no source footage"
   },
   {
     "repo": "SerenaMugua/news-documentary-video-skill",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: b-roll agent skill",
     "stars": 105,
-    "description": "End-to-end news documentary code video Skill for AI Coding Agents (Antigravity / Claude Code / Codex) — A/B-roll, vintage newspaper cutouts, data charts & QA checklist"
+    "description": "End-to-end news documentary code video Skill for AI Coding Agents (Antigravity / Claude Code / Codex) — A/B-roll, vintage newspaper cutouts, data charts & QA checklist",
+    "reason": "generation only, no source footage"
   },
   {
     "repo": "erduo1998-cell/vidmuse-video-creator",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: b-roll agent skill",
     "stars": 49,
-    "description": "Open-source Agent Skill for VidMuse images, videos, and SRT B-roll from first authorization to delivery"
+    "description": "Open-source Agent Skill for VidMuse images, videos, and SRT B-roll from first authorization to delivery",
+    "reason": "generation only, no source footage"
   },
   {
     "repo": "engenheirodevideo/get-brolls",
@@ -3959,10 +4011,11 @@
   },
   {
     "repo": "jidarin9383/darin-broll-skill",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: b-roll agent skill",
     "stars": 10,
-    "description": "A three-gate Agent Skill for editorial paper-collage B-roll prompts."
+    "description": "A three-gate Agent Skill for editorial paper-collage B-roll prompts.",
+    "reason": "generation only, no source footage"
   },
   {
     "repo": "yihui-dev/skillry-skills",
@@ -3973,10 +4026,11 @@
   },
   {
     "repo": "Rolling-Insights/sports-datafeeds-by-rolling-insights-skill",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: b-roll agent skill",
     "stars": 6,
-    "description": "Build fantasy sports products, sports websites, personal sports agents, and other sports projects using DataFeeds byRolling Insights. Includes access to data to build agents for recaps, goals, stats, "
+    "description": "Build fantasy sports products, sports websites, personal sports agents, and other sports projects using DataFeeds byRolling Insights. Includes access to data to build agents for recaps, goals, stats, ",
+    "reason": "not a video editing tool"
   },
   {
     "repo": "mrrajrumel/motion-skill",
@@ -4029,10 +4083,11 @@
   },
   {
     "repo": "milad-ahmd/youtube-script-writer",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: b-roll agent skill",
     "stars": 1,
-    "description": "🎬 High-retention YouTube and Shorts scripts with hooks, open loops and B-roll cues - Agent Skill for Claude Code, Cline, Cursor, Codex"
+    "description": "🎬 High-retention YouTube and Shorts scripts with hooks, open loops and B-roll cues - Agent Skill for Claude Code, Cline, Cursor, Codex",
+    "reason": "not a video editing tool"
   },
   {
     "repo": "reelary/skills",
@@ -4050,10 +4105,11 @@
   },
   {
     "repo": "liuantum/cinelume",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: b-roll agent skill",
     "stars": 1,
-    "description": "One prompt → finished Vox-style explainer video (MP4). Agent skill for Claude Code & Google Antigravity: 20 scene types, camera moves, maps, animated charts, b-roll, stickers, kinetic captions, SFX, m"
+    "description": "One prompt → finished Vox-style explainer video (MP4). Agent skill for Claude Code & Google Antigravity: 20 scene types, camera moves, maps, animated charts, b-roll, stickers, kinetic captions, SFX, m",
+    "reason": "generation only, no source footage"
   },
   {
     "repo": "jakerjoe88-prog/koubo-edit",
@@ -4113,10 +4169,11 @@
   },
   {
     "repo": "FanZhangnan/video-production-skills",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: b-roll agent skill",
     "stars": 0,
-    "description": "End-to-end commercial video production Agent Skills: HyperFrames product launch films, AI B-roll product promos, and HTML5 game demo videos."
+    "description": "End-to-end commercial video production Agent Skills: HyperFrames product launch films, AI B-roll product promos, and HTML5 game demo videos.",
+    "reason": "generation only, no source footage"
   },
   {
     "repo": "wdtzswmq-svg/koubo-pip-skill",
@@ -4141,10 +4198,11 @@
   },
   {
     "repo": "erduo1998-cell/h3loom",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: b-roll agent skill",
     "stars": 0,
-    "description": "H3Loom — SRT to storyboard to 4K B-roll. MiniMax H3 cloud deployment, AutoDL runtime and three Agent Skills."
+    "description": "H3Loom — SRT to storyboard to 4K B-roll. MiniMax H3 cloud deployment, AutoDL runtime and three Agent Skills.",
+    "reason": "generation only, no source footage"
   },
   {
     "repo": "supahkorntt/vdoflow-desktop",
@@ -4190,17 +4248,19 @@
   },
   {
     "repo": "atian-create/good-broll",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: b-roll agent skill",
     "stars": 0,
-    "description": "把口播和短视频脚本转成 B-roll 画面与图像提示词的中文 Agent Skill"
+    "description": "把口播和短视频脚本转成 B-roll 画面与图像提示词的中文 Agent Skill",
+    "reason": "not a video editing tool"
   },
   {
     "repo": "Rolling-Insights/Sports-DataFeeds-by-Rolling-Insights-cursor-plugin",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: b-roll agent skill",
     "stars": 0,
-    "description": "Live sports data for AI agents in Cursor: schedules, scores, box scores, player and team stats, injuries, depth charts, and play-by-play from the DataFeeds MCP server, plus the DataFeeds agent skill. "
+    "description": "Live sports data for AI agents in Cursor: schedules, scores, box scores, player and team stats, injuries, depth charts, and play-by-play from the DataFeeds MCP server, plus the DataFeeds agent skill. ",
+    "reason": "not a video editing tool"
   },
   {
     "repo": "zihangwong/short-video-edit",
@@ -7139,6 +7199,16 @@
   },
   {
     "repo": "MobAI-App/desktop-recorder-skill",
+    "status": "todo",
+    "source": "Found while reviewing another candidate, 2026-12-16"
+  },
+  {
+    "repo": "ent-e/video-to-shorts-captions",
+    "status": "todo",
+    "source": "Found while reviewing another candidate, 2026-12-16"
+  },
+  {
+    "repo": "zhouxiaoka/autoclip",
     "status": "todo",
     "source": "Found while reviewing another candidate, 2026-12-16"
   }
