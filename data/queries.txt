@@ -138,3 +138,14 @@ agent skill talking-head video picture-in-picture b-roll
 agent skill 口播 剪辑 SKILL.md
 chengfeng videocut agent skill
 claude code skill talking head reel B-roll captions
+video dubbing MCP server
+video translation agent skill subtitles dubbing
+video dubbing MCP server voice cloning
+claude skill translate video subtitles dub
+agent skill dub existing video keep background music
+claude code skill video translation dubbing ffmpeg
+agent skill video dubbing translation
+MCP server video translate dub
+MCP server burn subtitles into video
+agent skill video translation dubbing existing video
+MCP server video translation dubbing existing video

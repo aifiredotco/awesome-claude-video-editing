@@ -7884,5 +7884,818 @@
     "pushed": "2026-12-15",
     "license": "MIT",
     "checked": "2026-12-16"
+  },
+  {
+    "repo": "tachikomared/tachidubb",
+    "category": "dub",
+    "what": "Lets an agent dub a YouTube link or local video into one or more of 28 languages with cloned voices, keeping background music, and can stitch several dubs into one showcase reel.",
+    "input": "A YouTube URL or a local video file, plus target languages",
+    "output": "Dubbed MP4 files with SRT subtitles, or a stitched multi-language reel",
+    "needs": [
+      "ffmpeg",
+      "gpu",
+      "python"
+    ],
+    "works_with": [
+      "claude-code",
+      "mcp",
+      "any-agent"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Runs locally with no API key, but the full setup downloads about 18 GB: PyTorch, voice and Whisper models (about 5 GB and 3 GB), and an Ollama translation model for translation. A CUDA GPU with 8 GB VRAM is the minimum; CPU works about 15 times slower. Speaker separation needs a free Hugging Face token. On macOS only CPU mode is supported.",
+    "stars": 39,
+    "pushed": "2026-05-20",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "Ker0el/StarryVT",
+    "category": "dub",
+    "what": "Translates a foreign-language video into Chinese subtitles and Chinese dubbing, burns them into the video, and lets an agent start jobs and check progress through an MCP server.",
+    "input": "A video file, a folder of videos, or a YouTube or Bilibili link",
+    "output": "A finished video with burned-in Chinese subtitles and Chinese dubbing, plus subtitle files",
+    "needs": [
+      "desktop-app",
+      "paid-api"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "cursor",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "README is in Chinese. Windows 10 or 11 only; installed from a Windows installer in Releases. First-time setup downloads about 6 GB and uses about 12 GB of disk. A DeepSeek API key is required for translation, which is billed by DeepSeek; the Xiaomi MiMo key for dubbing is free for a limited time. An NVIDIA GPU is recommended, CPU is slower. License is GPL-3.0.",
+    "stars": 15,
+    "pushed": "2026-12-05",
+    "license": "GPL-3.0",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "synchronicity-labs/skills",
+    "category": "dub",
+    "what": "Gives an agent skills for sync. labs that lip-sync an existing video to new audio, dub it into other languages with matching lips, change a few spoken words, and localize a set of videos.",
+    "input": "A video file or link, plus new audio, a script or target languages",
+    "output": "Lip-synced or dubbed video files returned as download links",
+    "needs": [
+      "paid-api"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "cursor",
+      "mcp",
+      "any-agent"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "The skills call the hosted sync. service, which needs a sync. account and paid usage; each skill quotes the cost and waits for approval before paid work. Video is processed on sync.'s servers, not locally. Some skills (talking photo, talking AI clips) are mainly generation.",
+    "stars": 8,
+    "pushed": "2026-12-04",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "emstudio010-hub/video-localize-dub",
+    "category": "dub",
+    "what": "Turns a Chinese short video into an English version by detecting and removing the original on-screen text, adding English voiceover over the kept background music, and rendering English subtitles.",
+    "input": "A Chinese short video file",
+    "output": "An English-dubbed video with English subtitles at the original resolution and frame rate",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "node",
+      "free-api-key"
+    ],
+    "works_with": [
+      "claude-code",
+      "any-agent"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "README is in Chinese. Fully tested on Windows only; macOS and Linux are untested. The setup script installs FFmpeg, Node, models and other packages, which can take 5 to 30 minutes. Needs a Xiaomi MiMo API key, free at the time of writing. Removing text without a GPU is slow (about 29 minutes for 20 seconds of video with the LaMa option). No lip sync and no voice cloning.",
+    "stars": 2,
+    "pushed": "2026-10-02",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "DataArcTech/ai-video-dubber",
+    "category": "dub",
+    "what": "Dubs a video into another language by transcribing, translating, voicing and re-mixing it, with a Gemini review loop that scores the result and adjusts timing, wording and background volume.",
+    "input": "A video file and a target language",
+    "output": "A dubbed video with a project folder of segments and quality reports",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "paid-api"
+    ],
+    "works_with": [
+      "any-agent"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "No license file is listed. The agent skill is written for OpenClaw, not Claude Code, and its SKILL.md is in Chinese. Needs API keys for OpenRouter (translation and review) and ElevenLabs (default voice); a free edge-tts voice option exists. Setup means editing a settings file with keys.",
+    "stars": 1,
+    "pushed": "2026-03-23",
+    "license": "See repo",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "RafayF1/narrateai-skill",
+    "category": "dub",
+    "what": "Teaches an agent to use the NarrateAI MCP server to add voiceover to existing videos, transcribe and translate them, and dub them with the speaker's cloned voice.",
+    "input": "A video or audio file",
+    "output": "A narrated or dubbed video, a transcript or a translated script",
+    "needs": [
+      "python",
+      "paid-api"
+    ],
+    "works_with": [
+      "claude-code",
+      "cursor",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Needs the separate narrateai-mcp package from PyPI and a NarrateAI API key with purchased MCP credits. The MCP server is not in this repo. The repo has no license file and the skill header says Proprietary. The skill also covers explainers made from text, which are generation.",
+    "stars": 1,
+    "pushed": "2026-12-02",
+    "license": "See repo",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "boss477/sarvam-editor",
+    "category": "editor",
+    "what": "Lets an agent drive a browser video timeline over MCP to trim, caption, translate and voice clips in Indian languages using Sarvam AI.",
+    "input": "Video clips imported into the browser editor",
+    "output": "An edited video and an SRT subtitle file per language, packaged in one ZIP",
+    "needs": [
+      "node"
+    ],
+    "works_with": [
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Runs with Bun, not Node. The README calls it a development prototype and says live Sarvam workflows and speech quality are unverified. Captions, translation and voice need a Sarvam API key; the README does not say whether a free tier exists. Editing and export work without it. Setup needs an env file with generated tokens. Built on OpenCut; not an official Sarvam AI product.",
+    "stars": 1,
+    "pushed": "2026-11-10",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "mohdkhatab/video-dubbing-skill",
+    "category": "dub",
+    "what": "Walks an agent through dubbing an episode or film into another language, giving each character a locked AI voice, keeping the original music and effects, and fitting every line to the on-screen timing.",
+    "input": "An existing video file (a series episode or film)",
+    "output": "Dubbed video with the original music bed, plus an editable pack of tracks, clips and subtitles",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "free-api-key"
+    ],
+    "works_with": [
+      "any-agent"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "The skill is a long written method rather than a packaged tool: it names Deepgram for transcription, Demucs for separating music from speech, and a text-to-speech command at a sandbox path that the user must replace with their own TTS. It defaults to Hinglish output. No license file; the README does not mention a license. Dub quality is described as timing-accurate rather than mouth-perfect.",
+    "stars": 0,
+    "pushed": "2026-11-29",
+    "license": "See repo",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "Yewaung/video-recap-skill",
+    "category": "dub",
+    "what": "Lets an agent turn a short video into a Myanmar-dubbed version with synced voiceover, burned-in or separate Burmese subtitles and an optional mask over the original captions.",
+    "input": "Short video files (for example TikTok clips) and a timed Burmese script the agent writes",
+    "output": "Dubbed MP4 with Burmese subtitles, an SRT file and a Markdown script",
+    "needs": [
+      "ffmpeg",
+      "python"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "any-agent"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Focused on Myanmar (Burmese) only. Needs uv, FFmpeg built with libass and a Myanmar font. Default voices use Edge TTS with no key; Gemini TTS is optional and needs a key. Claude Code cannot watch raw video, so the README suggests adding Whisper transcripts and keyframes.",
+    "stars": 0,
+    "pushed": "2026-11-20",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "braiv/mcp",
+    "category": "engine",
+    "what": "Connects an agent to Braiv's hosted service to import a video, dub it into other languages, cut shorts from it and draft or publish posts.",
+    "input": "A video URL or a video in your Braiv library",
+    "output": "Dubbed videos, short clips, thumbnails and drafted posts in your Braiv library",
+    "needs": [
+      "paid-api"
+    ],
+    "works_with": [
+      "claude-code",
+      "cursor",
+      "mcp"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "The repo only holds the plugin config; the service is hosted and closed source. Needs a Braiv account (OAuth sign-in); usage uses Braiv credits, see braiv.co/pricing. The README does not state a free tier. It does not edit a timeline frame by frame. A limited endpoint leaves out AI generation tools.",
+    "stars": 0,
+    "pushed": "2026-12-16",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "braiv/braiv-skills",
+    "category": "shorts",
+    "what": "Gives an agent a skill that turns a talking-head video and its transcript into a vertical short with the speaker at the bottom, an animation on top and word-by-word captions between them.",
+    "input": "A talking-head video (MP4 or MOV) and a transcript",
+    "output": "A 1080x1920 vertical short",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "node"
+    ],
+    "works_with": [
+      "claude-code",
+      "cursor"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "The README calls the repo a scaffold with one skill so far. The skill depends on the separate ffmpeg-skill, hyperframes and hyperframes-cli skills, FFmpeg 6.1+, Python 3.10+ and Node 22+. The other Braiv skills in the README are written for Braiv's hosted MCP server.",
+    "stars": 0,
+    "pushed": "2026-12-10",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "sun9bear/aitrans-video-skills",
+    "category": "dub",
+    "what": "Lets an agent upload a video to the AITrans.Video service, get a price quote, translate and dub it, edit lines and voices, and export Jianying or CapCut drafts.",
+    "input": "A video file and a target language",
+    "output": "Translated and dubbed video, edited lines and voices, and Jianying or CapCut drafts",
+    "needs": [
+      "paid-api"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "cursor",
+      "mcp"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "Needs an AITrans.Video account and credits; quotes are free and the user can set a credit allowance the agent may spend. The service is hosted and closed source; this repo holds the skill and MCP config. README is in English and Chinese.",
+    "stars": 0,
+    "pushed": "2026-11-29",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "Swallowitup/swallow-subtitle",
+    "category": "dub",
+    "what": "Guides an agent through dubbing a Chinese interview or talk video into English with one approved cloned voice per speaker, then exports the dub, an SRT file and a transcript.",
+    "input": "A Chinese-language video and reference audio from each authorized speaker",
+    "output": "English-dubbed MP4, separate English SRT, English WAV and an editable transcript",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "paid-api"
+    ],
+    "works_with": [
+      "codex",
+      "any-agent"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "README is in Chinese. Needs an Alibaba Cloud Bailian account with billing for voice cloning and dubbing. The repo has no license file. It provides instructions and helper scripts only, with no one-step cloud client; the agent has to call the cloud API itself.",
+    "stars": 0,
+    "pushed": "2026-11-17",
+    "license": "See repo",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "tj-doomer/zerocostvoicefarm",
+    "category": "dub",
+    "what": "Dubs a video into another language on your own machine by transcribing it, translating, cloning the speaker's voice and mixing it over the original background sound, and exposes this to agents through an MCP server.",
+    "input": "A video file, a 10 to 30 second voice reference WAV and a target language",
+    "output": "Dubbed video with the original picture copied unchanged",
+    "needs": [
+      "ffmpeg",
+      "python"
+    ],
+    "works_with": [
+      "claude-code",
+      "cursor",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "README lists macOS (Apple Silicon) or Linux with CUDA; Windows is not mentioned. Runs locally and downloads Whisper and XTTS-v2 models on first use. The repo has no license file although the README badge says MIT. MCP setup needs a JSON config edit.",
+    "stars": 0,
+    "pushed": "2026-11-07",
+    "license": "See repo",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "Bonframe/bonframe-skills",
+    "category": "dub",
+    "what": "Guides an agent through the Bonframe desktop app over MCP to find moments in your footage, make rough cuts, translate and dub videos, and run lip-sync jobs across paired computers.",
+    "input": "Footage imported into a Bonframe project on Mac or Windows",
+    "output": "Rough cuts, translated and dubbed versions with optional lip sync, exported from Bonframe",
+    "needs": [],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "mcp"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "This repository holds only skill instructions; the editing, dubbing and MCP server run inside the Bonframe desktop app, which is closed source. MCP task access is free, and exports follow your Bonframe plan. The README states that the skill does not bypass the export watermark.",
+    "stars": 0,
+    "pushed": "2026-10-14",
+    "license": "See repo",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "TusharSoni014/clauditor",
+    "category": "broll",
+    "what": "Edits a narrated screen recording into a finished video with timed zooms, highlight boxes that follow on-screen text, translated captions, a music bed and an outro, driven by an agent through a skill and MCP tools.",
+    "input": "A narrated screen recording, plus optional music and outro files",
+    "output": "An edited video with burned-in captions, an .srt file, and contact sheets and audit frames for checking the result",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "node"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "cursor",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Setup is a git clone and a setup script, then a command that connects your agent. Whisper transcription is much faster with an NVIDIA GPU; CPU works about 5x slower. Node.js 20+ is needed for the studio and MCP server. The optional voice-over feature needs Drama 3 running in Pinokio.",
+    "stars": 3,
+    "pushed": "2026-12-07",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "yimoo-ai/yimoo-ai-video-skill",
+    "category": "dub",
+    "what": "Lets an agent send an existing video to the YiMoo service to be translated and dubbed with a cloned voice or upscaled, with a price quote and credit cap before each job.",
+    "input": "A local video file or a public video URL",
+    "output": "A dubbed or upscaled video file downloaded and checked against its hash",
+    "needs": [
+      "python",
+      "paid-api"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "cursor"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Needs a YiMoo account and API key; jobs are paid with credits and new accounts get 100 free credits. Processing runs on the YiMoo service, not locally. The skill also covers text-to-video, image generation, music and speech, which are generation only.",
+    "stars": 0,
+    "pushed": "2026-12-10",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "allvoicelab/AllVoiceLab-MCP",
+    "category": "dub",
+    "what": "Gives an MCP client tools to translate and dub the speech in an existing video, remove hard-coded subtitles and pull subtitles out of a video using the AllVoiceLab service.",
+    "input": "A video file on your computer",
+    "output": "A dubbed video, a video with burned-in subtitles removed, or extracted subtitles",
+    "needs": [
+      "python",
+      "paid-api"
+    ],
+    "works_with": [
+      "mcp",
+      "cursor"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Needs an AllVoiceLab API key and credits; the README warns that credits are required. The API domain must match the key's region (global or mainland). Setup means editing an MCP config file with the key. The server also offers text-to-speech and voice cloning, which are generation only. Last updated in August 2025.",
+    "stars": 66,
+    "pushed": "2025-08-05",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "mikey1384/translator",
+    "category": "captions",
+    "what": "Lets an agent drive a desktop app that downloads or opens a video, gets or translates its subtitles into 39 languages and exports an SRT or a video with burned-in subtitles.",
+    "input": "A video URL or local video file",
+    "output": "Translated subtitles as SRT, or a video with subtitles burned in",
+    "needs": [
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "The MCP server ships inside the desktop app (macOS and Windows) and must be switched on in Settings, then registered with a command. Translating existing captions with your own agent costs no credits; transcription without captions and dubbing use paid credits or your own API keys. New installs get some free credits. The same app also produces highlight clips and dubbed video.",
+    "stars": 4,
+    "pushed": "2026-12-15",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "krakonjac300-pixel/agent-media-toolkit-mcp",
+    "category": "shorts",
+    "what": "Connects an agent to a hosted MCP server that transcribes a video, writes subtitle files, finds clip candidates in a long video and renders a captioned vertical short.",
+    "input": "A long video or audio file by URL, plus a time range for a clip",
+    "output": "Transcript, .srt or .vtt subtitles, scored clip candidates, and a finished 9:16 captioned short",
+    "needs": [
+      "paid-api"
+    ],
+    "works_with": [
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Hosted service run by a third party; the repo holds only docs and an example client. The video tools are pay-per-call in USDC on Base via x402: transcribe $0.25, subtitles $0.05, find_clips $1.50, edit_clip $3.00. Several text tools (search, translate, script) are free. Many of the 15 tools are not video editing.",
+    "stars": 1,
+    "pushed": "2026-07-14",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "CommonNinja/vidocu-mcp-server",
+    "category": "captions",
+    "what": "Lets an agent upload a video to Vidocu and generate subtitles, AI voiceover and translations for it, plus step-by-step documentation from the footage.",
+    "input": "A video uploaded to a Vidocu account",
+    "output": "Subtitles in many languages, voiceover tracks, translated videos and written guides",
+    "needs": [],
+    "works_with": [
+      "claude-code",
+      "cursor",
+      "mcp"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "Hosted MCP server with 168 tools for the Vidocu platform, so subtitles and dubbing are one part of a wider documentation and training product. Needs a Vidocu account; the README says the Free plan works, some features such as the AI Recorder need a paid plan. No license file in the repo.",
+    "stars": 1,
+    "pushed": "2026-11-24",
+    "license": "See repo",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "EngDawood/video-caption",
+    "category": "captions",
+    "what": "Transcribes a video from an upload or social link, translates the speech and burns the translated captions into the picture, with an MCP server and skill so an agent can submit and restyle jobs.",
+    "input": "A video file or a social media video link",
+    "output": "An MP4 with burned-in translated captions, behind a download link",
+    "needs": [
+      "node",
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "You deploy it yourself to Cloudflare Workers with Docker, a Telegram bot token and several secrets in config files. The plugin points at the author's own MCP URL by default and needs an API key. Fetching videos from social links needs a separate download API key. The skill says each job is a paid run. No license file in the repo.",
+    "stars": 1,
+    "pushed": "2026-10-03",
+    "license": "See repo",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "willynilly0085-creator/tarjim",
+    "category": "dub",
+    "what": "Lets an agent translate a video from a link or local file into another language, then burn subtitles into it, export an .srt, or dub it with a voice for each speaker.",
+    "input": "A video or audio file, or a YouTube or X link",
+    "output": "A video with burned-in subtitles, an .srt file, or a dubbed video",
+    "needs": [
+      "python",
+      "ffmpeg"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "mcp"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "Needs an AI engine for translation: an API key, a Claude, ChatGPT or Gemini subscription, or a local model. Install downloads about 4 GB, and local listening or voice cloning models add several GB and want an NVIDIA GPU. Tested on Windows and macOS; Linux is untested. Output videos carry a small logo by default; a setting turns it off. License is custom; read it before company use.",
+    "stars": 1,
+    "pushed": "2026-12-15",
+    "license": "See repo",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "DamienBecherini/dl-sub-dub",
+    "category": "dub",
+    "what": "Downloads a video or reads local files, transcribes the speech, translates it into subtitle files and optionally dubs it, with an MCP server and an AGENTS.md so an agent can set it up and run projects.",
+    "input": "Video or audio files, folders, or links to online videos",
+    "output": ".srt and .vtt subtitles, and an MKV with dubbed audio tracks if dubbing is on",
+    "needs": [
+      "python",
+      "ffmpeg",
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "cursor",
+      "mcp"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "Needs a separate transcription server (Docker recommended) and a translator: a local model, the Claude API or an OpenAI-compatible API. Dubbing is optional, runs best on an NVIDIA GPU, and uses a voice model under a non-commercial license (CC BY-NC). Links from sites that need an account do not work.",
+    "stars": 1,
+    "pushed": "2026-11-30",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "umakhanpro/vocalingo-mcp",
+    "category": "dub",
+    "what": "Connects an agent to the VocaLingo hosted MCP server so it can burn subtitles into a video, dub it into another language with lip-sync, or change the voice in a recording.",
+    "input": "A video file up to 100 MB, or a YouTube, TikTok or Instagram link",
+    "output": "A subtitled or dubbed video, plus transcripts and summaries",
+    "needs": [
+      "paid-api"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "cursor",
+      "mcp"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "Hosted service that needs a VocaLingo account and spends its tokens: subtitles for a 5-minute video cost about 5 to 10 tokens and a dub about 1200. Jobs costing 50 or more tokens ask for confirmation first. Several tools are about audio, voice cloning and text to speech rather than video editing.",
+    "stars": 0,
+    "pushed": "2026-11-15",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "amatoshitube/plancia-mcp",
+    "category": "dub",
+    "what": "Lets an agent send a video of someone speaking to the Plancia service, which translates it into another language in the speaker's own voice with subtitles, optionally redrawing the mouth to match.",
+    "input": "A public https link to an MP4 or MOV with speech, 3 to 600 seconds and up to 200 MB",
+    "output": "A translated MP4 downloaded to your computer",
+    "needs": [
+      "paid-api",
+      "python"
+    ],
+    "works_with": [
+      "claude-code",
+      "cursor",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Needs a Plancia account and API key; pricing is per second of video (about EUR 0.96 per minute for translation, EUR 1.32 with lip sync) from a prepaid balance, and new accounts get EUR 0.50 credit. Also creates 10-second AI clips from a text prompt, which is generation. Runs through uv or Docker; setup means editing an MCP config or one claude mcp add command. Translation covers six languages.",
+    "stars": 0,
+    "pushed": "2026-12-09",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "btahir/plainscribe-mcp",
+    "category": "captions",
+    "what": "Lets an agent send a video or audio file to the PlainScribe service for transcription, then fetch the result as subtitles, a translation or a summary.",
+    "input": "A local audio or video file (up to 1 GB), a media link or a YouTube link",
+    "output": "A transcript as txt, md, srt, vtt, csv or json, plus translations and summaries",
+    "needs": [
+      "node",
+      "paid-api"
+    ],
+    "works_with": [
+      "claude-code",
+      "cursor",
+      "mcp"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "Needs a PlainScribe account with paid credits and an API key; transcription is charged by media length, translations and summaries are free. It produces text and subtitle files only; it does not burn captions into the video. Uploaded media is deleted after processing and transcripts are kept up to 30 days.",
+    "stars": 0,
+    "pushed": "2026-12-10",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "hojicha39/whisper-transcriber-srt-subtitles-mcp",
+    "category": "captions",
+    "what": "Connects an agent to a hosted transcription service that turns a link to an audio or video file into a transcript, SRT, VTT and TXT files, an optional English translation and an optional MP4 with the subtitles burned in.",
+    "input": "Direct links to audio or video files, or a podcast RSS feed",
+    "output": "Transcript, SRT, VTT and TXT download links, optionally an English translation and a subtitled MP4",
+    "needs": [
+      "paid-api"
+    ],
+    "works_with": [
+      "claude-code",
+      "cursor",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "This repo holds documentation and MCP config only; the service runs on Apify and the Actor is proprietary. Needs your own Apify token; pay-per-use, about $0.006 per audio minute and $0.03 per minute of burn-in. Burn-in covers only the first 10 minutes, output is at most 1080p, and YouTube and other platform page links are refused.",
+    "stars": 0,
+    "pushed": "2026-12-11",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "spyderman4g63/joggai-mcp",
+    "category": "dub",
+    "what": "Exposes the Jogg.ai API to an agent so it can translate an existing video into other languages with AI dubbing and subtitles, or lip sync a video to a new audio track.",
+    "input": "A video link, plus a target language or an audio link",
+    "output": "A translated or lip-synced video, retrieved by polling job status",
+    "needs": [
+      "paid-api",
+      "node"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "cursor",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Mainly a video generation toolkit (avatars, product videos, templates, scripts); translation and lip sync are 5 of its 47 tools. Needs a Jogg.ai account and API key that uses account credits. The README says translation supports 40+ languages. The repo has no license file.",
+    "stars": 0,
+    "pushed": "2026-04-30",
+    "license": "See repo",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "monthop-gmail/transcript-mcp-claude",
+    "category": "captions",
+    "what": "Runs a local MCP server that transcribes audio and video files or YouTube videos with Whisper, then exports subtitles, adjusts their timing and builds chapter markers.",
+    "input": "Audio or video files in a folder, or YouTube links",
+    "output": "Transcripts, SRT, VTT or ASS subtitle files and chapter lists",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "node",
+      "desktop-app"
+    ],
+    "works_with": [
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "README is in Thai. Runs through Docker or a local Node and Python build, using faster-whisper on the CPU with a Whisper model that downloads on first run. Audio is capped at 10 minutes and video at 30 minutes by default. It writes subtitle files only and does not burn them into the video. The repo has no license file.",
+    "stars": 0,
+    "pushed": "2026-03-09",
+    "license": "See repo",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "vhmartinezm/awesomevideo-mcp",
+    "category": "engine",
+    "what": "Connects an agent to the hosted AwesomeVideo service to caption videos, translate and dub them, cut vertical 9:16 shorts with face-tracking reframe, and remove silences and filler words.",
+    "input": "A public video URL or an uploaded video or audio file",
+    "output": "Captioned MP4 with SRT and VTT, dubbed video, vertical short clips, silence-cut video, and titles and hashtags",
+    "needs": [
+      "paid-api"
+    ],
+    "works_with": [
+      "mcp",
+      "cursor"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Hosted service: needs an API key or an OAuth sign-in, and jobs use prepaid credits (1 credit is 1 cent; captions are 5 credits per audio minute, and a $5 top-up gives 500). A free key starts with zero credits and an estimate tool prices a job first. This repo holds documentation and one skill file; the service itself is not open source. The repo has no license file.",
+    "stars": 0,
+    "pushed": "2026-11-06",
+    "license": "See repo",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "vocalstack/mcp",
+    "category": "captions",
+    "what": "Lets an agent send recordings to the VocalStack service for transcription with speakers and timestamps, then search them, summarize them, translate them or export them as SRT, WebVTT or Markdown.",
+    "input": "A public link or file of audio or video",
+    "output": "Transcripts with timestamps and speakers, translations, summaries and SRT or WebVTT files",
+    "needs": [
+      "node",
+      "paid-api"
+    ],
+    "works_with": [
+      "claude-code",
+      "cursor",
+      "mcp"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "Needs a VocalStack account and API key; transcription is billed per second of audio, while reading, search, summaries and translations are free. It produces text and subtitle files only and does not edit the video. Also runs live broadcasts with listener-language translation. A hosted MCP endpoint is available without an API key. GitHub does not detect the license; the README says MIT.",
+    "stars": 0,
+    "pushed": "2026-12-15",
+    "license": "See repo",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "zachshallbetter/adobe-mcp",
+    "category": "editor",
+    "what": "Lets an agent drive Premiere Pro and After Effects through MCP servers that cover sequences, timeline edits, effects, keyframes and export.",
+    "input": "Projects open in Premiere Pro or After Effects, plus plain-language requests to the agent",
+    "output": "Edited sequences, compositions and exported renders",
+    "needs": [
+      "node",
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Needs a licensed Adobe app on the same machine; Premiere Pro needs version 25.6+ and a UXP plugin loaded. The README says the Premiere server is not yet tested against Premiere Pro. The repo also has InDesign, Illustrator and Photoshop servers. Works on macOS and Windows.",
+    "stars": 60,
+    "pushed": "2026-12-12",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "richawo/yaps-plugins",
+    "category": "engine",
+    "what": "Gives an agent skills that drive the Yaps desktop app to transcribe video, burn in captions, remove long pauses and clean speech audio.",
+    "input": "A video or audio file on your computer",
+    "output": "Tightened video, captioned MP4, SRT subtitles or a cleaned audio file",
+    "needs": [
+      "node",
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "cursor",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "The editing runs inside the closed-source Yaps app, which must be installed and signed in on the same machine. Gated features need a Yaps free trial or Yaps Pro. Auto Cut needs Yaps 2.3.848 or newer. Models may download on first use. Several skills in the repo are not video editing (image generation, dictation, memory).",
+    "stars": 0,
+    "pushed": "2026-11-12",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "GarfieldHuang/whisper-mcp",
+    "category": "captions",
+    "what": "Transcribes the speech in a local video or audio file with faster-whisper and returns SRT or VTT subtitle text, JSON or plain text.",
+    "input": "A local video or audio file path",
+    "output": "SRT, VTT, JSON or text transcript with optional word timestamps",
+    "needs": [
+      "python"
+    ],
+    "works_with": [
+      "claude-code",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "It produces subtitle files only; it does not burn captions into the video. The setup script is a Windows batch file and the README paths are Windows paths. The first call downloads the chosen Whisper model. No license file, so reuse terms are not stated.",
+    "stars": 0,
+    "pushed": "2026-08-17",
+    "license": "See repo",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "reelary/skills",
+    "category": "broll",
+    "what": "Lets an agent search the videos and photos on your computer by what is in each frame, find B-roll for a voiceover or interview, and cut the matches into rough cuts, vertical shorts or NLE timelines.",
+    "input": "Video and photo folders on your Mac or Windows computer",
+    "output": "MP4 rough cuts and shorts, or FCPXML, XML and EDL timelines for Premiere, Final Cut and Resolve",
+    "needs": [],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "cursor",
+      "gemini-cli",
+      "mcp"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "This repository holds skill and plugin files; indexing and cutting run in the Reelary desktop app, which is closed source and runs locally. The free plan exports 720p MP4s with a watermark, up to 60 seconds and 5 a month; dialogue search, NLE export and full-quality exports need the one-time Pro purchase. No license file in the repository.",
+    "stars": 1,
+    "pushed": "2026-10-24",
+    "license": "See repo",
+    "checked": "2026-12-16"
   }
 ]

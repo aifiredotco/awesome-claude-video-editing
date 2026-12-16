@@ -4113,11 +4113,10 @@
   },
   {
     "repo": "reelary/skills",
-    "status": "rejected",
+    "status": "added",
     "source": "search: b-roll agent skill",
     "stars": 1,
-    "description": "Agent skills for Reelary: search your own videos and photos by meaning, find b-roll, build rough cuts, Shorts and FCPXML/EDL for Premiere, Final Cut and DaVinci Resolve. 100% local on Mac and Windows.",
-    "reason": "core is a closed-source app; repo holds only thin skill files"
+    "description": "Agent skills for Reelary: search your own videos and photos by meaning, find b-roll, build rough cuts, Shorts and FCPXML/EDL for Premiere, Final Cut and DaVinci Resolve. 100% local on Mac and Windows."
   },
   {
     "repo": "thatsokdude/unlimited-video-asset",
@@ -4344,66 +4343,71 @@
   },
   {
     "repo": "tachikomared/tachidubb",
-    "status": "todo",
+    "status": "added",
     "source": "search: video dubbing agent",
     "stars": 39,
     "description": "Local agent-controllable AI video dubbing — YouTube URL in, voice-cloned dub in 28 languages out. No cloud, no API keys."
   },
   {
     "repo": "cporter202/open-creator",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: video dubbing agent",
     "stars": 28,
-    "description": "Open-source AI workspace for creators: video downloading, translation, dubbing, video/image/voice generation and editing with agents. Powered by Codex."
+    "description": "Open-source AI workspace for creators: video downloading, translation, dubbing, video/image/voice generation and editing with agents. Powered by Codex.",
+    "reason": "copy of krillinai/OpenCreator"
   },
   {
     "repo": "Ker0el/StarryVT",
-    "status": "todo",
+    "status": "added",
     "source": "search: video dubbing agent",
     "stars": 15,
     "description": "星译 StarryVT：现代化的 AI 视频翻译工具，视频转中文字幕 + AI 中文配音 + 烧录成片，支持 MCP 让 AI Agent 直接调用（Windows）。翻译和配音用你自己的 API Key，源码以 GPL-3.0 开源。AI video translation with subtitles and Chinese dubbing; your video never leaves y"
   },
   {
     "repo": "ntclick/Hermes-video-agent",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: video dubbing agent",
     "stars": 8,
-    "description": "Hermes AI Agent for automated video localization. Seamlessly bridges content across platforms with AI-driven translation, dubbing, and rendering."
+    "description": "Hermes AI Agent for automated video localization. Seamlessly bridges content across platforms with AI-driven translation, dubbing, and rendering.",
+    "reason": "no agent angle; app runs its own built-in agent, no skill or MCP for outside agents, no license"
   },
   {
     "repo": "synchronicity-labs/skills",
-    "status": "todo",
+    "status": "added",
     "source": "search: video dubbing agent",
     "stars": 8,
     "description": "Official sync. labs agent skills: lipsync, talking photos, AI video dialogue, dubbing, campaign localization, batch lipsync and the sync. API. For Claude Code, Codex, Cursor and any Agent Skills clien"
   },
   {
     "repo": "aditya699/video-pipeline-agent",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: video dubbing agent",
     "stars": 2,
-    "description": "An AI-powered CLI tool that eliminates post-production busywork for content creators.   Drop a Hindi video → Get English transcript, editor notes, dubbed audio, and shareable cloud links.   Built by a"
+    "description": "An AI-powered CLI tool that eliminates post-production busywork for content creators.   Drop a Hindi video → Get English transcript, editor notes, dubbed audio, and shareable cloud links.   Built by a",
+    "reason": "outputs transcripts and dubbed audio only, no edited video"
   },
   {
     "repo": "emstudio010-hub/video-localize-dub",
-    "status": "todo",
+    "status": "added",
     "source": "search: video dubbing agent",
     "stars": 2,
     "description": "AI Agent Skill：把中文短视频转成英文配音+英文字幕（MiMo TTS/ASR、本地 OCR、Remotion）。作者是一名初三学生。"
   },
   {
     "repo": "nghyane/autoreup",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: video dubbing agent",
     "stars": 2,
-    "description": "Local studio: Chinese/Japanese video → Vietnamese hardsub + TTS voice-over — OCR-first rail, workspace-agent translation, measured fit loop, in-UI overlay editor (blur boxes for the original subs/logo"
+    "description": "Local studio: Chinese/Japanese video → Vietnamese hardsub + TTS voice-over — OCR-first rail, workspace-agent translation, measured fit loop, in-UI overlay editor (blur boxes for the original subs/logo",
+    "reason": "no agent angle; app calls an agent CLI internally and is operated through its own UI"
   },
   {
     "repo": "ParinArora/openshorts",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: video dubbing agent",
     "stars": 2,
-    "description": "Open source AI clip generator: turns long videos into viral 9:16 shorts with AI moment detection, face tracking, subtitles and dubbing. Self-host free with Docker (MIT), or use the cloud with GPU spee"
+    "description": "Open source AI clip generator: turns long videos into viral 9:16 shorts with AI moment detection, face tracking, subtitles and dubbing. Self-host free with Docker (MIT), or use the cloud with GPU spee",
+    "reason": "copy of mutonby/openshorts"
   },
   {
     "repo": "yanghhu/ai-voiceover-studio",
@@ -4415,101 +4419,112 @@
   },
   {
     "repo": "DataArcTech/ai-video-dubber",
-    "status": "todo",
+    "status": "added",
     "source": "search: video dubbing agent",
     "stars": 1,
     "description": "AI Video Dubbing Agent — automatically dubs videos from any language to any language with speaker cloning, Gemini multimodal optimization, and ElevenLabs TTS"
   },
   {
     "repo": "RafayF1/narrateai-skill",
-    "status": "todo",
+    "status": "added",
     "source": "search: video dubbing agent",
     "stars": 1,
     "description": "AI Skill for NarrateAI - video narration, transcription, translation, dubbing & document generation. Works with Cursor, Claude, and any MCP-compatible agent"
   },
   {
     "repo": "boss477/sarvam-editor",
-    "status": "todo",
+    "status": "added",
     "source": "search: video dubbing agent",
     "stars": 1,
     "description": "Independent open-source AI video editor for Indian creators, built on OpenCut Classic with Sarvam AI captions, translation, dubbing and agent controls."
   },
   {
     "repo": "vois-so/skills",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: video dubbing agent",
     "stars": 1,
-    "description": "Agent Skills for audio tasks with Vois Studio: voiceovers for Remotion and HyperFrames videos, audiobooks, podcasts, Shorts, ads, dubbing and more. Claude Code plugin marketplace."
+    "description": "Agent Skills for audio tasks with Vois Studio: voiceovers for Remotion and HyperFrames videos, audiobooks, podcasts, Shorts, ads, dubbing and more. Claude Code plugin marketplace.",
+    "reason": "mainly voice generation from scripts; core is a closed-source app"
   },
   {
     "repo": "pinch-eng/dsh-audio-dub",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: video dubbing agent",
     "stars": 1,
-    "description": "Dub video and audio into 10 languages with voice cloning, from a DeepSeek Harness agent | DSH 视频/音频配音插件"
+    "description": "Dub video and audio into 10 languages with voice cloning, from a DeepSeek Harness agent | DSH 视频/音频配音插件",
+    "reason": "Runs only as a plugin for the DSH platform, not in a general-purpose agent."
   },
   {
     "repo": "Kahozue/traduko",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: video dubbing agent",
     "stars": 1,
-    "description": "Desktop translation workstation for video, audio, subtitles, and documents: speech recognition, LLM translation, agent proofreading, dubbing, and export. A tool-using assistant operates the app, with "
+    "description": "Desktop translation workstation for video, audio, subtitles, and documents: speech recognition, LLM translation, agent proofreading, dubbing, and export. A tool-using assistant operates the app, with ",
+    "reason": "no agent angle: desktop app with its own built-in assistant, no skill or MCP server"
   },
   {
     "repo": "s7shvets7s/youtubegenesis",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: video dubbing agent",
     "stars": 1,
-    "description": "Local Windows pipeline that turns an English script into an editable Adobe Premiere video — TTS, timing, rebuilt visuals, music and an optional avatar — and also dubs Russian videos into English. Ship"
+    "description": "Local Windows pipeline that turns an English script into an editable Adobe Premiere video — TTS, timing, rebuilt visuals, music and an optional avatar — and also dubs Russian videos into English. Ship",
+    "reason": "mainly script-to-video generation; agent skills do not cover the dubbing mode"
   },
   {
     "repo": "yunhaibeidu/video-dubbing-agent",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: video dubbing agent",
     "stars": 0,
-    "description": "端到端 AI 视频译制流水线原型：ASR → 翻译 → TTS → 合成，基于 LLM Agent 编排"
+    "description": "端到端 AI 视频译制流水线原型：ASR → 翻译 → TTS → 合成，基于 LLM Agent 编排",
+    "reason": "no agent angle"
   },
   {
     "repo": "ssousa455/video_dubbing_agent_colab",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: video dubbing agent",
     "stars": 0,
-    "description": "YouTube video → dubbed in any language with AI"
+    "description": "YouTube video → dubbed in any language with AI",
+    "reason": "no agent angle"
   },
   {
     "repo": "tarunhndsm/video-dubbing-agent-proof",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: video dubbing agent",
     "stars": 0,
-    "description": "Measured local English-to-French stock-voice dubbing prototype with original synthetic footage."
+    "description": "Measured local English-to-French stock-voice dubbing prototype with original synthetic footage.",
+    "reason": "no agent angle"
   },
   {
     "repo": "sagarkandpal/video-dub-agent",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: video dubbing agent",
     "stars": 0,
-    "description": "dub videos in diff diff languages"
+    "description": "dub videos in diff diff languages",
+    "reason": "no agent angle; README does not explain how to run it"
   },
   {
     "repo": "SG-Akshay10/video-dubbing",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: video dubbing agent",
     "stars": 0,
-    "description": "An agentic workflow that dubs English videos into Indian languages. It transcribes and translates speech, generates time-aligned voiceovers, and mixes them with the original music and sound effects wh"
+    "description": "An agentic workflow that dubs English videos into Indian languages. It transcribes and translates speech, generates time-aligned voiceovers, and mixes them with the original music and sound effects wh",
+    "reason": "no agent angle; README is only a one-line description, no setup"
   },
   {
     "repo": "Shriraksha-Gourayya/AgenticVideoDubber",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: video dubbing agent",
     "stars": 0,
-    "description": "An AI-powered automated video dubbing system that downloads YouTube videos, translates speech into English using Whisper, generates natural English voiceovers with Edge TTS, synchronizes audio using t"
+    "description": "An AI-powered automated video dubbing system that downloads YouTube videos, translates speech into English using Whisper, generates natural English voiceovers with Edge TTS, synchronizes audio using t",
+    "reason": "no agent angle; plain Python script, no license"
   },
   {
     "repo": "NightDevilPT/dubbing-agent",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: video dubbing agent",
     "stars": 0,
-    "description": "An agentic AI video processing pipeline built on LangGraph, faster-whisper STT, and LLMs (Qwen/Gemini/OpenAI). Automatically ingests video, extracts audio, transcribes speech with word timestamps, ver"
+    "description": "An agentic AI video processing pipeline built on LangGraph, faster-whisper STT, and LLMs (Qwen/Gemini/OpenAI). Automatically ingests video, extracts audio, transcribes speech with word timestamps, ver",
+    "reason": "no agent angle; LangGraph pipeline run from the command line, not operated by a coding agent"
   },
   {
     "repo": "Anlexis/agentic-star-ai-video-dubbing-disclosure-compliance-agent",
@@ -4521,147 +4536,158 @@
   },
   {
     "repo": "deepan11223344-ui/Transalation-Ai-Agent",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: video dubbing agent",
     "stars": 0,
-    "description": "Open-source AI video dubbing & localization pipeline: one video in, translated + subtitled + neural-dubbed videos out. Python, LangGraph, Faster-Whisper, Edge TTS, FFmpeg."
+    "description": "Open-source AI video dubbing & localization pipeline: one video in, translated + subtitled + neural-dubbed videos out. Python, LangGraph, Faster-Whisper, Edge TTS, FFmpeg.",
+    "reason": "no agent angle; LangGraph pipeline run from the command line, not operated by a coding agent"
   },
   {
     "repo": "jadi206/dialect-video-dubbing",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: video dubbing agent",
     "stars": 0,
-    "description": "AI 方言配音 Agent Skill：32 套城市口音、SRT 逐句配音与视频时间线对齐"
+    "description": "AI 方言配音 Agent Skill：32 套城市口音、SRT 逐句配音与视频时间线对齐",
+    "reason": "mainly accent prompts for external voice tools; does not synthesize or edit footage itself"
   },
   {
     "repo": "mohdkhatab/video-dubbing-skill",
-    "status": "todo",
+    "status": "added",
     "source": "search: video dubbing agent",
     "stars": 0,
     "description": "Video Dubbing with AI Voices — an agent skill for dubbing videos with per-character AI voices, original music kept and lip-sync fitted timing"
   },
   {
     "repo": "SachinGir12i/nepali-english-ai-dubbing-agent",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: video dubbing agent",
     "stars": 0,
-    "description": "An AI-powered Nepali-to-English video dubbing pipeline that transcribes speech, translates it, generates dubbed audio, and combines it with the video."
+    "description": "An AI-powered Nepali-to-English video dubbing pipeline that transcribes speech, translates it, generates dubbed audio, and combines it with the video.",
+    "reason": "no agent angle; unfinished backend scaffold with placeholder API calls"
   },
   {
     "repo": "hellbuster45/Linudio",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: video dubbing agent",
     "stars": 0,
-    "description": "Self-hosted Youtube Video Translation / Dubbing AI Agent"
+    "description": "Self-hosted Youtube Video Translation / Dubbing AI Agent",
+    "reason": "no agent angle; web app for dubbing YouTube links, no agent interface"
   },
   {
     "repo": "rshnloc/assamese-booking-chatbot",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: video dubbing agent",
     "stars": 0,
-    "description": "Review-first Assamese translation, voiceover and video dubbing agent"
+    "description": "Review-first Assamese translation, voiceover and video dubbing agent",
+    "reason": "no agent angle; command-line dubbing pipeline, not operated by a coding agent"
   },
   {
     "repo": "mrhacker8958-lab/AI-VisionX-Dubbing-Studio",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: video dubbing agent",
     "stars": 0,
-    "description": "Offline AI dubbing, video editing, lip-sync and AI agents for Android."
+    "description": "Offline AI dubbing, video editing, lip-sync and AI agents for Android.",
+    "reason": "The repository is empty."
   },
   {
     "repo": "Yewaung/video-recap-skill",
-    "status": "todo",
+    "status": "added",
     "source": "search: video dubbing agent",
     "stars": 0,
     "description": "Myanmar video recap & dubbing Agent Skill + Clean Architecture CLI (Edge Neural TTS, FFmpeg libass Burmese subtitles, interactive wizard)"
   },
   {
     "repo": "PaNhaLin/PaNha-Dubber-Agnet",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: video dubbing agent",
     "stars": 0,
-    "description": "PaNha Dubber Agent Professional AI Dubbing & Video Editing Studio Everything you need in one workspace."
+    "description": "PaNha Dubber Agent Professional AI Dubbing & Video Editing Studio Everything you need in one workspace.",
+    "reason": "no agent angle"
   },
   {
     "repo": "JavieHan/ai-avatar-video-maker",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: video dubbing agent",
     "stars": 0,
-    "description": "Agent-assisted AI talking-head video workflow with human review, Muse generation, local dubbing and editable Remotion projects."
+    "description": "Agent-assisted AI talking-head video workflow with human review, Muse generation, local dubbing and editable Remotion projects.",
+    "reason": "generation only, no source footage"
   },
   {
     "repo": "braiv/mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: video dubbing agent",
     "stars": 0,
     "description": "Braiv MCP server plugin: AI video dubbing, translation, voiceover and music for agents"
   },
   {
     "repo": "Bonframe/bonframe-skills",
-    "status": "todo",
+    "status": "added",
     "source": "search: video dubbing agent",
     "stars": 0,
     "description": "Agent skills for Bonframe: video editing, Memory, translation, dubbing and distributed lip sync"
   },
   {
     "repo": "tj-doomer/zerocostvoicefarm",
-    "status": "todo",
+    "status": "added",
     "source": "search: video dubbing agent",
     "stars": 0,
     "description": "The headless, zero-cost video dubbing engine for AI agents and creator pipelines"
   },
   {
     "repo": "ratikabansod-web/Multi-Agent-AI-Movie-Dubbing-Pipeline",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: video dubbing agent",
     "stars": 0,
-    "description": "Developed a LangGraph-based multi-agent AI pipeline to dub English movie clips into Hindi while preserving speaker identity, emotion, and lip synchronization. Integrated speech recognition, speaker di"
+    "description": "Developed a LangGraph-based multi-agent AI pipeline to dub English movie clips into Hindi while preserving speaker identity, emotion, and lip synchronization. Integrated speech recognition, speaker di",
+    "reason": "no agent angle"
   },
   {
     "repo": "sun9bear/aitrans-video-skills",
-    "status": "todo",
+    "status": "added",
     "source": "search: video dubbing agent",
     "stars": 0,
     "description": "AITrans.Video agent skill + Claude Code plugin: translate and dub videos through the AITrans.Video MCP server"
   },
   {
     "repo": "braiv/braiv-skills",
-    "status": "todo",
+    "status": "added",
     "source": "search: video dubbing agent",
     "stars": 0,
     "description": "Agent skills for Braiv: AI dubbing, voiceover and video tools via the Braiv MCP server"
   },
   {
     "repo": "Swallowitup/swallow-subtitle",
-    "status": "todo",
+    "status": "added",
     "source": "search: video dubbing agent",
     "stars": 0,
     "description": "Chinese-to-English video dubbing Agent Skill with fixed voices, short auditions, and standalone subtitles."
   },
   {
     "repo": "Vedharaj/autonomous-vertical-video-studio",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: video dubbing agent",
     "stars": 0,
-    "description": "Autonomous Vertical Video Studio: Multi-agent pipeline for 9:16 vertical short fiction series (Flow, Gemini Vision, Sarvam AI dubbing, SciPy Foley & SMM queue)"
+    "description": "Autonomous Vertical Video Studio: Multi-agent pipeline for 9:16 vertical short fiction series (Flow, Gemini Vision, Sarvam AI dubbing, SciPy Foley & SMM queue)",
+    "reason": "generation only, no source footage"
   },
   {
     "repo": "yimoo-ai/yimoo-ai-video-skill",
-    "status": "todo",
+    "status": "added",
     "source": "search: video dubbing agent",
     "stars": 0,
     "description": "Official YiMoo AI Agent Skill & zero-dependency Python CLI for Claude Code, Codex & Cursor — AI video translation, dubbing, upscaling, H3 video & Qwen image workflows."
   },
   {
     "repo": "malyalamounika051-bit/Agentic-video-dubber",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: video dubbing agent",
     "stars": 0,
-    "description": "An autonomous multi-agent AI system that automatically downloads, transcribes, translates, synthesizes AI voices, and creates fully dubbed videos with a modern real-time React dashboard. 🎥🤖🎙️"
+    "description": "An autonomous multi-agent AI system that automatically downloads, transcribes, translates, synthesizes AI voices, and creates fully dubbed videos with a modern real-time React dashboard. 🎥🤖🎙️",
+    "reason": "no agent angle"
   },
   {
     "repo": "allvoicelab/AllVoiceLab-MCP",
-    "status": "todo",
+    "status": "added",
     "source": "search: video translation mcp",
     "stars": 66,
     "description": "Official AllVoiceLab Model Context Protocol (MCP) server, supporting interaction with powerful text-to-speech and video translation APIs. "
@@ -4676,70 +4702,74 @@
   },
   {
     "repo": "equalang/equalang-mcp",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: video translation mcp",
     "stars": 22,
-    "description": "MCP server for Equalang: translate PDF, DOCX, PPTX, XLSX, EPUB, subtitles, pictures, audio and video with the layout kept; transcribe recordings."
+    "description": "MCP server for Equalang: translate PDF, DOCX, PPTX, XLSX, EPUB, subtitles, pictures, audio and video with the layout kept; transcribe recordings.",
+    "reason": "mainly document translation; video only yields subtitles or transcript"
   },
   {
     "repo": "aadilr/changethisfile-mcp",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: video translation mcp",
     "stars": 6,
-    "description": "MCP server for ChangeThisFile — file conversion across 1,000+ routes (image, video, audio, document, data, font, ebook, archive), plus translation, table extraction and exact-size compression. 25 free"
+    "description": "MCP server for ChangeThisFile — file conversion across 1,000+ routes (image, video, audio, document, data, font, ebook, archive), plus translation, table extraction and exact-size compression. 25 free",
+    "reason": "file format converter, not video editing"
   },
   {
     "repo": "mikey1384/translator",
-    "status": "todo",
+    "status": "added",
     "source": "search: video translation mcp",
     "stars": 4,
     "description": "Open-source desktop app for macOS & Windows: paste a video link from almost any site and watch it with translated subtitles in 39 languages. Includes a local MCP server for Claude, Codex, Gemini & Ant"
   },
   {
     "repo": "TusharSoni014/clauditor",
-    "status": "todo",
+    "status": "added",
     "source": "search: video translation mcp",
     "stars": 3,
     "description": "Edit narrated screen recordings into finished videos with an AI agent: OCR-anchored zooms and highlights, translated captions, music, outro. CLI + local studio + MCP server, skill and Claude Code plug"
   },
   {
     "repo": "Suvraneel/Radlet",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: video translation mcp",
     "stars": 2,
-    "description": "Free Mac file converter on a weapon wheel. Drag a file, hold Shift, flick to a tool: convert, compress, crop, resize or translate images, PDFs, video, audio and documents without leaving Finder. Nothi"
+    "description": "Free Mac file converter on a weapon wheel. Drag a file, hold Shift, flick to a tool: convert, compress, crop, resize or translate images, PDFs, video, audio and documents without leaving Finder. Nothi",
+    "reason": "general file converter; video editing is incidental"
   },
   {
     "repo": "nppu-prog/nppu-mcp",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: video translation mcp",
     "stars": 1,
-    "description": "NPPU remote MCP server: pay-per-use AI image & video tools for agents (image/video generation, upscaling, subtitles, translation, lip sync)"
+    "description": "NPPU remote MCP server: pay-per-use AI image & video tools for agents (image/video generation, upscaling, subtitles, translation, lip sync)",
+    "reason": "mainly generation; repo holds only setup docs for a hosted service"
   },
   {
     "repo": "krakonjac300-pixel/agent-media-toolkit-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: video translation mcp",
     "stars": 1,
     "description": "15 media & data tools for AI agents (MCP + x402): search, transcription, subtitles, voiceover, translation & more."
   },
   {
     "repo": "CommonNinja/vidocu-mcp-server",
-    "status": "todo",
+    "status": "added",
     "source": "search: video translation mcp",
     "stars": 1,
     "description": "The AI Knowledge Platform as MCP tools. Turn videos, PDFs, and slides into subtitles, voiceovers, translations, and docs from any MCP client. Free plan works."
   },
   {
     "repo": "EngDawood/video-caption",
-    "status": "todo",
+    "status": "added",
     "source": "search: video translation mcp",
     "stars": 1,
     "description": "Telegram bot on Cloudflare Workers — fetches a video (upload or social link), transcribes speech, translates it, and burns captions back in. Durable retryable pipeline with per-video settings and re-r"
   },
   {
     "repo": "willynilly0085-creator/tarjim",
-    "status": "todo",
+    "status": "added",
     "source": "search: video translation mcp",
     "stars": 1,
     "description": "Subtitles and dubbing for any video, from any language to any language, on your own computer. Developed by Indicators (indicators.sa)."
@@ -4754,98 +4784,105 @@
   },
   {
     "repo": "devcsde/oatda-skills",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: video translation mcp",
     "stars": 1,
-    "description": "Claude Code plugin: 9 skills for OATDA unified LLM API gateway - text, vision, image, video, audio (TTS/STT/translation). 10+ providers, 1 API key."
+    "description": "Claude Code plugin: 9 skills for OATDA unified LLM API gateway - text, vision, image, video, audio (TTS/STT/translation). 10+ providers, 1 API key.",
+    "reason": "generation only, no source footage"
   },
   {
     "repo": "DamienBecherini/dl-sub-dub",
-    "status": "todo",
+    "status": "added",
     "source": "search: video translation mcp",
     "stars": 1,
     "description": "Understand, and be understood, in a language you do not speak: videos subtitled, translated and dubbed, a face-to-face conversation, video calls. On your machine."
   },
   {
     "repo": "api-evangelist/heygen",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: video translation mcp",
     "stars": 1,
-    "description": "HeyGen — independent third-party profile of a public API surface, by API Evangelist. HeyGen is an AI video generation platform that creates studio-quality avatar videos, voice clones, and translated v"
+    "description": "HeyGen — independent third-party profile of a public API surface, by API Evangelist. HeyGen is an AI video generation platform that creates studio-quality avatar videos, voice clones, and translated v",
+    "reason": "catalog profile of a third-party API, contains no software"
   },
   {
     "repo": "Luissalet/LumieresHoard",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: video translation mcp",
     "stars": 1,
-    "description": "Local video editor: multitrack timeline with speed curves, masks, nesting and multicam, text-based editing with speaker separation, automatic cuts, captions and translated subtitles, vertical reframin"
+    "description": "Local video editor: multitrack timeline with speed curves, masks, nesting and multicam, text-based editing with speaker separation, automatic cuts, captions and translated subtitles, vertical reframin",
+    "reason": "README says project is absorbed by Luissalet/ProsperosHoard"
   },
   {
     "repo": "MaplesMcDepth/krillin-mcp",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: video translation mcp",
     "stars": 0,
-    "description": "MCP server wrapper for KrillinAI video translation and dubbing"
+    "description": "MCP server wrapper for KrillinAI video translation and dubbing",
+    "reason": "stub wrapper for an unverified API, almost no code, no license file"
   },
   {
     "repo": "umakhanpro/vocalingo-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: video translation mcp",
     "stars": 0,
     "description": "VocaLingo MCP server — connect AI agents to voice cloning, TTS, audio/video translation, subtitles and video summarization"
   },
   {
     "repo": "vocalstack/mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: video translation mcp",
     "stars": 0,
     "description": "VocalStack MCP server: transcribe, translate, search and summarize audio and video, and run live broadcasts, from any MCP client."
   },
   {
     "repo": "kverdecia/kvo-video-translator",
-    "status": "todo",
+    "status": "blocked",
     "source": "search: video translation mcp",
     "stars": 0,
-    "description": "python package/cli/mcp/gui to translate videos"
+    "description": "python package/cli/mcp/gui to translate videos",
+    "reason": "README.md is empty; no description of what it does or how to run it."
   },
   {
     "repo": "vhmartinezm/awesomevideo-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: video translation mcp",
     "stars": 0,
     "description": "Remote MCP server for AI video editing: captions, translation, dubbing, 9:16 shorts."
   },
   {
     "repo": "spyderman4g63/joggai-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: video translation mcp",
     "stars": 0,
     "description": "MCP server for the Jogg.ai video generation API - 47 tools for avatars, video creation, templates, translation, lip sync, webhooks"
   },
   {
     "repo": "amatoshitube/plancia-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: video translation mcp",
     "stars": 0,
     "description": "MCP server for Plancia: AI video clips and video translation with real lip sync in 6 languages. Pay per second in EUR, no subscription."
   },
   {
     "repo": "danfollett/heygen-mcp-custom",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: video translation mcp",
     "stars": 0,
-    "description": "Custom MCP server exposing the full HeyGen API — multi-scene videos, templates, assets, folders, translation, and more."
+    "description": "Custom MCP server exposing the full HeyGen API — multi-scene videos, templates, assets, folders, translation, and more.",
+    "reason": "generation only, mainly avatar videos; translation is one tool"
   },
   {
     "repo": "mnicole-dev/heygen-mcp-server",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: video translation mcp",
     "stars": 0,
-    "description": "MCP server for the HeyGen API — 15 tools for AI video generation, avatars, voices, templates, translation, and streaming"
+    "description": "MCP server for the HeyGen API — 15 tools for AI video generation, avatars, voices, templates, translation, and streaming",
+    "reason": "generation only, mainly avatar videos; translation is one tool"
   },
   {
     "repo": "monthop-gmail/transcript-mcp-claude",
-    "status": "todo",
+    "status": "added",
     "source": "search: video translation mcp",
     "stars": 0,
     "description": "MCP Server All-in-One: YouTube, Audio, Video Transcription + Translation, Summarization, Chapters, Subtitles, Batch (19 tools, port 3013)"
@@ -4860,38 +4897,40 @@
   },
   {
     "repo": "btahir/plainscribe-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: video translation mcp",
     "stars": 0,
     "description": "MCP server for PlainScribe: transcribe audio, video and YouTube links to text, subtitles, translations and summaries."
   },
   {
     "repo": "hojicha39/whisper-transcriber-srt-subtitles-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: video translation mcp",
     "stars": 0,
     "description": "Hosted MCP server docs for open-source Whisper transcription: audio, video & podcast RSS to text, SRT/VTT subtitles, English translation and burned-in MP4 on Apify."
   },
   {
     "repo": "GarfieldHuang/whisper-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: video translation mcp",
     "stars": 0,
     "description": "Local speech transcription MCP server using faster-whisper. Transcribe/translate audio and video to JSON, text, SRT or VTT."
   },
   {
     "repo": "shixinzhang/toktranscript-skill",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: video translation mcp",
     "stars": 0,
-    "description": "Extract video transcripts, translate subtitles and download TikTok, YouTube, Instagram and Facebook videos through TokTranscript MCP."
+    "description": "Extract video transcripts, translate subtitles and download TikTok, YouTube, Instagram and Facebook videos through TokTranscript MCP.",
+    "reason": "transcripts and downloads only, no video editing"
   },
   {
     "repo": "Gamsi-Honest/omni-jot-mcp",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: video translation mcp",
     "stars": 0,
-    "description": "Single-video & channel AI intelligence jotter decoding ancient truths, original languages, and direct translations via a hosted Remote MCP connector."
+    "description": "Single-video & channel AI intelligence jotter decoding ancient truths, original languages, and direct translations via a hosted Remote MCP connector.",
+    "reason": "The repository is empty."
   },
   {
     "repo": "cmparisien/videocalltranslator-cursor-plugin",
@@ -4903,45 +4942,50 @@
   },
   {
     "repo": "traspion/claude-plugin",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: video translation mcp",
     "stars": 0,
-    "description": "Traspion for Claude: transcribe audio and video, translate, edit and export transcripts."
+    "description": "Traspion for Claude: transcribe audio and video, translate, edit and export transcripts.",
+    "reason": "transcript service only, no video editing"
   },
   {
     "repo": "guaikei/video-to-text-api",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: video translation mcp",
     "stars": 0,
-    "description": "视频转文字API - 视频文案提取、总结、改写、金句、翻译，支持 mp4 链接。Video to Text API for transcription, summary, rewrite, quotes and translation."
+    "description": "视频转文字API - 视频文案提取、总结、改写、金句、翻译，支持 mp4 链接。Video to Text API for transcription, summary, rewrite, quotes and translation.",
+    "reason": "text extraction and rewriting only, no video editing"
   },
   {
     "repo": "johnmak-cnr/openpave-heygen-mcp",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: video translation mcp",
     "stars": 0,
-    "description": "Doctrine playbook for the HeyGen Remote MCP server (mcp.heygen.com, mcp__heygen__* tools) - verified MCP-only doctrines for avatar, video, translate, and the full tool catalog"
+    "description": "Doctrine playbook for the HeyGen Remote MCP server (mcp.heygen.com, mcp__heygen__* tools) - verified MCP-only doctrines for avatar, video, translate, and the full tool catalog",
+    "reason": "mainly HeyGen avatar generation; documentation for the PAVE agent and a hosted service"
   },
   {
     "repo": "equalang/equalang-dsh-plugin",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: video translation mcp",
     "stars": 0,
-    "description": "Equalang for DeepSeek Harness (dsh): translate documents, slides, spreadsheets, e-books, subtitles, pictures, audio and video with their layout kept, and transcribe recordings."
+    "description": "Equalang for DeepSeek Harness (dsh): translate documents, slides, spreadsheets, e-books, subtitles, pictures, audio and video with their layout kept, and transcribe recordings.",
+    "reason": "mainly document translation; video input only yields subtitle text; built for DeepSeek Harness"
   },
   {
     "repo": "richawo/yaps-plugins",
-    "status": "todo",
+    "status": "added",
     "source": "search: video translation mcp",
     "stars": 0,
     "description": "Transcription, captions, speech, translation, audio, image and video tools for AI agents. 14 skills powered by the local Yaps app."
   },
   {
     "repo": "guru431/studio",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: video translation mcp",
     "stars": 0,
-    "description": "Self-hosted AI workspace with project chats and files, image and video generation, speech, OCR, translation, media editing, redaction, MCP tools, and remote coding with Claude Code, Codex, OpenCode, a"
+    "description": "Self-hosted AI workspace with project chats and files, image and video generation, speech, OCR, translation, media editing, redaction, MCP tools, and remote coding with Claude Code, Codex, OpenCode, a",
+    "reason": "general AI workspace, no agent-operated video editing"
   },
   {
     "repo": "bassemkahki/campaign-prompt-agent",
@@ -4961,7 +5005,7 @@
   },
   {
     "repo": "zachshallbetter/adobe-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: premiere pro mcp",
     "stars": 60,
     "description": "Local MCP servers for Adobe InDesign, Illustrator, Photoshop, After Effects and Premiere Pro: 1,198 tools for AI assistants. Part of Creative MCP."
@@ -7305,6 +7349,11 @@
   },
   {
     "repo": "RBYHNDRDS/find-b-roll",
+    "status": "todo",
+    "source": "Found while reviewing another candidate, 2026-12-16"
+  },
+  {
+    "repo": "Luissalet/ProsperosHoard",
     "status": "todo",
     "source": "Found while reviewing another candidate, 2026-12-16"
   }
