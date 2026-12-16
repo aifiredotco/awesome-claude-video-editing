@@ -96,3 +96,17 @@ agent skill rough cut talking head
 local MCP server FFmpeg trim merge subtitles
 MCP server video editing timeline agent
 ffmpeg mcp server trim concat
+MCP server public domain stock footage clip cutter
+agent skill multicam podcast edit
+claude skill davinci resolve timeline auto rough cut
+agent skill live stream highlight clips ffmpeg
+claude code skill burn bilingual subtitles into video
+agent skill talking head reel captions remotion hyperframes
+claude skill word-level captions forced alignment whisperx
+claude skill burn subtitles whisper ffmpeg
+agent skill karaoke subtitles ass
+claude code skill capcut project editing
+agent skill reels talking head editor ffmpeg whisper
+davinci resolve mcp server
+bilingual subtitle burn-in claude skill
+talking-head video post-production claude code skill
