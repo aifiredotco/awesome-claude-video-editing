@@ -8687,7 +8687,6 @@
       "claude-code",
       "codex",
       "cursor",
-      "gemini-cli",
       "mcp"
     ],
     "non_coder": true,
