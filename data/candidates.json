@@ -4407,10 +4407,11 @@
   },
   {
     "repo": "yanghhu/ai-voiceover-studio",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: video dubbing agent",
     "stars": 2,
-    "description": "Open-source AI voiceover & faceless video generator (Python CLI). Turn a script into text-to-speech narration, SRT subtitles and YouTube, Shorts or TikTok videos with word-by-word captions, B-roll and"
+    "description": "Open-source AI voiceover & faceless video generator (Python CLI). Turn a script into text-to-speech narration, SRT subtitles and YouTube, Shorts or TikTok videos with word-by-word captions, B-roll and",
+    "reason": "generation only, no source footage"
   },
   {
     "repo": "DataArcTech/ai-video-dubber",
@@ -4512,10 +4513,11 @@
   },
   {
     "repo": "Anlexis/agentic-star-ai-video-dubbing-disclosure-compliance-agent",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: video dubbing agent",
     "stars": 0,
-    "description": "AI agent for determining synthetic-content disclosures for AI-dubbed product videos, built with Agentic Star."
+    "description": "AI agent for determining synthetic-content disclosures for AI-dubbed product videos, built with Agentic Star.",
+    "reason": "not a video editing tool"
   },
   {
     "repo": "deepan11223344-ui/Transalation-Ai-Agent",
@@ -4666,10 +4668,11 @@
   },
   {
     "repo": "Edmund724/BiliScript",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: video translation mcp",
     "stars": 27,
-    "description": "开源的 B 站与 YouTube 视频伴读浏览器扩展：在视频页侧边栏提供免 Key 双语字幕、AI 章节概览、多模态对话、无字幕语音转写、时间戳笔记与本地 Agent / MCP 桥接。"
+    "description": "开源的 B 站与 YouTube 视频伴读浏览器扩展：在视频页侧边栏提供免 Key 双语字幕、AI 章节概览、多模态对话、无字幕语音转写、时间戳笔记与本地 Agent / MCP 桥接。",
+    "reason": "not a video editing tool: browser extension for watching videos with subtitles and notes"
   },
   {
     "repo": "equalang/equalang-mcp",
@@ -4743,10 +4746,11 @@
   },
   {
     "repo": "MelnixDev/codex-ymt",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: video translation mcp",
     "stars": 1,
-    "description": "Open-source Codex plugin and MCP server for translating YouTube video titles and descriptions, reviewing multilingual metadata, and safely publishing approved localizations."
+    "description": "Open-source Codex plugin and MCP server for translating YouTube video titles and descriptions, reviewing multilingual metadata, and safely publishing approved localizations.",
+    "reason": "not a video editing tool: translates YouTube titles and descriptions only"
   },
   {
     "repo": "devcsde/oatda-skills",
@@ -4848,10 +4852,11 @@
   },
   {
     "repo": "mamq144/srt-translator-mcp",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: video translation mcp",
     "stars": 0,
-    "description": "خادم MCP لترجمة ومعالجة ملفات الترجمة السينمائية SRT بدقة وسياق ذكي | An MCP server for context-aware movie & video SRT subtitle translation."
+    "description": "خادم MCP لترجمة ومعالجة ملفات الترجمة السينمائية SRT بدقة وسياق ذكي | An MCP server for context-aware movie & video SRT subtitle translation.",
+    "reason": "not a video editing tool: translates SRT subtitle text files, no footage"
   },
   {
     "repo": "btahir/plainscribe-mcp",
@@ -4890,10 +4895,11 @@
   },
   {
     "repo": "cmparisien/videocalltranslator-cursor-plugin",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: video translation mcp",
     "stars": 0,
-    "description": "Cursor plugin for VideoCallTranslator: set up live translated video calls (41 languages) from Cursor's agent. Connects to https://videocalltranslator.com/mcp by OAuth."
+    "description": "Cursor plugin for VideoCallTranslator: set up live translated video calls (41 languages) from Cursor's agent. Connects to https://videocalltranslator.com/mcp by OAuth.",
+    "reason": "not a video editing tool: live translation of video calls"
   },
   {
     "repo": "traspion/claude-plugin",
@@ -4939,17 +4945,19 @@
   },
   {
     "repo": "bassemkahki/campaign-prompt-agent",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: video translation mcp",
     "stars": 0,
-    "description": "MCP server for creative campaign ingestion and prompt generation. Translates high-level creative direction into precise image and video generation prompts with visual consistency and production-ready "
+    "description": "MCP server for creative campaign ingestion and prompt generation. Translates high-level creative direction into precise image and video generation prompts with visual consistency and production-ready ",
+    "reason": "generation only, no source footage"
   },
   {
     "repo": "SELAT-AI/selat-gemini",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: video translation mcp",
     "stars": 0,
-    "description": "SELAT for Gemini CLI — discover and pay for capabilities beyond your model's native abilities (image/video/audio generation, translation, web scraping, real-time and on-chain data), per use, from your"
+    "description": "SELAT for Gemini CLI — discover and pay for capabilities beyond your model's native abilities (image/video/audio generation, translation, web scraping, real-time and on-chain data), per use, from your",
+    "reason": "not a video editing tool"
   },
   {
     "repo": "zachshallbetter/adobe-mcp",
@@ -5667,10 +5675,11 @@
   },
   {
     "repo": "useapi/dreamina-api",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: capcut mcp",
     "stars": 12,
-    "description": "Node.js and Python examples for the useapi.net Dreamina (CapCut) API: Seedance 2.5, 2.0, 2.0 Fast and 2.0 Mini video, HappyHorse 1.1 and Wan 3.0 on Canada accounts, plus Seedream 5.0, GPT Image 2.5 an"
+    "description": "Node.js and Python examples for the useapi.net Dreamina (CapCut) API: Seedance 2.5, 2.0, 2.0 Fast and 2.0 Mini video, HappyHorse 1.1 and Wan 3.0 on Canada accounts, plus Seedream 5.0, GPT Image 2.5 an",
+    "reason": "generation only, no source footage"
   },
   {
     "repo": "mane23-ai/claude-capcut-skill",

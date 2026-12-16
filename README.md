@@ -19,7 +19,7 @@ Each row tells you, before you install anything:
 <!-- LIST:START -->
 **350 repos** listed · 0 tested by hand · every note checked against the repo's own README.
 
-**Review progress:** 631 repos reviewed: 350 listed, 281 not included (each with its reason in [data/candidates.json](data/candidates.json)). 432 candidates are still in the queue.
+**Review progress:** 640 repos reviewed: 350 listed, 290 not included (each with its reason in [data/candidates.json](data/candidates.json)). 423 candidates are still in the queue.
 
 ## Contents
 
