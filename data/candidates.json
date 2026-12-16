@@ -3545,367 +3545,381 @@
   },
   {
     "repo": "luizgustavof/tkd",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: shorts clipper claude",
     "stars": 4,
-    "description": "Runs TikTok / YouTube Shorts channels on its own: live-stream clipper and footage edits, with Claude Code making the creative calls. Rust + Tauri desktop app."
+    "description": "Runs TikTok / YouTube Shorts channels on its own: live-stream clipper and footage edits, with Claude Code making the creative calls. Rust + Tauri desktop app.",
+    "reason": "no agent angle"
   },
   {
     "repo": "liaqateagle/gta6-clipper",
-    "status": "todo",
+    "status": "added",
     "source": "search: shorts clipper claude",
     "stars": 3,
     "description": "Learn With Liaqat GTA 6 Clipper: a free Claude Code skill that turns GTA 6 streams and videos into finished 9:16 Shorts with captions, hooks and a review app"
   },
   {
     "repo": "Maliot100X/GTA6-AutoClipper-Agent",
-    "status": "todo",
+    "status": "added",
     "source": "search: shorts clipper claude",
     "stars": 3,
     "description": "GTA 6 full video automation for Grok / Claude agents: finds viral gameplay, cuts 60-90s full-view vertical clips, writes SEO, posts to YouTube / Instagram / Facebook / TikTok. One-command install, 37 "
   },
   {
     "repo": "pbe-creative-ventures/gta6-skill-pack",
-    "status": "todo",
+    "status": "added",
     "source": "search: shorts clipper claude",
     "stars": 3,
     "description": "GTA 6 stream clipper skill for AI Agents (Grok Bot, Claude, Cursor). Turn a stream VOD you own into YouTube Shorts, TikToks, Reels and a long-form cut, with word-by-word captions, covers and safe soun"
   },
   {
     "repo": "j35dev/Clipper-Flash",
-    "status": "todo",
+    "status": "added",
     "source": "search: shorts clipper claude",
     "stars": 2,
     "description": "Agent-native clipping toolkit: turn YouTube livestreams into Shorts with your coding agent (Claude Code / Codex)."
   },
   {
     "repo": "Itsme23476/gta-clipper",
-    "status": "todo",
+    "status": "added",
     "source": "search: shorts clipper claude",
     "stars": 2,
     "description": "Free Claude Code skill that turns finished GTA 6 streams (Twitch, Kick, YouTube) into vertical Shorts: facecam on top, gameplay below, captions and zooms. Mac and Windows."
   },
   {
     "repo": "vonzelle-vzt/vzt-reel-clipper",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: shorts clipper claude",
     "stars": 2,
-    "description": "Local AI agent that turns 1 longform video into N captioned vertical shorts — speech mode (transcript+claude) and sports mode (audio-energy play detection). No paid API."
+    "description": "Local AI agent that turns 1 longform video into N captioned vertical shorts — speech mode (transcript+claude) and sports mode (audio-energy play detection). No paid API.",
+    "reason": "no agent angle"
   },
   {
     "repo": "preetamvr1595/youtube-autopilot",
-    "status": "todo",
+    "status": "added",
     "source": "search: shorts clipper claude",
     "stars": 1,
     "description": "Idea to upload-ready YouTube video in one command — free local-first plugin for Claude (scripts, voiceover, Whisper captions, FFmpeg editing, thumbnails, SEO, Shorts clipper)."
   },
   {
     "repo": "ghassenchihi/stream-clipper",
-    "status": "todo",
+    "status": "added",
     "source": "search: shorts clipper claude",
     "stars": 1,
     "description": "AI pipeline that turns Twitch/YouTube livestreams into captioned 9:16 Shorts - built 100% with Claude"
   },
   {
     "repo": "taarruunnnn/gta6-clipper",
-    "status": "todo",
+    "status": "added",
     "source": "search: shorts clipper claude",
     "stars": 1,
     "description": "GTA 6 clipper and YouTube Shorts automation: a Claude Code skill (Codex-ready) that finds the best stream moments, edits them into Shorts and posts them. Free, open source, runs locally, works for any"
   },
   {
     "repo": "connectfazla/ortha-clipper",
-    "status": "todo",
+    "status": "added",
     "source": "search: shorts clipper claude",
     "stars": 1,
     "description": "AI GTA 6 stream clipper for Claude Code: turn Twitch & YouTube streams (live or VOD) into captioned 9:16 TikToks, Shorts and Reels. Chat-spike detection, auto facecam framing, word-by-word captions. N"
   },
   {
     "repo": "BraydenFeng/clipper",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: shorts clipper claude",
     "stars": 0,
-    "description": "Turn long lectures into captioned vertical shorts. Whisper + Claude + ffmpeg."
+    "description": "Turn long lectures into captioned vertical shorts. Whisper + Claude + ffmpeg.",
+    "reason": "no agent angle; web app that calls the Anthropic API itself"
   },
   {
     "repo": "Itsme23476/claude-clipper",
-    "status": "todo",
+    "status": "added",
     "source": "search: shorts clipper claude",
     "stars": 0,
     "description": "Free Claude Code skill that turns one long video into vertical Shorts with captions and zooms. Mac only."
   },
   {
     "repo": "sanyamgargg/clipper",
-    "status": "todo",
+    "status": "blocked",
     "source": "search: shorts clipper claude",
     "stars": 0,
-    "description": "Local pipeline that turns campaign long-form videos into vertical shorts (whisper.cpp, MediaPipe, ffmpeg, claude -p, Telegram inbox)"
+    "description": "Local pipeline that turns campaign long-form videos into vertical shorts (whisper.cpp, MediaPipe, ffmpeg, claude -p, Telegram inbox)",
+    "reason": "No README in the repo (404); only CLAUDE.md and PLAN.md, so rule 3 cannot be checked."
   },
   {
     "repo": "phillipalcock/scifi-clipper",
-    "status": "todo",
+    "status": "added",
     "source": "search: shorts clipper claude",
     "stars": 0,
     "description": "Claude Code skill: turns sci-fi interviews and film clips into vertical Shorts for educators"
   },
   {
     "repo": "adnanpasha154-wq/gta-clipper",
-    "status": "todo",
+    "status": "added",
     "source": "search: shorts clipper claude",
     "stars": 0,
     "description": "Free Claude Code skill: turn a finished GTA stream into 9:16 Shorts with captions"
   },
   {
     "repo": "ayanotateyama90/clipper-app",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: shorts clipper claude",
     "stars": 0,
-    "description": "YouTube Shorts generator — paste a URL, Claude finds viral moments, edit with subtitles, export 9:16 MP4"
+    "description": "YouTube Shorts generator — paste a URL, Claude finds viral moments, edit with subtitles, export 9:16 MP4",
+    "reason": "no agent angle; Next.js app, README is the default template"
   },
   {
     "repo": "macoveigabriela8/gta-clipper",
-    "status": "todo",
+    "status": "added",
     "source": "search: shorts clipper claude",
     "stars": 0,
     "description": "One stream link in, finished vertical GTA Shorts out. A free Claude Code skill for Mac and Windows."
   },
   {
     "repo": "officialtapesh/viral-clipper",
-    "status": "todo",
+    "status": "added",
     "source": "search: shorts clipper claude",
     "stars": 0,
     "description": "Free, open-source AI clipping (Opus Clip / Klap / Vizard alternative) + Claude skill: long video → viral vertical shorts with captions"
   },
   {
     "repo": "tomasibanezlabs/VOD-clipper",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: shorts clipper claude",
     "stars": 0,
-    "description": "Turn long streams into highlight videos, clips and Shorts. Claude picks the moments; your PC cuts them in full quality."
+    "description": "Turn long streams into highlight videos, clips and Shorts. Claude picks the moments; your PC cuts them in full quality.",
+    "reason": "no agent angle; Windows desktop app with the user pasting into claude.ai"
   },
   {
     "repo": "mah0cb/standup-clipper",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: shorts clipper claude",
     "stars": 0,
-    "description": "Stand-up gösterilerinden kahkaha tespitiyle en komik anları bulup Türkçe altyazılı dikey kısa videolar üreten yerel araç (Whisper + Claude + ffmpeg)."
+    "description": "Stand-up gösterilerinden kahkaha tespitiyle en komik anları bulup Türkçe altyazılı dikey kısa videolar üreten yerel araç (Whisper + Claude + ffmpeg).",
+    "reason": "no agent angle"
   },
   {
     "repo": "madudm/video-clipper-lite",
-    "status": "todo",
+    "status": "added",
     "source": "search: shorts clipper claude",
     "stars": 0,
     "description": "Free Claude Code skill: turn long videos and YouTube links into vertical Shorts with word-timed captions. Runs locally, no credits."
   },
   {
     "repo": "sasha543359/stream-clipper",
-    "status": "todo",
+    "status": "added",
     "source": "search: shorts clipper claude",
     "stars": 0,
     "description": "Нарезка стримов в вертикальные клипы под TikTok, Reels и Shorts через Claude Code. Скачивание, поиск моментов, монтаж и заголовки — локально, без GPU и платных API."
   },
   {
     "repo": "syeed-mahmud/cutsmith",
-    "status": "todo",
+    "status": "added",
     "source": "search: shorts clipper claude",
     "stars": 0,
     "description": "AI auto shorts clipper for Claude Code — long videos → ranked, captioned shorts, YouTube SEO and direct posting. Free & local."
   },
   {
     "repo": "PxrthYT/youtube-clipper-skill",
-    "status": "todo",
+    "status": "added",
     "source": "search: shorts clipper claude",
     "stars": 0,
     "description": "Claude Code skill: turn YouTube streams into edited vertical Shorts/Reels and post them to Instagram & YouTube. Fork of op7418/Youtube-clipper-skill."
   },
   {
     "repo": "jhoufc/live-clipper-skill",
-    "status": "todo",
+    "status": "added",
     "source": "search: shorts clipper claude",
     "stars": 0,
     "description": "Skill para Claude Code: corta lives do YouTube em shorts 9:16 enquanto a live ainda está rolando (DVR desde o início, whisper local, legenda, capa e descrição)."
   },
   {
     "repo": "uaredown/clips-shorts-plantilla",
-    "status": "todo",
+    "status": "added",
     "source": "search: shorts clipper claude",
     "stars": 0,
     "description": "Plantilla para montar un canal de YouTube Shorts con clips de streamers: pipeline en 6 etapas, clipper en vivo y subida por API (pensado para Claude Code)"
   },
   {
     "repo": "saracen66/gta6-shorts",
-    "status": "todo",
+    "status": "added",
     "source": "search: shorts clipper claude",
     "stars": 0,
     "description": "Agent skill: autonomous GTA VI stream clipper. Finds best/funny/WTF moments on Twitch, Kick, YouTube, judges with Claude, renders captioned shorts, posts to YouTube Shorts, TikTok, Instagram, Facebook"
   },
   {
     "repo": "aliabbosashurov/video-clipper",
-    "status": "todo",
+    "status": "added",
     "source": "search: shorts clipper claude",
     "stars": 0,
     "description": "A general-purpose AI video clipping skill for Claude Code. Turn livestreams, gaming videos, podcasts, interviews, and more into ready-to-post vertical clips for YouTube Shorts, TikTok, and Instagram R"
   },
   {
     "repo": "DrFIRASS/gta6-noface-clipper",
-    "status": "todo",
+    "status": "added",
     "source": "search: shorts clipper claude",
     "stars": 0,
     "description": "Unofficial fan tool: a Claude Code skill that turns GTA 6 (or any game) streams into Shorts that show only the gameplay, never the streamer's face. Optional HeyGen avatar, posting with Blotato."
   },
   {
     "repo": "chimaprince/gta6-clipper-windows",
-    "status": "todo",
+    "status": "added",
     "source": "search: shorts clipper claude",
     "stars": 0,
     "description": "Improved GTA 6 Clipper for Windows: YouTube, Twitch and Kick streams into campaign-ready 9:16 Shorts with Claude Code. Based on Ashton Voss AI's original."
   },
   {
     "repo": "morphhyy/skills",
-    "status": "todo",
+    "status": "added",
     "source": "search: shorts clipper claude",
     "stars": 0,
     "description": "Claude Code skills — live-stream-clipper: auto-clip Twitch/YouTube streams on chat hype into captioned vertical Shorts"
   },
   {
     "repo": "joshua4816470/ai-video-clipper",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: shorts clipper claude",
     "stars": 0,
-    "description": "A local CLI that turns any long video or YouTube URL into short, captioned, 9:16 clips for Shorts/Reels/TikTok. Transcription runs on your machine with faster-whisper - only a compact transcript is se"
+    "description": "A local CLI that turns any long video or YouTube URL into short, captioned, 9:16 clips for Shorts/Reels/TikTok. Transcription runs on your machine with faster-whisper - only a compact transcript is se",
+    "reason": "no agent angle; plain CLI that calls the Claude API"
   },
   {
     "repo": "wenayy/clip-pipeline-skill",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: shorts clipper claude",
     "stars": 0,
-    "description": "A Claude skill: the full methodology for building an AI video clipper (long video -> short vertical captioned clips)."
+    "description": "A Claude skill: the full methodology for building an AI video clipper (long video -> short vertical captioned clips).",
+    "reason": "knowledge-only skill, no working code"
   },
   {
     "repo": "gouthamk16/agentclip",
-    "status": "todo",
+    "status": "added",
     "source": "search: podcast clips agent",
     "stars": 32,
     "description": "Turn long videos, podcasts and streams into vertical short videos from inside Claude Code. Claude picks the moments and writes the hooks; your machine cuts the clips."
   },
   {
     "repo": "itsryanlenk/cutlist",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: podcast clips agent",
     "stars": 6,
-    "description": "Any long video plus its captions in, a clip plan, every title and description, and one thumbnail out. One Agent Skill for Claude Code, Codex, Cursor, Gemini CLI, and Copilot. Never publishes."
+    "description": "Any long video plus its captions in, a clip plan, every title and description, and one thumbnail out. One Agent Skill for Claude Code, Codex, Cursor, Gemini CLI, and Copilot. Never publishes.",
+    "reason": "plans clips and metadata only; does not edit video"
   },
   {
     "repo": "anju2246/azelia-clips",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: podcast clips agent",
     "stars": 3,
-    "description": "Open-source, local-first podcast clipper. Multi-agent curation (Finder → Critic → Ranker) on your laptop. MIT."
+    "description": "Open-source, local-first podcast clipper. Multi-agent curation (Finder → Critic → Ranker) on your laptop. MIT.",
+    "reason": "no agent angle; standalone web app that calls an LLM internally"
   },
   {
     "repo": "frenkd/podcast-clipper",
-    "status": "todo",
+    "status": "added",
     "source": "search: podcast clips agent",
     "stars": 2,
     "description": "Turn podcast episodes into short vertical clips (TikTok, Reels, Shorts) with a coding agent: captions, effects, your show's look, from chill to meme."
   },
   {
     "repo": "paul0li/clip-creator",
-    "status": "todo",
+    "status": "added",
     "source": "search: podcast clips agent",
     "stars": 1,
     "description": "Daily AI agent that picks the best moments from a podcast's YouTube livestreams and cuts them into vertical clips."
   },
   {
     "repo": "sujalmanpara/podcast-clip-agent-backend",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: podcast clips agent",
     "stars": 0,
-    "description": "AI-powered podcast → viral short-form clips. User provides own API keys. FastAPI + Celery + FFmpeg."
+    "description": "AI-powered podcast → viral short-form clips. User provides own API keys. FastAPI + Celery + FFmpeg.",
+    "reason": "no agent angle; REST API backend with Docker services"
   },
   {
     "repo": "sujalmanpara/podcast-agent-marketplace",
-    "status": "todo",
+    "status": "added",
     "source": "search: podcast clips agent",
     "stars": 0,
     "description": "AI-powered podcast → viral short-form clips. Marketplace agent for Nextbase. YouTube download, Whisper transcription, viral moment detection, auto-captions."
   },
   {
     "repo": "ForestPenland/podcast-clip-loop",
-    "status": "todo",
+    "status": "added",
     "source": "search: podcast clips agent",
     "stars": 0,
     "description": "Turn podcast episodes into clips and use editor feedback to improve future cuts. A portable skill for AI agents."
   },
   {
     "repo": "bitgate/clipsdk-api-skills",
-    "status": "todo",
+    "status": "added",
     "source": "search: podcast clips agent",
     "stars": 0,
     "description": "ClipSDK API agent skills, podcast & YouTube video clipping workflows, burned-in captions, webhooks, and REST examples"
   },
   {
     "repo": "jaylenmareko/clipsdoneforyou-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: podcast clips agent",
     "stars": 0,
     "description": "MCP server for ClipsDoneForYou — turn your human's long YouTube videos, livestreams, and podcasts into short clips (Shorts) for their own channel. First 10 clips free."
   },
   {
     "repo": "williamrice-pixel/AIL001_ContentAgent_WR",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: podcast clips agent",
     "stars": 0,
-    "description": "This agent converts hour long podcast recordings into 60-90 second short-form social-media-ready clips."
+    "description": "This agent converts hour long podcast recordings into 60-90 second short-form social-media-ready clips.",
+    "reason": "empty repo, one-line README and no code"
   },
   {
     "repo": "bitgate/clipsdk-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: podcast clips agent",
     "stars": 0,
     "description": "ClipSDK MCP server: automate podcast & YouTube video clipping with burned-in captions, speaker reframing, and word-level edits for AI agents"
   },
   {
     "repo": "ilenkov4you/claude-podcast-editor",
-    "status": "todo",
+    "status": "added",
     "source": "search: podcast clips agent",
     "stars": 0,
     "description": "Claude Code skills and agent for editing a podcast recorded in Zoom: Whisper word timestamps, text-based cut plan, mp3 and 16:9 video, subtitles, vertical clips, loudness checks"
   },
   {
     "repo": "QWebium/clipprism-skill",
-    "status": "todo",
+    "status": "added",
     "source": "search: podcast clips agent",
     "stars": 0,
     "description": "Agent skill for turning podcasts and long recordings into transcript-backed short clips with ClipPrism"
   },
   {
     "repo": "lucaswood082-dot/ai-edits-you-direct",
-    "status": "todo",
+    "status": "added",
     "source": "search: podcast clips agent",
     "stars": 0,
     "description": "Edit podcast clips with AI without making slop. Give your agent one file. AI edits. You direct."
   },
   {
     "repo": "insideailabs/youtube-shorts-agent-skill",
-    "status": "todo",
+    "status": "added",
     "source": "search: podcast clips agent",
     "stars": 0,
     "description": "Free AI Agent Skill (Claude Code, Hermes, OpenClaw) & n8n Video Bot that renders real 1080x1920 YouTube Shorts, Podcast Clips, chorus-synced Music Covers & Top-N Countdowns."
   },
   {
     "repo": "reach-up/castkit-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: podcast clips agent",
     "stars": 0,
     "description": "CastKit MCP server, agent skill and Claude Code plugin: long video or podcast in, captioned short clips out."
   },
   {
     "repo": "sgt-9304/ClipForge-AI",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: podcast clips agent",
     "stars": 0,
-    "description": "Agentic podcast-to-clip engine that transcribes long videos, discovers high-value moments, ranks candidates, generates captions and renders editor-reviewed vertical clips."
+    "description": "Agentic podcast-to-clip engine that transcribes long videos, discovers high-value moments, ranks candidates, generates captions and renders editor-reviewed vertical clips.",
+    "reason": "no agent angle; standalone web app"
   },
   {
     "repo": "JCA374/a2c",
@@ -3917,56 +3931,59 @@
   },
   {
     "repo": "inhai-wiki/spark-audio-skills",
-    "status": "todo",
+    "status": "added",
     "source": "search: podcast clips agent",
     "stars": 0,
     "description": "Two agent skills for Xfyun audio workflows: timestamped highlight clips and dual-voice podcasts, with Chinese guides and real audio examples."
   },
   {
     "repo": "navanesh2006-ui/capgemini_podcast",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: podcast clips agent",
     "stars": 0,
-    "description": "PodcastMind AI – An Agentic AI-powered Conversational Podcast Ecosystem that transforms passive listening into interactive learning. Features include AI Host Twin, RAG-based Podcast Chat, Emotion Anal"
+    "description": "PodcastMind AI – An Agentic AI-powered Conversational Podcast Ecosystem that transforms passive listening into interactive learning. Features include AI Host Twin, RAG-based Podcast Chat, Emotion Anal",
+    "reason": "no agent angle; podcast web app"
   },
   {
     "repo": "mlsniperpro/sigmora-skills",
-    "status": "todo",
+    "status": "added",
     "source": "search: podcast clips agent",
     "stars": 0,
     "description": "Open AI agent skills for video: UGC ads, AI influencers, shorts, podcast clips, dubbing, captions, slideshows and scheduling. Claude Code plugin, npx skills, MCP."
   },
   {
     "repo": "wuji5201314/existing-footage-editing",
-    "status": "todo",
+    "status": "added",
     "source": "search: podcast clips agent",
     "stars": 0,
     "description": "AI agent skill for editing existing long footage (interviews, podcasts, livestreams) into publishable short clips: timestamped transcription, scored semantically-complete segment selection, BGM premix"
   },
   {
     "repo": "Jett-Code/video-ad-skills",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: podcast clips agent",
     "stars": 0,
-    "description": "Agent skills (Claude Code, Codex, Cursor) for 23 short video ad formats: UGC, stick stories, claymation, podcast clips, explainers and more. Script, cast, shots, prompts, captions and the cut. Free an"
+    "description": "Agent skills (Claude Code, Codex, Cursor) for 23 short video ad formats: UGC, stick stories, claymation, podcast clips, explainers and more. Script, cast, shots, prompts, captions and the cut. Free an",
+    "reason": "generation only, no source footage"
   },
   {
     "repo": "ketangupta969/clipforge-ai",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: podcast clips agent",
     "stars": 0,
-    "description": "⚡ Long videos → viral gold in minutes. A 3-agent AI system that turns any YouTube podcast into 4 hand-picked clips, one beautifully edited vertical short, and a scroll-stopping caption, all running lo"
+    "description": "⚡ Long videos → viral gold in minutes. A 3-agent AI system that turns any YouTube podcast into 4 hand-picked clips, one beautifully edited vertical short, and a scroll-stopping caption, all running lo",
+    "reason": "no agent angle; standalone app with no license"
   },
   {
     "repo": "Nobir11/short-form-clip-system",
-    "status": "todo",
+    "status": "added",
     "source": "search: podcast clips agent",
     "stars": 0,
     "description": "Agent skill that turns one long video or podcast into publish-ready short-form clip packages: hook-scored moment mining, captions, platform variants, cadence plan, ffmpeg cutting scripts."
   },
   {
     "repo": "mikeholp87/shortify",
-    "status": "todo",
+    "status": "added",
     "source": "search: reels tiktok clipper open source agent",
     "stars": 0,
     "description": "Shortify: free, open source AI clipper that turns long videos into vertical 9:16 YouTube Shorts, Reels and TikToks with face tracking and word-highlight captions. One Python script and agent skill."
@@ -3997,14 +4014,15 @@
   },
   {
     "repo": "engenheirodevideo/get-brolls",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: b-roll agent skill",
     "stars": 36,
-    "description": "Agent skill for collecting the videos and images that support a line, illustrate an idea, or show the exact person, product, or event mentioned in a script. You describe what you need; the agent resea"
+    "description": "Agent skill for collecting the videos and images that support a line, illustrate an idea, or show the exact person, product, or event mentioned in a script. You describe what you need; the agent resea",
+    "reason": "collects B-roll clips for a script; does not edit the user's footage"
   },
   {
     "repo": "iart-ai/b-roll-skills",
-    "status": "todo",
+    "status": "added",
     "source": "search: b-roll agent skill",
     "stars": 22,
     "description": "Add b-roll motion graphics to a talking-head video with your AI coding agent: word-timed transcript, line-by-line plan, graphics drawn from what is said, MP4 with the original sound."
@@ -4019,10 +4037,11 @@
   },
   {
     "repo": "yihui-dev/skillry-skills",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: b-roll agent skill",
     "stars": 7,
-    "description": "87 free curated creative Agent Skills by Skillry — 24 CreatorMotion B-roll effects, 30 LaunchMotion product scenes, editable PPT decks, websites, brand OG images & videos."
+    "description": "87 free curated creative Agent Skills by Skillry — 24 CreatorMotion B-roll effects, 30 LaunchMotion product scenes, editable PPT decks, websites, brand OG images & videos.",
+    "reason": "generation only, mostly slide decks, websites and motion scenes with no source footage"
   },
   {
     "repo": "Rolling-Insights/sports-datafeeds-by-rolling-insights-skill",
@@ -4034,49 +4053,52 @@
   },
   {
     "repo": "mrrajrumel/motion-skill",
-    "status": "todo",
+    "status": "added",
     "source": "search: b-roll agent skill",
     "stars": 6,
     "description": "AI agent skill for Claude: Create standalone 60fps motion graphic explainer videos, speech-synced video B-roll, and local SAM 2 video object rotoscoping. Works with Claude.ai, Claude Code & Antigravit"
   },
   {
     "repo": "beatra-ai/ai-video-generator-skill",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: b-roll agent skill",
     "stars": 6,
-    "description": "AI video generator agent skill for Claude Code, Cursor, Codex, Windsurf, Cline & OpenClaw: generate, animate, edit, and extend short videos from text, images, or existing clips for ads, product storie"
+    "description": "AI video generator agent skill for Claude Code, Cursor, Codex, Windsurf, Cline & OpenClaw: generate, animate, edit, and extend short videos from text, images, or existing clips for ads, product storie",
+    "reason": "A hosted AI video generator; changes to an input clip are made by re-rendering it with a generative model, not by editing the footage."
   },
   {
     "repo": "Ahacut/skill",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: b-roll agent skill",
     "stars": 3,
-    "description": "Ahacut agent skill — timeline-synced motion-graphics b-roll via the Ahacut Open API. Install: npx skills add ahacut/skill"
+    "description": "Ahacut agent skill — timeline-synced motion-graphics b-roll via the Ahacut Open API. Install: npx skills add ahacut/skill",
+    "reason": "generation only, no source footage (builds a motion-graphics track from an SRT, script or audio)"
   },
   {
     "repo": "viktorkav/skills",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: b-roll agent skill",
     "stars": 2,
-    "description": "Skills reutilizáveis para agentes de IA, em português: b-roll para roteiros, conselho de três modelos e produtos de afiliados para vídeos."
+    "description": "Skills reutilizáveis para agentes de IA, em português: b-roll para roteiros, conselho de três modelos e produtos de afiliados para vídeos.",
+    "reason": "searches and downloads YouTube B-roll for a script; no video editing"
   },
   {
     "repo": "belalee-ai/bela-skills",
-    "status": "todo",
+    "status": "added",
     "source": "search: b-roll agent skill",
     "stars": 2,
     "description": "李贝拉Bela 的 10 个精选 Agent Skills｜视频剪辑、B-roll、手绘图解、视频号拆解与实用工具｜npx skills add belalee-ai/bela-skills"
   },
   {
     "repo": "issgy/chatcut-bilingual-speech",
-    "status": "todo",
+    "status": "added",
     "source": "search: b-roll agent skill",
     "stars": 2,
     "description": "把英文演讲里的励志金句，剪成中英双语短视频的 Agent Skill：自动选题、剪演讲片段、配双语字幕、随机插入风景空镜，成品存本地。支持 Claude Code / Codex / WorkBuddy。"
   },
   {
     "repo": "AgentSmoki/Montazh_Agent",
-    "status": "todo",
+    "status": "added",
     "source": "search: b-roll agent skill",
     "stars": 1,
     "description": "Claude Code video-editing agent running on 10 skills — memes, images, emoji accents, and music. Dialogue-driven editor for reels/shorts: word-level ASR cuts, B-roll via MCP, quality gates, OTIO export"
@@ -4091,14 +4113,15 @@
   },
   {
     "repo": "reelary/skills",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: b-roll agent skill",
     "stars": 1,
-    "description": "Agent skills for Reelary: search your own videos and photos by meaning, find b-roll, build rough cuts, Shorts and FCPXML/EDL for Premiere, Final Cut and DaVinci Resolve. 100% local on Mac and Windows."
+    "description": "Agent skills for Reelary: search your own videos and photos by meaning, find b-roll, build rough cuts, Shorts and FCPXML/EDL for Premiere, Final Cut and DaVinci Resolve. 100% local on Mac and Windows.",
+    "reason": "core is a closed-source app; repo holds only thin skill files"
   },
   {
     "repo": "thatsokdude/unlimited-video-asset",
-    "status": "todo",
+    "status": "added",
     "source": "search: b-roll agent skill",
     "stars": 1,
     "description": "Open-source AI agent skill & CLI for unlimited B-roll, zero-key public-domain archives, free stock libraries, yt-dlp clip fetching, video analysis, and pro cutaway assembly."
@@ -4113,56 +4136,58 @@
   },
   {
     "repo": "jakerjoe88-prog/koubo-edit",
-    "status": "todo",
+    "status": "added",
     "source": "search: b-roll agent skill",
     "stars": 1,
     "description": "koubo-edit 口播精剪包装 Skill：本地字幕、关键词高亮、B-roll、信息卡、音效和配音成片，适配 AI Agent。"
   },
   {
     "repo": "Yuuhann1999/yuuhann-video-studio",
-    "status": "todo",
+    "status": "added",
     "source": "search: b-roll agent skill",
     "stars": 1,
     "description": "内容驱动的双轨 AI 视频导演 Agent Skill：融合 A/B-roll 灵活编排、微软 Edge-TTS 免费配音、按需生图原创角色与 Remotion 动效参考套件 | Content-first AI Video Director Skill for Codex, Claude Code & Antigravity"
   },
   {
     "repo": "axel0806/agent-skills",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: b-roll agent skill",
     "stars": 0,
-    "description": "Entirely vibe-coded collection of agent skills for finding edit-ready b-roll and organizing Codex sessions."
+    "description": "Entirely vibe-coded collection of agent skills for finding edit-ready b-roll and organizing Codex sessions.",
+    "reason": "finds and downloads footage only, does not edit existing video"
   },
   {
     "repo": "RBYHNDRDS/video-agent-skills",
-    "status": "todo",
+    "status": "added",
     "source": "search: b-roll agent skill",
     "stars": 0,
     "description": "Public bundle of portable AI skills for video analysis, B-roll, zooms, color matching, and sound design"
   },
   {
     "repo": "ekky-czteam6868/B-Roll-Finder",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: b-roll agent skill",
     "stars": 0,
-    "description": "B-Roll Finder — agent skill that sources and places b-roll on talking-head video. Maintained by HW Team."
+    "description": "B-Roll Finder — agent skill that sources and places b-roll on talking-head video. Maintained by HW Team.",
+    "reason": "copy of HW-Team/b-roll-finder"
   },
   {
     "repo": "luiscf1226/video-studio-skill",
-    "status": "todo",
+    "status": "added",
     "source": "search: b-roll agent skill",
     "stars": 0,
     "description": "Agent skill: idea to rendered MP4 in 9 phases. ffmpeg + HyperFrames + free b-roll. ~4 cents per video."
   },
   {
     "repo": "jingbenzhengyi/tutorial-b-roll",
-    "status": "todo",
+    "status": "added",
     "source": "search: b-roll agent skill",
     "stars": 0,
     "description": "Agent skill: LinkedIn Learning–style B-Roll for tutorial videos (HTML → headless Chrome → ffmpeg)"
   },
   {
     "repo": "ryansayai/ryan-skills",
-    "status": "todo",
+    "status": "added",
     "source": "search: b-roll agent skill",
     "stars": 0,
     "description": "Open-source AI Agent Skills by Ryan: Motion Graphics B-roll, Infinite Canvas, Pixel Board & Cover Generator (npx skills add ready)"
@@ -4177,24 +4202,26 @@
   },
   {
     "repo": "wdtzswmq-svg/koubo-pip-skill",
-    "status": "todo",
+    "status": "added",
     "source": "search: b-roll agent skill",
     "stars": 0,
     "description": "Agent skill for talking-head video editing with semantic picture-in-picture B-roll · 口播精剪 + 语义画中画"
   },
   {
     "repo": "hazlijohar95/launch-demo",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: b-roll agent skill",
     "stars": 0,
-    "description": "Agent skill: turn shipped features into launch demos, with filmed e2e B-roll that proves every flow."
+    "description": "Agent skill: turn shipped features into launch demos, with filmed e2e B-roll that proves every flow.",
+    "reason": "generation only, no source footage"
   },
   {
     "repo": "amritodey1100/amrito-video-editing-skill",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: b-roll agent skill",
     "stars": 0,
-    "description": "Full-stack AI Video Editing Studio skill & curated asset library (HyperFrames, NLE structure, Crisp & Editorial brand system, B-roll, SFX, and 26 agent skills)"
+    "description": "Full-stack AI Video Editing Studio skill & curated asset library (HyperFrames, NLE structure, Crisp & Editorial brand system, B-roll, SFX, and 26 agent skills)",
+    "reason": "builds videos from a voiceover and a bundled asset library, no source footage"
   },
   {
     "repo": "erduo1998-cell/h3loom",
@@ -4206,45 +4233,48 @@
   },
   {
     "repo": "supahkorntt/vdoflow-desktop",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: b-roll agent skill",
     "stars": 0,
-    "description": "Windows AI video editor with Thai captions, silence removal, B-roll, SFX, cutout, CapCut handoff, and local agent skills."
+    "description": "Windows AI video editor with Thai captions, silence removal, B-roll, SFX, cutout, CapCut handoff, and local agent skills.",
+    "reason": "no agent angle"
   },
   {
     "repo": "mikkoxu2311/b-roll-copilot",
-    "status": "todo",
+    "status": "added",
     "source": "search: b-roll agent skill",
     "stars": 0,
     "description": "给口播视频配 B roll 和花字的 AI agent skill：字幕 → 画面节奏表 → 23 个动画模板本机渲染（横版 / 竖版 / 3:4）"
   },
   {
     "repo": "NishidhJasani1605/OmniEdit-Pro-Video-Editing-Skill",
-    "status": "todo",
+    "status": "added",
     "source": "search: b-roll agent skill",
     "stars": 0,
     "description": "OmniEdit Pro is an open-source, professional AI video-editing Agent Skill featuring cinematic editing, speech-synchronized visuals, motion graphics, B-roll, animations, captions, and intelligent post-"
   },
   {
     "repo": "trinhtamkhoii/claude-remotion-skill",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: b-roll agent skill",
     "stars": 0,
-    "description": "Open-source Claude agent skill that teaches Claude Code, Claude Desktop & Claude AI to create and edit professional motion graphics videos with Remotion. AI video editing, B-roll, captions, sound desi"
+    "description": "Open-source Claude agent skill that teaches Claude Code, Claude Desktop & Claude AI to create and edit professional motion graphics videos with Remotion. AI video editing, B-roll, captions, sound desi",
+    "reason": "generation only, no source footage"
   },
   {
     "repo": "app0922121/yiya-13-media-skills",
-    "status": "todo",
+    "status": "added",
     "source": "search: b-roll agent skill",
     "stars": 0,
     "description": "中文音频剪辑、抓素材、素材剪辑（切高光/配B-roll）三个 Agent Skill（SKILL.md 格式），Mac 和 Windows 本机运行"
   },
   {
     "repo": "ksiyuna-claw/short-video-motion-kit",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: b-roll agent skill",
     "stars": 0,
-    "description": "🎬 Zero-video-API-cost short-form video B-Roll, transparent kinetic overlays & reference style-remake toolkit (HTML/GSAP/Three.js + HyperFrames Agent Skills)"
+    "description": "🎬 Zero-video-API-cost short-form video B-Roll, transparent kinetic overlays & reference style-remake toolkit (HTML/GSAP/Three.js + HyperFrames Agent Skills)",
+    "reason": "generation only, no source footage"
   },
   {
     "repo": "atian-create/good-broll",
@@ -4264,49 +4294,50 @@
   },
   {
     "repo": "zihangwong/short-video-edit",
-    "status": "todo",
+    "status": "added",
     "source": "search: b-roll agent skill",
     "stars": 0,
     "description": "Agent skill that edits vertical talking-head shorts end to end: rough cut, captions, kinetic text with SFX, B-roll/MG with matting, -13 LUFS delivery."
   },
   {
     "repo": "Yuvalkesh/viral-tiktok-editor",
-    "status": "todo",
+    "status": "added",
     "source": "search: b-roll agent skill",
     "stars": 0,
     "description": "Free agent skill (Codex / Claude Code) that edits talking-head recordings into TikTok, Reels and Shorts: local transcription, Hebrew/RTL captions, B-roll, audio mix, CapCut handoff"
   },
   {
     "repo": "MegaProfGPN/viral-clipper-skills",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: b-roll agent skill",
     "stars": 0,
-    "description": "All-in-one bundle of 83 AI Agent Skills for viral 9:16 TikTok/Reels/Shorts clipping & Anti-AI-Slop motion graphics. Zero-Scan SKILL.md saves tokens & limit — includes 0ms faster-whisper subtitles, rea"
+    "description": "All-in-one bundle of 83 AI Agent Skills for viral 9:16 TikTok/Reels/Shorts clipping & Anti-AI-Slop motion graphics. Zero-Scan SKILL.md saves tokens & limit — includes 0ms faster-whisper subtitles, rea",
+    "reason": "bundle of copied third-party skills (includes already listed kajisho5/ffmpeg-skill), no license file"
   },
   {
     "repo": "zZDntZz/squad-conteudo-instagram",
-    "status": "todo",
+    "status": "added",
     "source": "search: b-roll agent skill",
     "stars": 0,
     "description": "Skills e agentes do Claude Code para conteúdo de Instagram: reels com B-roll por fala, carrossel panorâmico, stories, agendamento no Business Suite, automação ManyChat e gates com autoteste."
   },
   {
     "repo": "krillinai/OpenCreator",
-    "status": "todo",
+    "status": "added",
     "source": "search: video dubbing agent",
     "stars": 15084,
     "description": "Formerly KrillinAI, VideoTranslation and Dubbing Tool for 120+ Languages. Open-source AI workspace for creators, powered by Codex. Video downloader, video translation, create videos, images, audios, a"
   },
   {
     "repo": "PivisYYY/pivis-video-dubbing-agent-kit",
-    "status": "todo",
+    "status": "added",
     "source": "search: video dubbing agent",
     "stars": 101,
     "description": "Agent-ready video dubbing toolkit for Apple Silicon: local Chinese speech and bilingual subtitles. Single-speaker preview; human review required."
   },
   {
     "repo": "perso-ai/perso-dubbing-plugin",
-    "status": "todo",
+    "status": "added",
     "source": "search: video dubbing agent",
     "stars": 40,
     "description": "AI video auto-dubbing plugin for coding agents — translate & dub videos into multiple languages via the Perso Dubbing API. Works with Claude Code, Cursor, Codex & Antigravity."
@@ -7209,6 +7240,62 @@
   },
   {
     "repo": "zhouxiaoka/autoclip",
+    "status": "todo",
+    "source": "Found while reviewing another candidate, 2026-12-16"
+  },
+  {
+    "repo": "tahacore/Clipper-Flash",
+    "status": "rejected",
+    "source": "Found while reviewing another candidate, 2026-12-16",
+    "reason": "Old name of j35dev/Clipper-Flash, which is already listed."
+  },
+  {
+    "repo": "op7418/Youtube-clipper-skill",
+    "status": "todo",
+    "source": "Found while reviewing another candidate, 2026-12-16"
+  },
+  {
+    "repo": "vossashtonai/gta6-clipper-windows",
+    "status": "todo",
+    "source": "Found while reviewing another candidate, 2026-12-16"
+  },
+  {
+    "repo": "vossashtonai/gta6-clipper",
+    "status": "todo",
+    "source": "Found while reviewing another candidate, 2026-12-16"
+  },
+  {
+    "repo": "iart-ai/lower-thirds-skills",
+    "status": "todo",
+    "source": "Found while reviewing another candidate, 2026-12-16"
+  },
+  {
+    "repo": "iart-ai/youtube-video-skills",
+    "status": "todo",
+    "source": "Found while reviewing another candidate, 2026-12-16"
+  },
+  {
+    "repo": "HW-Team/b-roll-finder",
+    "status": "todo",
+    "source": "Found while reviewing another candidate, 2026-12-16"
+  },
+  {
+    "repo": "RBYHNDRDS/add-zooms",
+    "status": "todo",
+    "source": "Found while reviewing another candidate, 2026-12-16"
+  },
+  {
+    "repo": "RBYHNDRDS/match-color",
+    "status": "todo",
+    "source": "Found while reviewing another candidate, 2026-12-16"
+  },
+  {
+    "repo": "RBYHNDRDS/add-sfx",
+    "status": "todo",
+    "source": "Found while reviewing another candidate, 2026-12-16"
+  },
+  {
+    "repo": "RBYHNDRDS/find-b-roll",
     "status": "todo",
     "source": "Found while reviewing another candidate, 2026-12-16"
   }

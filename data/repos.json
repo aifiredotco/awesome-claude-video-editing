@@ -6431,5 +6431,1458 @@
     "pushed": "2026-12-11",
     "license": "See repo",
     "checked": "2026-12-16"
+  },
+  {
+    "repo": "Itsme23476/gta-clipper",
+    "category": "shorts",
+    "what": "Finds the best moments in a finished GTA 6 stream, shows a ranked list, then cuts the ones you approve into vertical Shorts with facecam layout, captions and zooms.",
+    "input": "A Twitch or Kick VOD, a YouTube link, or a video file",
+    "output": "Vertical Shorts in a clips folder, plus titles and post captions in a text file",
+    "needs": [
+      "ffmpeg",
+      "python"
+    ],
+    "works_with": [
+      "claude-code"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "Needs a paid Claude plan. Downloads a Whisper model of about 150 MB. On Mac it also needs whisper.cpp, yt-dlp and Swift tools; on Windows it needs Python packages and whisper.cpp. The Windows path is untested. Finished streams only, English only.",
+    "stars": 2,
+    "pushed": "2026-11-22",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "Maliot100X/GTA6-AutoClipper-Agent",
+    "category": "shorts",
+    "what": "Picks the best moment from GTA 6 gameplay videos and cuts a 60 to 90 second vertical clip with a blurred background, hook text and captions, with 37 bundled skills for the full workflow.",
+    "input": "GTA 6 gameplay videos or streams found by the trend scan",
+    "output": "Vertical 1080x1920 clips plus a title, description and tag pack per platform",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "free-api-key"
+    ],
+    "works_with": [
+      "claude-code",
+      "cursor",
+      "codex"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Installer runs through curl piped to bash. Posting and research steps use outside services (Zernio, vidIQ, TubeAlfred, Supadata, Firecrawl, YouTube Data API); the README does not say which need paid plans. Mostly an end-to-end posting pipeline. License is custom; read it before company use.",
+    "stars": 3,
+    "pushed": "2026-12-09",
+    "license": "See repo",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "pbe-creative-ventures/gta6-skill-pack",
+    "category": "shorts",
+    "what": "Turns a gaming stream recording you own into branded Shorts, a story video and a highlights montage with word-by-word captions, covers and a bundled sound set, and asks for approval before posting.",
+    "input": "A stream recording you own or have permission to use",
+    "output": "Shorts and two longer videos with captions and covers",
+    "needs": [
+      "ffmpeg",
+      "python"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "any-agent"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Free; the README also offers a download on Payhip that asks for an email. Code is MIT, guides and art are CC BY 4.0, and demo footage is not licensed. Windows has a separate guide. License is custom; read it before company use.",
+    "stars": 3,
+    "pushed": "2026-12-10",
+    "license": "See repo",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "liaqateagle/gta6-clipper",
+    "category": "shorts",
+    "what": "Finds loud, chat-heavy moments in GTA 6 streams and videos, then frames the streamer and game into vertical Shorts with word-by-word captions and a hook, and waits for your approval.",
+    "input": "A GTA 6 live stream or video link",
+    "output": "Vertical 9:16 Shorts",
+    "needs": [
+      "ffmpeg",
+      "python"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "Transcription runs locally. An NVIDIA card adds an optional download of about 2 GB. A no-AI mode scores moments by loudness, chat and keywords. The README promotes a separate paid desktop app, ClipSonic.",
+    "stars": 3,
+    "pushed": "2026-11-20",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "taarruunnnn/gta6-clipper",
+    "category": "shorts",
+    "what": "Watches GTA 6 streams and viewer clips, has an AI judge pick the strongest moments, and renders vertical Shorts with hook, animated captions and a narrator, with optional upload to YouTube.",
+    "input": "Twitch clips, live streams and finished YouTube streams",
+    "output": "Vertical 1080x1920 Shorts, optionally posted to YouTube",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "node"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Needs a Claude Code subscription for the AI judge. Tested on macOS Apple Silicon only; the README says Windows and Linux paths have never been run. Can run in a loop and post on its own if you allow it.",
+    "stars": 1,
+    "pushed": "2026-11-23",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "j35dev/Clipper-Flash",
+    "category": "shorts",
+    "what": "Reads the captions of a YouTube livestream, lets the agent choose moments, then downloads only those minutes and cuts them into vertical Shorts with captions and a facecam layout.",
+    "input": "A YouTube channel or livestream link, or a time range of a video",
+    "output": "Captioned vertical Shorts or wide clips in an output folder",
+    "needs": [
+      "ffmpeg",
+      "python"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "One command installs uv, Python and FFmpeg. YouTube upload is optional and needs a Google Cloud OAuth client. The README install commands point to tahacore/Clipper-Flash rather than this repo.",
+    "stars": 2,
+    "pushed": "2026-08-24",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "ghassenchihi/stream-clipper",
+    "category": "shorts",
+    "what": "Reads a Twitch or YouTube stream in parts, has Claude pick the story moments, and renders vertical Shorts with facecam layout and captions, with Claude opening YouTube Studio for upload.",
+    "input": "A Twitch or YouTube stream link",
+    "output": "Captioned 9:16 Shorts, about 10 per stream",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Windows 10 or 11 only. Needs the Claude desktop app on a paid plan; the skill is uploaded as a zip. Setup runs a .bat installer that Windows may warn about. NVIDIA GPU add-on is about 1 GB. Tuned for one streamer, with a fallback layout for others.",
+    "stars": 1,
+    "pushed": "2026-11-19",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "preetamvr1595/youtube-autopilot",
+    "category": "engine",
+    "what": "Offers 21 skills for YouTube work, including cutting silence and filler from a recording, reframing to vertical, adding captions and loudness fixes, and turning long videos into Shorts.",
+    "input": "Your own video recording, or an idea for a new video",
+    "output": "Edited video, captions, thumbnails and an upload-ready folder",
+    "needs": [
+      "ffmpeg",
+      "python"
+    ],
+    "works_with": [
+      "claude-code"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Mainly a script-to-video production pipeline; the polish and Shorts clipper skills edit existing footage. Free voices by default; ElevenLabs is optional. README also in Hindi and Marathi.",
+    "stars": 1,
+    "pushed": "2026-12-09",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "Itsme23476/claude-clipper",
+    "category": "shorts",
+    "what": "Picks the best moments from one long video, shows a ranked list for approval, then cuts the chosen ones into vertical Shorts with word-by-word captions and face-aware zooms.",
+    "input": "One long video file or a YouTube link",
+    "output": "Vertical captioned clips plus a post-copy.md with titles and post captions",
+    "needs": [
+      "ffmpeg",
+      "mac"
+    ],
+    "works_with": [
+      "claude-code"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "macOS only. Also needs whisper.cpp (brew install), Swift from the Xcode Command Line Tools, and a Whisper model of about 150 MB that the skill offers to download. yt-dlp is needed only for links. Claude Code needs a paid Claude plan. Set up for English; the README says Whisper mishears names.",
+    "stars": 0,
+    "pushed": "2026-11-13",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "adnanpasha154-wq/gta-clipper",
+    "category": "shorts",
+    "what": "Turns a finished GTA stream into up to three vertical 9:16 Shorts with word-timed captions, using local audio, chat and face signals to find the moments.",
+    "input": "A YouTube live link, a Kick VOD link or a local video file of a GTA stream",
+    "output": "Short MP4 files with a contact sheet, titles.txt and report.json",
+    "needs": [
+      "ffmpeg",
+      "python"
+    ],
+    "works_with": [
+      "claude-code"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "README install section is written in Hinglish (Hindi in English letters). Needs Python 3.12; the first English run downloads a Whisper model of about 500 MB. Bundled face and audio models ship in the repo. No license file in the repo. Runs without an API key.",
+    "stars": 0,
+    "pushed": "2026-11-24",
+    "license": "See repo",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "macoveigabriela8/gta-clipper",
+    "category": "shorts",
+    "what": "Turns one stream link or video file into finished vertical GTA Shorts, with the streamer's face on top, gameplay below, word captions and a hook, and runs an automatic quality check on each.",
+    "input": "A YouTube, Twitch, Kick or TikTok link, or a video file of a stream",
+    "output": "1080x1920 Short MP4s of 15 to 45 seconds saved in the working folder",
+    "needs": [
+      "python"
+    ],
+    "works_with": [
+      "claude-code"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "Runs on macOS and Windows; setup goes through uv. Mainly a clipping tool, but it also offers a story format where a synthetic voice narrates a story over the gameplay (Kokoro voice, 115 MB download; ElevenLabs optional and its free plan is non-commercial). Install is one pasted sentence into the Claude app.",
+    "stars": 0,
+    "pushed": "2026-12-05",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "connectfazla/ortha-clipper",
+    "category": "shorts",
+    "what": "Finds the best moments in a Twitch, YouTube or Kick stream from chat, audio, transcript and comments, then lets Claude Code trim, frame and caption each one as a vertical 9:16 clip.",
+    "input": "A Twitch, YouTube or Kick stream link (live or VOD) or a local recording",
+    "output": "1080x1920 H.264 clips with word-by-word captions, plus a post.md with title, caption and hashtags",
+    "needs": [
+      "python",
+      "ffmpeg"
+    ],
+    "works_with": [
+      "claude-code"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "Needs uv; ffmpeg is recommended and a bundled copy is used if it is missing. Runs on your Claude subscription with no extra API key. Opens a local dashboard on port 8790. Transcription uses a local Whisper model. The README is aimed at GTA VI streams but covers other games.",
+    "stars": 1,
+    "pushed": "2026-11-19",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "officialtapesh/viral-clipper",
+    "category": "shorts",
+    "what": "Transcribes a long video, picks the strongest moments, then reframes them to vertical with face tracking, animated captions, hook titles and optional ducked music.",
+    "input": "A long video file or a YouTube link",
+    "output": "Vertical MP4 clips (9:16, 1:1, 4:5 or 16:9), a clips.json with captions and hashtags, and a preview gallery",
+    "needs": [
+      "python",
+      "ffmpeg"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "cursor"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "setup.py installs a private venv with ffmpeg and the speech model loader. Using the Claude app needs a local helper installed with an installer script. Optional LLM mode needs an Anthropic or OpenAI key, or a local Ollama model. A Google Colab notebook is offered for browser-only use. The README mentions optional auto-posting to social platforms.",
+    "stars": 0,
+    "pushed": "2026-11-18",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "phillipalcock/scifi-clipper",
+    "category": "shorts",
+    "what": "Cuts interviews into short vertical clips, opens each with a few seconds of matched film footage, and adds word-by-word captions, with a local web app as an alternative to the agent.",
+    "input": "Interview and film video files or links, with tags describing the footage",
+    "output": "Short vertical MP4s (about 8 to 15 seconds) in a shorts folder",
+    "needs": [
+      "ffmpeg",
+      "python"
+    ],
+    "works_with": [
+      "claude-code"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Needs an ffmpeg build with libass and a Python venv set up from INSTALL.md. The first transcription downloads a speech model of about 150 MB. An NVIDIA GPU is optional. No license file in the repo. It only edits and never uploads.",
+    "stars": 0,
+    "pushed": "2026-11-24",
+    "license": "See repo",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "DrFIRASS/gta6-noface-clipper",
+    "category": "shorts",
+    "what": "Turns a Twitch, YouTube or Kick stream recording into vertical gameplay Shorts by finding chat and voice peaks, hiding the facecam, and adding captions, a hook and a cover.",
+    "input": "A Twitch, YouTube or Kick VOD link, or a video file",
+    "output": "9:16 Shorts with word-by-word captions, covers and post text in a clips/out folder",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Needs a paid Claude plan. Setup runs a Python 3.10 to 3.12 script that builds its own environment and downloads a Whisper model. Posting through Blotato (paid plan) and the HeyGen avatar pass (plan credits) are optional. The README says you must have the streamer's permission to clip their footage.",
+    "stars": 0,
+    "pushed": "2026-11-20",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "saracen66/gta6-shorts",
+    "category": "shorts",
+    "what": "Finds popular moments in Twitch, Kick and YouTube game streams, has Claude judge them, renders captioned vertical shorts with streamer credit, and can post them on a schedule.",
+    "input": "Streamer channels and clips to watch, set in a config file",
+    "output": "1080x1920 captioned shorts, optionally posted to YouTube Shorts, TikTok, Instagram Reels and Facebook Reels",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "paid-api"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "any-agent"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Runs as an unattended loop. Judging uses an Anthropic API key, or your Claude Code login instead, which counts against plan limits. Each posting platform needs its own keys. Auto-posting is part of the pipeline. The README says streams belong to their streamers and strikes can still happen.",
+    "stars": 0,
+    "pushed": "2026-11-20",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "madudm/video-clipper-lite",
+    "category": "shorts",
+    "what": "Reads the transcript of a long video or YouTube link, picks up to three strong moments, and cuts them into vertical clips with word-timed captions.",
+    "input": "A YouTube link or a local video file",
+    "output": "Up to 3 vertical 1080x1920 clips with burned-in captions and a clips.md of post captions",
+    "needs": [
+      "ffmpeg",
+      "python"
+    ],
+    "works_with": [
+      "claude-code"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "This is the free Lite version: centre crop, white captions and at most 3 clips per video. Face tracking, zooms and unlimited clips are in a separate paid Pro product. Setup is a pasted prompt and Claude installs FFmpeg and packages. Whisper models download on first use, about 500 MB for non-English.",
+    "stars": 0,
+    "pushed": "2026-12-04",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "syeed-mahmud/cutsmith",
+    "category": "shorts",
+    "what": "Turns long videos into ranked, captioned vertical shorts with face-tracked reframing, jump cuts and hook titles, and also adds captions, vertical conversion or silence cuts to a single video.",
+    "input": "A local video file such as a podcast, interview or screen recording",
+    "output": "1080x1920 clips with captions, thumbnails, post copy and a ranked REPORT.md",
+    "needs": [
+      "ffmpeg",
+      "python"
+    ],
+    "works_with": [
+      "claude-code"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "Runs on Linux and macOS; Windows only through WSL. Needs about 2 GB of disk for Python packages and the Whisper model. Includes optional skills for direct posting and scheduled autopilot posting with your own developer apps, and a YouTube SEO skill.",
+    "stars": 0,
+    "pushed": "2026-11-01",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "PxrthYT/youtube-clipper-skill",
+    "category": "shorts",
+    "what": "Turns a YouTube video or live stream into edited vertical reels with a webcam box, pop captions, jump cuts and zoom punches from an edit plan, and can also clip chapters with bilingual subtitles.",
+    "input": "A YouTube video or live stream link",
+    "output": "Vertical 9:16 reels, plus upload copies and branding images",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "node"
+    ],
+    "works_with": [
+      "claude-code"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Derived from op7418/Youtube-clipper-skill. FFmpeg must include libass; on macOS that means ffmpeg-full. An NVIDIA GPU is optional. Posting to Instagram and YouTube uses the Claude in Chrome extension and your signed-in browser. The README keeps the original Chinese-oriented subtitle workflow.",
+    "stars": 0,
+    "pushed": "2026-11-20",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "jhoufc/live-clipper-skill",
+    "category": "shorts",
+    "what": "Clips a YouTube live into vertical shorts while it is still running by reading the stream from the start, transcribing it, picking moments and building shorts with captions, hooks and covers.",
+    "input": "Links to one or more YouTube live streams",
+    "output": "9:16 shorts with captions, cover images, titles and descriptions",
+    "needs": [
+      "ffmpeg",
+      "python"
+    ],
+    "works_with": [
+      "claude-code"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "README is in Portuguese. Transcription runs locally on the CPU with faster-whisper. Setup needs pip packages installed by hand. The scripts can also be run without the agent.",
+    "stars": 0,
+    "pushed": "2026-11-22",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "uaredown/clips-shorts-plantilla",
+    "category": "shorts",
+    "what": "Provides a six-stage Claude Code workflow that finds streamer moments, cuts them to vertical 1080x1920 with face and gameplay layout and word-by-word subtitles, and schedules the upload to YouTube.",
+    "input": "Twitch or YouTube streamer VODs and live streams",
+    "output": "Vertical Shorts with subtitles and a headline, uploaded as private scheduled videos",
+    "needs": [
+      "ffmpeg",
+      "python"
+    ],
+    "works_with": [
+      "claude-code"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "README is in Spanish. Built for Windows 10/11; Mac and Linux need script changes. Also needs yt-dlp, Streamlink and TwitchDownloaderCLI. Uploading needs a Google Cloud project with the YouTube API; the free quota is about 5 to 6 uploads a day. The repo has no license file. It includes a streamer permissions list the scripts check.",
+    "stars": 0,
+    "pushed": "2026-11-24",
+    "license": "See repo",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "aliabbosashurov/video-clipper",
+    "category": "shorts",
+    "what": "Downloads only the audio of a long video or livestream, has Claude pick the best moments, then downloads just those minutes and renders vertical clips with hook titles, word-by-word captions and covers.",
+    "input": "A video or livestream link, or a local file",
+    "output": "9:16 clips with covers and a text file with title, caption and hashtags",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "mac"
+    ],
+    "works_with": [
+      "claude-code"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "macOS only, and needs 8 GB of memory or more. Setup downloads about 650 MB, including a 465 MB speech model; non-English videos need another 465 MB model. Installs as a Claude Code plugin, and no API key is needed.",
+    "stars": 0,
+    "pushed": "2026-11-27",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "sasha543359/stream-clipper",
+    "category": "shorts",
+    "what": "Cuts a long Twitch, Kick or YouTube stream into vertical clips with the webcam on top and the game below, with Claude choosing moments from the transcript and frames and writing the headlines.",
+    "input": "A link to a stream recording",
+    "output": "1080x1920 clips with headlines, plus a version without text and description text",
+    "needs": [
+      "ffmpeg",
+      "python"
+    ],
+    "works_with": [
+      "claude-code"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "README is in Russian. A speech model of about 1.5 GB downloads on first use and runs on the CPU. The webcam position must be measured for each streamer with a helper script. Tested on Windows only, per the README. GitHub does not detect the license and the README says MIT, so License is custom; read it before company use.",
+    "stars": 0,
+    "pushed": "2026-09-13",
+    "license": "See repo",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "chimaprince/gta6-clipper-windows",
+    "category": "shorts",
+    "what": "Cuts the best moments out of finished or live GTA 6 streams on YouTube, Twitch and Kick into vertical clips with a hook title, word-by-word captions and a post caption with hashtags.",
+    "input": "A stream or VOD link, or nothing so it finds the day's biggest GTA 6 streams",
+    "output": "1080x1920 MP4 clips, each with a text file holding title, caption and hashtags",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "free-api-key"
+    ],
+    "works_with": [
+      "claude-code"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "Windows 10/11 only (not WSL); a separate Mac version exists. Setup downloads about 800 MB, including a 480 MB Whisper model. Based on another author's GTA 6 clipper. Live clipping needs the Claude Code session to stay open. Twitch stream search needs an optional free Twitch app key. Age-restricted YouTube and Kick need browser cookies from Firefox.",
+    "stars": 0,
+    "pushed": "2026-11-23",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "frenkd/podcast-clipper",
+    "category": "shorts",
+    "what": "Lets an agent pick the best moments of a podcast episode and render them as short vertical clips with captions, effects, a headline and an end card in your show's look.",
+    "input": "A podcast episode video file, plus optional show notes or guest name",
+    "output": "Preview and final vertical clips, with optional subtitles, chapters and a description draft",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "paid-api"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "cursor",
+      "any-agent"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Needs Python 3.14 or newer and an OpenAI or ElevenLabs API key for transcription (usage-based). A license file exists but GitHub does not detect it; the README says MIT. Optional YouTube Shorts upload is set up separately. Runs on macOS, Linux and Windows.",
+    "stars": 2,
+    "pushed": "2026-10-18",
+    "license": "See repo",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "gouthamk16/agentclip",
+    "category": "shorts",
+    "what": "Has Claude Code read the transcript of a long video, choose the moments worth posting and write hooks, then cuts them into vertical clips with word-by-word captions and dead air removed.",
+    "input": "A YouTube link or a local video file",
+    "output": "1080x1920 MP4 clips, each with a text file holding title, description and hashtags",
+    "needs": [
+      "ffmpeg",
+      "python"
+    ],
+    "works_with": [
+      "claude-code"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Needs uv. First run installs Python packages and downloads a speech model; the README gives about 3 GB of disk. Tested on Windows only; macOS and Linux are untested. An NVIDIA GPU is optional and speeds up transcription. An optional TypeSafe API key lets it pick clips without Claude. The plugin install command in the README names a different repo (gouthamk16/clipper).",
+    "stars": 32,
+    "pushed": "2026-12-03",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "morphhyy/skills",
+    "category": "shorts",
+    "what": "Watches a Twitch or YouTube live stream, cuts a clip whenever chat activity spikes, adds captions and renders a vertical Short, with optional upload to YouTube.",
+    "input": "A Twitch channel name or a YouTube live URL",
+    "output": "Vertical 1080x1920 Short per spike, plus raw clip, captions file and a metadata file",
+    "needs": [
+      "ffmpeg",
+      "python"
+    ],
+    "works_with": [
+      "claude-code"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Also needs streamlink, yt-dlp, whisper.cpp and a speech model of about 466 MB; uv is needed for upload. Tested on macOS; Linux should work; Windows is not supported (use WSL). YouTube upload needs a Google Cloud OAuth client, and uploads stay private until the API project is audited.",
+    "stars": 0,
+    "pushed": "2026-11-21",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "paul0li/clip-creator",
+    "category": "shorts",
+    "what": "Lets a scheduled Claude agent read the transcript of a podcast's latest YouTube livestream, choose moments, then downloads only those ranges and cuts them into vertical clips with silences removed.",
+    "input": "A podcast channel's YouTube livestream, set by channel URL in a config file",
+    "output": "Vertical 1080x1920 clips without subtitles, plus a small web gallery to preview them",
+    "needs": [
+      "ffmpeg",
+      "python"
+    ],
+    "works_with": [
+      "claude-code"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Built for one podcast; the channel is set in a .env file. No license file, so reuse rights are unclear. Needs uv and a logged-in Claude Code. The web app deployment described is a Mac with Tailscale. Part of the documentation is not in English.",
+    "stars": 1,
+    "pushed": "2026-10-09",
+    "license": "See repo",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "ForestPenland/podcast-clip-loop",
+    "category": "shorts",
+    "what": "Lets an agent pick the best moments from podcast episodes, cut them into captioned vertical clips, and then collects your keep, rework or pass notes in a local review page to guide later picks.",
+    "input": "A podcast episode feed or local episode catalog with transcripts and footage you have rights to",
+    "output": "Vertical captioned MP4 clips plus review decisions and taste notes saved in a show folder",
+    "needs": [
+      "ffmpeg",
+      "python"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "any-agent"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Needs Python 3.11 or later. Transcripts must come with the catalog, or you set up whisper.cpp locally. A demo with a short bundled clip runs offline with python demo.py. The optional Snipd workflow needs a Snipd connector and records a watch page in the browser.",
+    "stars": 0,
+    "pushed": "2026-12-13",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "QWebium/clipprism-skill",
+    "category": "shorts",
+    "what": "Guides an agent through finding transcript-backed moments in a long podcast or interview and turning them into captioned, reframed clips in the ClipPrism web app.",
+    "input": "A podcast or interview file (MP4, MP3 or WAV up to 1 GiB) or a supported video link",
+    "output": "Short MP4 clips or audiograms, SRT captions, and Final Cut or Premiere handoff files",
+    "needs": [
+      "node"
+    ],
+    "works_with": [
+      "any-agent"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "The repo holds only the skill text; editing happens in the ClipPrism website, which needs a registered account to download. Free plan gives 30 minutes a month with watermarked 720p exports; paid plans raise the limits. No license file in the repo, though the README says MIT.",
+    "stars": 0,
+    "pushed": "2026-12-11",
+    "license": "See repo",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "bitgate/clipsdk-api-skills",
+    "category": "shorts",
+    "what": "Teaches an agent to call the ClipSDK web API to turn a long podcast or video into vertical clips with speaker-following reframing, burned-in captions and hook headlines.",
+    "input": "A podcast or video file, YouTube link or direct video URL",
+    "output": "Vertical 9:16 MP4 clips, SRT or VTT subtitles and hook text",
+    "needs": [
+      "paid-api"
+    ],
+    "works_with": [
+      "claude-code",
+      "cursor",
+      "codex"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "Rendering runs on the ClipSDK hosted service and needs an API key. Pricing is pay-as-you-go per source minute; the README says the first video up to 60 minutes is free. Includes curl, Python and Node examples and webhook handling.",
+    "stars": 0,
+    "pushed": "2026-12-06",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "bitgate/clipsdk-mcp",
+    "category": "shorts",
+    "what": "Gives an agent an MCP server that sends a long video to the ClipSDK service and saves back vertical clips with reframing, captions and hook headlines.",
+    "input": "A local video file (up to 5 GB), YouTube link or direct video URL",
+    "output": "Vertical MP4 clips, JPG posters and SRT or VTT subtitles saved to a local folder",
+    "needs": [
+      "node",
+      "paid-api"
+    ],
+    "works_with": [
+      "claude-code",
+      "cursor",
+      "codex",
+      "mcp"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "Rendering runs on the ClipSDK hosted service and needs an API key. Pricing is pay-as-you-go per source minute; the README says the first video up to 60 minutes is free. Local stdio server needs Node 20 or later; a hosted MCP endpoint is also offered.",
+    "stars": 0,
+    "pushed": "2026-12-06",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "jaylenmareko/clipsdoneforyou-mcp",
+    "category": "shorts",
+    "what": "Lets an agent send your long YouTube videos or podcasts to the ClipsDoneForYou service and collect the short captioned clips it returns.",
+    "input": "Links to your own long videos, livestreams or podcasts",
+    "output": "Short captioned clips with download links, and a report of clips made",
+    "needs": [
+      "node",
+      "paid-api"
+    ],
+    "works_with": [
+      "claude-code",
+      "cursor",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Clips are made by the ClipsDoneForYou hosted service. The first 10 clips are free; the README does not give prices after that. Posting to your channel needs a claimed account and a connected channel. You paste the API key into your MCP config to keep it between sessions. Only your own videos are accepted.",
+    "stars": 0,
+    "pushed": "2026-12-04",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "ilenkov4you/murrow-podcast-editor-skills",
+    "category": "cut",
+    "what": "Edits a raw podcast recording by transcribing it, cutting slips and long pauses, levelling loudness and building an mp3, and optionally a subtitled 16:9 video and vertical clips.",
+    "input": "A raw podcast recording, audio or a two-person Zoom video",
+    "output": "Finished mp3, optional subtitled video, vertical clips, transcript, description and a cut log",
+    "needs": [
+      "ffmpeg",
+      "python"
+    ],
+    "works_with": [
+      "claude-code",
+      "any-agent"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "The video side expects a Zoom recording of two people side by side. Setup script installs Python, Whisper, yt-dlp and ffmpeg into a local folder; the first transcription downloads a Whisper model of about 1.5 GB. An NVIDIA GPU is optional. Runs on macOS, Linux and Windows (Git Bash or WSL). Built for a Russian-language podcast; the phrase filter for Whisper errors is English by default.",
+    "stars": 0,
+    "pushed": "2026-12-16",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "lucaswood082-dot/ai-edits-you-direct",
+    "category": "shorts",
+    "what": "Gives an agent a written playbook to interview you about your style, build a reusable toolkit, and cut podcast episodes into captioned vertical clips while you approve the picks, the first cut and the send.",
+    "input": "A podcast episode link or file",
+    "output": "Vertical captioned clips with loudness checks, plus draft text for you to send",
+    "needs": [
+      "ffmpeg",
+      "python"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "cursor",
+      "any-agent"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "The README is a prompt you paste to your agent; it asks before installing tools such as ffmpeg, Whisper or yt-dlp. The repo is mostly instructions and a PDF guide, with no code of its own. No license file; the README says free to use and share.",
+    "stars": 0,
+    "pushed": "2026-12-13",
+    "license": "See repo",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "sujalmanpara/podcast-agent-marketplace",
+    "category": "shorts",
+    "what": "Downloads a YouTube video or direct link, finds shareable moments from a Whisper transcript with an OpenAI model, cuts them with FFmpeg and burns in captions.",
+    "input": "A YouTube link or direct video URL",
+    "output": "Short clips in 9:16, 1:1 or 16:9 with burned-in captions",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "paid-api"
+    ],
+    "works_with": [
+      "any-agent"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Needs an OpenAI API key for transcription and moment detection; the README estimates about 7 cents for a 10-minute video. The SKILL.md calls a hosted marketplace endpoint with your key and video URL; the Python source is included to run yourself. Written for OpenClaw. Recommended for videos under 20 minutes. No license file; the README says MIT.",
+    "stars": 0,
+    "pushed": "2026-02-21",
+    "license": "See repo",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "insideailabs/youtube-shorts-agent-skill",
+    "category": "shorts",
+    "what": "Lets an agent run Inside Labs cloud actors that clip long podcasts and videos into captioned vertical shorts, alongside actors that make shorts from stock footage and generated voiceover.",
+    "input": "A long podcast or YouTube video link, or a topic for the generated styles",
+    "output": "Finished 1080x1920 MP4 shorts, delivered by download link or Telegram",
+    "needs": [
+      "python",
+      "free-api-key"
+    ],
+    "works_with": [
+      "claude-code",
+      "any-agent"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Mostly a generation toolkit (facts, reaction and ranked-list shorts); podcast clipping is one of three actors. Rendering runs on Apify cloud actors and needs an Apify token and a Gemini key. Apify gives a monthly free credit; the podcast clipper is listed at $0.65 per clip. Also includes an n8n template.",
+    "stars": 0,
+    "pushed": "2026-12-12",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "Nobir11/short-form-clip-system",
+    "category": "shorts",
+    "what": "Scores moments in a long recording, then cuts them into vertical clips with styled captions, trimmed silences and normalized loudness using bundled ffmpeg scripts.",
+    "input": "A long video, podcast, webinar or tutorial, or its transcript",
+    "output": "Vertical clips with burned-in captions, platform variants and a posting calendar; the source file is not modified",
+    "needs": [
+      "ffmpeg",
+      "python"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "cursor",
+      "any-agent"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "Install is one command (npx skills add Nobir11/short-form-clip-system). The scripts use only the Python standard library plus ffmpeg and ffprobe; plan-only mode works without ffmpeg. The README does not name a transcription tool, so speech-to-text comes from the agent or a transcript you supply.",
+    "stars": 0,
+    "pushed": "2026-12-13",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "mikeholp87/shortify",
+    "category": "shorts",
+    "what": "Transcribes a long video, has an LLM pick the strongest moments, cuts them at word boundaries, reframes to 9:16 with face tracking and burns in word-highlight captions.",
+    "input": "A video file or a URL (downloaded with yt-dlp)",
+    "output": "1080x1920 MP4 clips plus a clips.json with titles, hooks and post descriptions",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "free-api-key"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "any-agent"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Needs ffmpeg built with libass; the Homebrew build often lacks it, so set FFMPEG to another binary. Needs uv, yt-dlp for URLs and one LLM provider: a local OpenAI-compatible server needs no key, or use Gemini, OpenRouter or OpenCode Zen. The first run downloads a Whisper model. Silent videos fail, and two-person wide shots can be cropped between speakers.",
+    "stars": 0,
+    "pushed": "2026-12-14",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "reach-up/castkit-mcp",
+    "category": "shorts",
+    "what": "Lets an agent send a YouTube link, podcast file or video URL to the CastKit service, which ranks the best moments and renders captioned clips in 9:16, 1:1, 4:5 or 16:9.",
+    "input": "A public video or podcast URL",
+    "output": "MP4 clips with burned-in captions, returned as download links",
+    "needs": [
+      "paid-api"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "cursor",
+      "mcp"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "This repo holds only the skill, plugin manifest and MCP registry file; processing runs on the hosted CastKit service, which needs a sign-in or API key. The first episode in a new workspace is free, and later exports follow a paid plan. Requests are limited to 60 per minute per key.",
+    "stars": 0,
+    "pushed": "2026-12-09",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "wuji5201314/existing-footage-editing",
+    "category": "shorts",
+    "what": "Guides an agent to transcribe a long interview, podcast or livestream, score and select complete segments, cut them at word boundaries, mix in background music and write a publishing kit per clip.",
+    "input": "A long video such as an interview, podcast, livestream replay or lecture",
+    "output": "Short clips plus titles, hashtags, pinned comments, covers and a posting schedule",
+    "needs": [
+      "ffmpeg",
+      "python"
+    ],
+    "works_with": [
+      "claude-code",
+      "any-agent"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "README is in Chinese. Install is a git clone into the skills folder. The skill uses faster-whisper for transcription and relies on FFmpeg, and names kajisho5/ffmpeg-skill as the companion tool that runs the cuts. Background music must be audio you supply.",
+    "stars": 0,
+    "pushed": "2026-10-20",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "mlsniperpro/sigmora-skills",
+    "category": "engine",
+    "what": "Gives an agent a set of video skills, including transcript-based edits (cuts, filler removal, captions, B-roll), clips cut from long videos and dubbing, backed by the hosted Sigmora MCP server.",
+    "input": "Your own videos or podcasts, or a brief for new videos",
+    "output": "Edited videos, vertical clips, captions and dubbed versions, with optional scheduling to social accounts",
+    "needs": [
+      "node",
+      "paid-api"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "cursor",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Mainly a content-creation suite; the same set also covers AI-generated UGC ads and avatars, which are not editing. Editing tools run on the hosted Sigmora service and need a Sigmora account or workspace API key; paid steps are quoted in credits and need your approval. Without the MCP connection the skills only give guidance. Node.js 20 or newer is needed for the upload CLI.",
+    "stars": 0,
+    "pushed": "2026-12-06",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "inhai-wiki/spark-audio-skills",
+    "category": "shorts",
+    "what": "Gives an agent a skill that transcribes a long video or audio file with iFlytek, picks highlight moments with summaries, and cuts them into MP4 or MP3 clips with subtitles using FFmpeg.",
+    "input": "A local video or audio file, or an existing timed transcript",
+    "output": "Highlight clips (MP4 or MP3), full transcript, subtitles and a Markdown list",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "paid-api"
+    ],
+    "works_with": [
+      "codex",
+      "any-agent"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "README is in Chinese. Needs an iFlytek (Xfyun) account with speech transcription enabled and credentials set in a .env file; usage is billed by Xfyun. The repo also holds a dual-voice podcast skill that generates speech from a script, which is not editing. Commands in the README are for macOS and Linux shells.",
+    "stars": 0,
+    "pushed": "2026-11-25",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "AgentSmoki/Montazh_Agent",
+    "category": "engine",
+    "what": "Lets Claude Code cut, grade, caption and add overlays, memes, emoji and music to your own clips through chat, after you approve its editing plan.",
+    "input": "Raw video clips and voice audio, plus an optional script",
+    "output": "Rendered reels or shorts, a JSON edit list and an OpenTimelineIO file",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "paid-api"
+    ],
+    "works_with": [
+      "claude-code"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Needs a speech-to-text MCP that returns word timestamps; the README points to a Telegram bot (about $0.05 for 3.5 minutes of speech in its example). Generated B-roll, music and memes use optional paid or third-party services (Higgsfield, Fal, ElevenLabs, KLIPY). Forked from browser-use/video-use. Skill instructions are in Russian. Runs on macOS, Windows and Linux.",
+    "stars": 1,
+    "pushed": "2026-11-15",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "iart-ai/b-roll-skills",
+    "category": "broll",
+    "what": "Transcribes a talking-head video, plans which lines get a graphic beside the speaker or full-frame, and renders the graphics over the original recording.",
+    "input": "A talking-head video file",
+    "output": "An MP4 with graphics added and original sound, or a transparent graphics track for Premiere, Resolve or Final Cut",
+    "needs": [
+      "ffmpeg",
+      "node"
+    ],
+    "works_with": [
+      "claude-code",
+      "any-agent"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Needs Node 18+, playwright-core installed with npm, and Chrome or Playwright Chromium. Transcription uses local whisper.cpp or an ElevenLabs key. The recording itself is not cut. Graphics are drawn by the agent as HTML pages, not taken from stock footage.",
+    "stars": 22,
+    "pushed": "2026-11-11",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "belalee-ai/bela-skills",
+    "category": "engine",
+    "what": "Gives an agent a collection of skills for editing spoken-word videos for Xiaohongshu and WeChat Channels, adding B-roll and chapter progress bars, and picking up an existing edit project.",
+    "input": "A talking-head video or an existing edit project, plus a script or reference clips",
+    "output": "A finished MP4, motion-graphic clips or an editable timeline",
+    "needs": [
+      "ffmpeg",
+      "node",
+      "python"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "cursor",
+      "any-agent"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Only some of the 10 skills edit video (bela-video-editing, bela-broll, bela-jindutiao); the rest cover images, icons and fonts. Tools such as HyperFrames, Remotion or ChatCut and Editroom MCP timelines are set up separately, and B-roll images need an image-generation tool. The main README is in Chinese (an English README also exists) and the skill files are in Chinese.",
+    "stars": 2,
+    "pushed": "2026-12-15",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "issgy/chatcut-bilingual-speech",
+    "category": "shorts",
+    "what": "Picks quotable passages from an English speech, cuts them into a short clip, adds stacked English and Chinese subtitles and inserts scenic cutaways from your own library.",
+    "input": "An English speech video with a timed transcript or subtitles, and a folder of scenery clips",
+    "output": "An MP4 saved locally, built on an editable ChatCut timeline",
+    "needs": [],
+    "works_with": [
+      "claude-code",
+      "codex"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Requires a working ChatCut connection to build the timeline; the README does not state ChatCut pricing. You supply your own scenery library, either in a local folder or a cloud drive the agent can read. README is in Chinese.",
+    "stars": 2,
+    "pushed": "2026-10-26",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "mrrajrumel/motion-skill",
+    "category": "broll",
+    "what": "Adds animated motion-graphic cutaways or transparent overlay panels to a talking-head video, timed to the spoken words, and can mask a person or product out of footage with SAM 2.",
+    "input": "A talking-head video with an SRT transcript, or a video to separate a subject from",
+    "output": "B-roll clips with a preview video, or a green-highlighted video with a mask PNG for every frame",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "node"
+    ],
+    "works_with": [
+      "claude-code"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Mainly a motion-graphics generator; it can also make standalone videos from a script without any footage. Playwright and SAM 2 models download on first run (about 156 MB to 898 MB depending on the model). SAM 2 runs on CPU but slowly, about 5 seconds per frame. Works on macOS and Windows per the README; Claude.ai and Antigravity are also listed.",
+    "stars": 6,
+    "pushed": "2026-10-10",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "RBYHNDRDS/video-agent-skills",
+    "category": "engine",
+    "what": "Bundles five agent skills that place sourced B-roll, add transcript-timed zooms, match color between shots, lay in sound effects and analyze a video's structure, each rendering locally with FFmpeg.",
+    "input": "A finished or talking-head video file, plus a transcript or a sound library you supply for some skills",
+    "output": "A separate rendered video, cue sheets and JSON reports",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "free-api-key"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "any-agent"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Install is a git clone plus one symlink per skill. Only the video-signal skill needs a Gemini API key and it uploads the chosen video to Gemini; the others run locally. The sound-effects skill ships no audio, so you supply a sound library. The cut-video skill is mentioned but not included because its repo is private.",
+    "stars": 0,
+    "pushed": "2026-08-12",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "jakerjoe88-prog/koubo-edit",
+    "category": "engine",
+    "what": "Packages a rough-cut talking-head video into a short-form clip with animated captions, keyword highlights, B-roll, info cards, sound effects, background music, color grading, titles and a watermark, rendered by local scripts.",
+    "input": "A rough-cut talking-head video, plus screenshots or footage for B-roll",
+    "output": "A finished MP4 for Douyin, WeChat Channels or TikTok",
+    "needs": [
+      "ffmpeg",
+      "python"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "any-agent"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "README is in Chinese. By default it does not delete content or change speed. First-time setup installs Python packages and downloads a transcription model (about 800MB in total). FFmpeg needs libass, libx264, sidechaincompress and loudnorm. Tested on Windows only; macOS is untested. A second mode builds a video from a script, voice-over and clips, and AI voice-over is not automated.",
+    "stars": 1,
+    "pushed": "2026-10-21",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "Yuuhann1999/yuuhann-video-studio",
+    "category": "engine",
+    "what": "Recuts a long screen recording or talking-head video by removing breaths and pauses, stabilizing the camera inset, and swapping in B-roll and Remotion motion graphics, and can also build a video from a script.",
+    "input": "A long screen recording or talking-head video, or a topic or script for a new video",
+    "output": "A rendered video, plus cover images and publishing copy",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "node"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "README is in Chinese. The skill is mainly aimed at making videos from a script with Edge-TTS voice-over and Remotion; recutting existing footage is one of two documented lanes. It uses faster-whisper for word timestamps. Install is one npx command or a git clone. Cover images and extra illustrations use the agent's image generation.",
+    "stars": 1,
+    "pushed": "2026-12-02",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "luiscf1226/video-studio-skill",
+    "category": "engine",
+    "what": "Takes a recording through transcription, an edit plan you approve, cuts, filler-word removal, zooms, B-roll, word-by-word captions, color, a 9:16 short and a loudness-checked final render.",
+    "input": "A raw video recording",
+    "output": "A rendered MP4 and a 9:16 short, with an edit plan in an edl.json file",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "node",
+      "free-api-key",
+      "paid-api"
+    ],
+    "works_with": [
+      "claude-code",
+      "any-agent"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Deliverables and filler-word lists are in Spanish. Transcription uses ElevenLabs Scribe at about $0.22 per hour and needs ELEVENLABS_API_KEY; the README says local whisper-cpp can replace it. B-roll uses free Pexels or Pixabay keys. Node 22 is needed only for the motion-graphics phase. Optional paid phases generate images or video and are off unless requested. Captions need an FFmpeg build with libass.",
+    "stars": 0,
+    "pushed": "2026-08-09",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "jingbenzhengyi/tutorial-b-roll",
+    "category": "broll",
+    "what": "Writes animated B-roll in HTML for tutorial videos, such as callouts, spotlights, zooms and title cards laid over a screen recording, and renders it frame by frame to match the source frame rate and the narration timing.",
+    "input": "A tutorial or screen-recording video, or narration audio or a script",
+    "output": "An MP4 or a transparent video overlay (ProRes, WebM or PNG sequence)",
+    "needs": [
+      "ffmpeg",
+      "node",
+      "python",
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "There is no license file in the repo. It renders with headless Google Chrome (or a path you set). One-time setup installs faster-whisper for word timestamps. The audio and script modes build B-roll without source footage, and text-to-speech there uses macOS say. Illustrations through Canva are optional.",
+    "stars": 0,
+    "pushed": "2026-11-17",
+    "license": "See repo",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "ryansayai/ryan-skills",
+    "category": "broll",
+    "what": "Wraps a talking-head video in animated B-roll and an infinite-canvas or pixel-board style, rendered frame by frame from HTML and joined with FFmpeg, and also makes cover images.",
+    "input": "A talking-head video with its subtitle file or script",
+    "output": "A rendered 1080p MP4 and cover PNGs",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "node"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "cursor",
+      "any-agent"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "README and skills are in Chinese. Rendering uses Playwright Chromium; the canvas style also downloads a person-segmentation model (u2net) for cut-outs. The cover skill makes images only and does not edit video. Install is one npx command per skill or a pasted prompt.",
+    "stars": 0,
+    "pushed": "2026-12-13",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "thatsokdude/unlimited-video-asset",
+    "category": "broll",
+    "what": "Analyzes a video's scenes and silences to suggest cutaway slots, finds free stock or public-domain clips and stills, and assembles them over the original audio with crossfades, picture-in-picture or split layouts.",
+    "input": "A video file, plus a topic or clip list for B-roll",
+    "output": "An MP4 with cutaways, a storyboard contact sheet and a SOURCES.md credit file",
+    "needs": [
+      "ffmpeg",
+      "python"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "cursor",
+      "any-agent"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "Works without API keys using Wikimedia Commons, Internet Archive and NASA. Pexels, Pixabay and Unsplash keys are optional and free. yt-dlp is optional for fetching web clips; check each clip's license before publishing. Python scripts use only the standard library.",
+    "stars": 1,
+    "pushed": "2026-12-13",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "NishidhJasani1605/OmniEdit-Pro-Video-Editing-Skill",
+    "category": "broll",
+    "what": "Adds speech-timed title cards, captions and badges to a talking-head video, with optional background removal of the speaker, then renders the result with FFmpeg.",
+    "input": "A raw talking-head video file",
+    "output": "An edited 9:16 or 16:9 video with graphics, with the original audio copied unchanged",
+    "needs": [
+      "ffmpeg",
+      "python"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "cursor",
+      "any-agent"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Needs Python packages torch, Pillow and openai-whisper installed by you. Speaker cutout uses the Robust Video Matting model (about 15 MB) and runs on CPU or GPU. Setup is a pasted prompt, but the dependencies are not installed for you.",
+    "stars": 0,
+    "pushed": "2026-11-01",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "app0922121/yiya-13-media-skills",
+    "category": "engine",
+    "what": "Gives an agent three skills for Chinese-language media: cleaning up voice recordings, grabbing source clips, and cutting long interviews into vertical highlights or adding footage to a talking-head video.",
+    "input": "Podcast, voice or interview recordings, or a talking-head video, on your computer",
+    "output": "Cleaned audio, vertical highlight clips, or an assembled video with a CapCut (Jianying) draft",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "README is in Chinese. Needs auto-editor and yt-dlp; on Windows it also needs whisper.cpp and a model file of about 560 MB. Mac use needs macOS 26 or newer. Only tested in Claude Code, on one Mac and GitHub's Windows test machines; the CapCut draft was never opened in CapCut.",
+    "stars": 0,
+    "pushed": "2026-12-04",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "mikkoxu2311/b-roll-copilot",
+    "category": "broll",
+    "what": "Reads the subtitles of a talking-head video, plans where to show only the speaker, text overlays or full-screen B-roll, then renders those pieces from 23 animated templates.",
+    "input": "An SRT subtitle file for a talking-head video, plus screenshots you supply",
+    "output": "B-roll MP4 clips and transparent-background overlay clips, with a timing table, to place in your own editor",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "node"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "any-agent"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "README is in Chinese. It renders separate clips and does not edit your video file. Setup downloads headless Chromium (about 100 MB). Tested on macOS and Linux; Windows needs WSL. Overlays are ProRes 4444, which some editors do not read; a PNG sequence option exists.",
+    "stars": 0,
+    "pushed": "2026-11-18",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "wdtzswmq-svg/koubo-pip-skill",
+    "category": "broll",
+    "what": "Cleans up a talking-head video, then inserts short picture-in-picture clips of real footage matched to what the speaker is saying, with sound effects and a final quality check.",
+    "input": "A raw talking-head video file",
+    "output": "An edited video with picture-in-picture clips, sound effects and background music",
+    "needs": [
+      "ffmpeg"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "README is mainly in Chinese, with an English summary. It downloads clips from public video sites with yt-dlp, so check the rights to any footage you reuse. The README does not name a speech-to-text tool.",
+    "stars": 0,
+    "pushed": "2026-10-21",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "zihangwong/short-video-edit",
+    "category": "shorts",
+    "what": "Edits a vertical talking-head short from raw footage, with a rough cut against the script, captions, animated text with sound effects, B-roll, background music and loudness leveling.",
+    "input": "Raw talking-head footage and usually a script",
+    "output": "A finished vertical video with an SRT file, checked against TikTok and Reels delivery limits",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "node"
+    ],
+    "works_with": [
+      "claude-code",
+      "any-agent"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Windows 10/11 only. Needs Python 3.12, FFmpeg 7 or newer and Node 20 or newer; an NVIDIA GPU is recommended and it falls back to CPU. Background removal downloads the GPL-3.0 RobustVideoMatting model on first use. Sound effects and music are fetched from the OpenFilm library at render time. README has a Chinese version.",
+    "stars": 0,
+    "pushed": "2026-11-17",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "Yuvalkesh/viral-tiktok-editor",
+    "category": "engine",
+    "what": "Edits a talking-head recording into a vertical short by transcribing it locally, cutting dead air and retakes, adding captions and B-roll, mixing quiet music and exporting a 1080x1920 MP4.",
+    "input": "A talking-head video recording",
+    "output": "Versioned 1080x1920 MP4, edit plan, SRT captions, B-roll source log and optionally an editable CapCut project",
+    "needs": [
+      "ffmpeg"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "macOS or Linux. You install whisper.cpp and a Whisper model yourself; the skill is tuned for a large-v3-turbo model and defaults to Hebrew captions (set WHISPER_LANGUAGE for other languages). CapCut desktop is optional, only for the editable project handoff. Needs jq. The original file is never overwritten.",
+    "stars": 0,
+    "pushed": "2026-09-30",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "zZDntZz/squad-conteudo-instagram",
+    "category": "engine",
+    "what": "Gives Claude Code a set of skills and agents that turn a raw recording into an edited vertical reel with jump cuts, B-roll that changes with each spoken phrase, punch-ins, captions, music and loudness checks, and cut 9:16 shorts from it.",
+    "input": "A raw video recording (phone or OBS) plus a brand config file",
+    "output": "Edited 9:16 reels and shorts, with a contact sheet, a sources file and pass or fail checks",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "node"
+    ],
+    "works_with": [
+      "claude-code"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "README is in Portuguese. Setup is written for Windows PowerShell and needs copying skills and agents into the Claude Code folders and editing a brand config. Needs Python 3.11+, ffmpeg 7+, Node 20+ and faster-whisper for transcripts. Stock B-roll uses optional Pexels or Pixabay keys. The repo also has carousel, story, Instagram scheduling and ManyChat tools that are not video editing; scheduling uses the Claude in Chrome extension.",
+    "stars": 0,
+    "pushed": "2026-11-19",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "krillinai/OpenCreator",
+    "category": "dub",
+    "what": "Translates and dubs an existing video by transcribing it, translating the subtitles, adding bilingual subtitles or dubbed audio, and rendering landscape or portrait versions, driven from a desktop workspace or a Codex agent.",
+    "input": "A local video file or a public video link",
+    "output": "Translated SRT, dubbed audio and rendered landscape or portrait video",
+    "needs": [
+      "desktop-app",
+      "paid-api"
+    ],
+    "works_with": [
+      "codex"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "This is mainly a general creator workspace (image, video and voice generation, post writing, downloading) with video translation as one part. Model tasks need a ChatGPT sign-in or an API key, and transcription, translation and voice providers are configured in settings; some options such as Edge TTS and local Whisper need no key. The project also offers paid plans and credits. Agent skills for the KrillinAI CLI are in the skills folder. Desktop installers cover macOS and Windows x64. Apache-2.0 license.",
+    "stars": 15100,
+    "pushed": "2026-12-15",
+    "license": "Apache-2.0",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "PivisYYY/pivis-video-dubbing-agent-kit",
+    "category": "dub",
+    "what": "Lets an agent run a local pipeline that transcribes an English video, translates it into Chinese, generates Chinese speech and writes bilingual subtitles.",
+    "input": "A single-speaker English video file",
+    "output": "Chinese dubbed video with bilingual subtitles",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "mac"
+    ],
+    "works_with": [
+      "any-agent"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "README is in Chinese (with an English version). Preview release: Apple Silicon Mac only, English single-speaker source only, and the README records only one 11-second sample passing its machine checks; human listening review is required. Needs uv and Python 3.11. Speech models are a download of several GB, and translation needs a local Ollama model or another compatible text model. Written for agents such as Hermes or Codex.",
+    "stars": 101,
+    "pushed": "2026-11-04",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "perso-ai/perso-dubbing-plugin",
+    "category": "dub",
+    "what": "Adds slash commands to coding agents that dub a video into other languages with voice cloning, make and translate SRT subtitles, burn styled subtitles, and cut vertical clips at given timecodes or picked highlights.",
+    "input": "A video file, a folder of videos, or a YouTube or TikTok link",
+    "output": "Dubbed videos, SRT files, videos with burned-in subtitles and 9:16 clips",
+    "needs": [
+      "node",
+      "paid-api"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "cursor"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "Dubbing, lip-sync, voice separation and speech-to-text run on Perso's servers and use paid credits through the Perso Dubbing API; sign-in opens in a browser on first use. Subtitle translation, subtitle burning and clipping at timecodes run locally without an account. Also installs for Antigravity. The README says the plugin sends usage events (no media or key) and can be opted out with PERSO_NO_TELEMETRY.",
+    "stars": 40,
+    "pushed": "2026-12-15",
+    "license": "MIT",
+    "checked": "2026-12-16"
   }
 ]
