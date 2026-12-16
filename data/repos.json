@@ -3102,5 +3102,1461 @@
     "pushed": "2026-11-06",
     "license": "See repo",
     "checked": "2026-12-15"
+  },
+  {
+    "repo": "Awa67572/awa-video-reel",
+    "category": "engine",
+    "what": "Edits a short talking video of up to one minute so face-tracked effects, captions, cards, music and sound effects land on the words spoken.",
+    "input": "A short video (up to 1 minute) of someone talking",
+    "output": "Two MP4 files, one with music and one without",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "node"
+    ],
+    "works_with": [
+      "claude-code"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "Needs Google Chrome or Edge, Node.js 20+ and Python 3.11 or 3.12. The first run installs packages from PyPI and npm. It shows a plan and renders only after you approve. Website b-roll opens sites in Chrome.",
+    "stars": 28,
+    "pushed": "2026-11-12",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "F0rger123/claude-video-editing-god-mode",
+    "category": "engine",
+    "what": "Cuts silences and mistakes from raw footage, adds captions, zooms and motion graphics, and renders a finished reel or long-form video.",
+    "input": "Raw video clips in a project folder",
+    "output": "Edited vertical or long-form MP4 files",
+    "needs": [
+      "ffmpeg",
+      "node",
+      "python"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Needs Node 22+ and Chrome; transcription runs locally with whisper.cpp. Cloud transcription and generated assets are optional paid extras. Some of the 34 skills make videos from scratch. Ten skills are from other authors under their own licenses.",
+    "stars": 25,
+    "pushed": "2026-12-15",
+    "license": "See repo",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "Mikefluff/skills",
+    "category": "engine",
+    "what": "Gives Claude skills for re-editing existing talking-head clips into captioned reels and for burning captions onto video.",
+    "input": "Raw talking-head clips or an existing video, plus an SRT file for captions",
+    "output": "Finished vertical reels with captions, or a video with burned-in captions",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "paid-api"
+    ],
+    "works_with": [
+      "claude-code"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "This is mainly a collection of writing and image or video generation skills; the editing skills are reel-recut and subtitle-burner. The reel-recut edit itself calls no paid API, but transcription uses OpenAI Whisper at about $0.003 to $0.006 per minute and extra assets are generated through paid APIs. Skills are written in English and Russian.",
+    "stars": 30,
+    "pushed": "2026-11-26",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "edotheDev/claude-video-kit",
+    "category": "engine",
+    "what": "Gives Claude agents and skills that caption recorded video, cut dead air and false starts, clean up screen demos, and build edited films from real footage.",
+    "input": "Recorded video, voiceover or screen recordings",
+    "output": "Captioned or edited MP4 files with contact sheets and a QA report",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "node"
+    ],
+    "works_with": [
+      "claude-code"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Mainly a film-making kit; editing recorded video is one of its jobs. The first caption run downloads a Whisper model of about 250 MB. UI motion uses installed Google Chrome. yt-dlp and Demucs are optional.",
+    "stars": 41,
+    "pushed": "2026-10-14",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "lowdevco/Video-editing-effects",
+    "category": "broll",
+    "what": "Adds one or more of 51 face-tracked visual effects to a video, then saves the edited file with the original audio.",
+    "input": "A video of a person, plus the effect names and timing in plain words",
+    "output": "An edited MP4 saved beside the original",
+    "needs": [
+      "ffmpeg",
+      "python"
+    ],
+    "works_with": [
+      "claude-code"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "Does not add sound or captions. Claude installs ffmpeg and Python on first use. The LICENSE file contains MIT text, but GitHub does not detect it.",
+    "stars": 34,
+    "pushed": "2026-11-06",
+    "license": "See repo",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "imtamiliniyan/claude-video-skills",
+    "category": "engine",
+    "what": "Adds captions, b-roll, zooms, graphics and an audio score to a pre-cut clip using Remotion.",
+    "input": "A pre-cut talking-head clip, or a voiceover for a motion reel",
+    "output": "Rendered video with captions, graphics and audio",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "node"
+    ],
+    "works_with": [
+      "claude-code"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Cloud transcription needs an AssemblyAI or OpenAI key, and audio is uploaded to that provider; fully local WhisperX is an option. The README says it does not cut or remove filler words. No music or sound effects are included, and each Remotion project needs its own npm install. The faceless motion-reel route works from a voiceover only.",
+    "stars": 25,
+    "pushed": "2026-07-26",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "lordhoell/davinci-resolve-mcp",
+    "category": "editor",
+    "what": "Lets an agent control DaVinci Resolve through more than 440 MCP tools for editing, color grading and rendering.",
+    "input": "Prompts and media in a running DaVinci Resolve project",
+    "output": "Changes to the Resolve project, plus rendered files",
+    "needs": [
+      "python",
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Resolve must be running on the same machine as the server. Some features are Studio-only and scripting access may be limited in the free version. Needs Resolve 19.0+ and Python 3.10+.",
+    "stars": 29,
+    "pushed": "2026-04-03",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "oil-oil/oil-studio-skill",
+    "category": "editor",
+    "what": "Lets an agent cut retakes and pauses, fix captions, add zooms and export screen recordings through the Oil Studio app.",
+    "input": "A screen recording or voice-over project in Oil Studio",
+    "output": "Edit proposals applied in the app, then MP4, GIF or SRT export",
+    "needs": [
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "Works through Oil Studio, a closed-source app for macOS 15+ on Apple silicon or Windows 11 x64 (beta). Recording and editing are free, but exporting needs a license at $39 one-time. Only the skill is MIT licensed.",
+    "stars": 40,
+    "pushed": "2026-12-16",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "rakaga66/hojas-studio",
+    "category": "engine",
+    "what": "Cuts silences and repeated takes from talking-head videos, adds word-timed Arabic captions and explainer cards, then opens a browser timeline for changes.",
+    "input": "A talking-head video clip",
+    "output": "Edited vertical video with captions, plus a browser timeline for adjustments",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "node"
+    ],
+    "works_with": [
+      "claude-code"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "License is PolyForm Noncommercial; commercial use needs written permission. Needs a Whisper model of about 1.4 GB, plus Chrome or Edge. README is in English and Arabic and is built Arabic-first.",
+    "stars": 30,
+    "pushed": "2026-12-04",
+    "license": "See repo",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "WhiteTowerAI/cut-as-code",
+    "category": "engine",
+    "what": "Gives an agent a set of video skills that transcribe your footage, propose keep or drop cuts, color grade, add B-roll, captions and title cards, and extract vertical shorts, each step shown for your review before render.",
+    "input": "A video file on your computer",
+    "output": "An edited MP4, optional vertical shorts, and review pages plus project files for each step",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "node"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Skills install with npx skills add. Transcription uses faster-whisper, which downloads a model on first use. Stock B-roll needs a free Pexels API key placed in a .env file. The README lists easier install and updates as planned. Includes a local browser timeline editor and an MCP config.",
+    "stars": 61,
+    "pushed": "2026-11-05",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "abhinavshrivastava950/Montara",
+    "category": "engine",
+    "what": "Gives an agent a command-line video engine built on a JSON timeline, with commands to cut, build captioned vertical reels from a source video, cut out a subject without a green screen, and split voice from music.",
+    "input": "Source video or audio files, or a text brief",
+    "output": "MP4 files, plus timelines exportable to EDL, OTIO or FCPXML for Resolve or Premiere",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "node"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Mainly a video production engine; much of the README covers making explainers and motion graphics from scratch, and editing existing footage is one part of it. License is AGPL-3.0. Needs pnpm. Subject cutout and stem separation use local models (RVM, SAM 2, Demucs) that are downloaded separately and need enough RAM or GPU. Cloud providers are optional and need your own keys.",
+    "stars": 23,
+    "pushed": "2026-09-28",
+    "license": "AGPL-3.0",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "clueso-ai/skills",
+    "category": "engine",
+    "what": "Gives an agent a library of video skills that run on the hosted Clueso service, including ones that trim dead air, remove filler words, add captions and zooms, reframe to vertical, dub and cut a long video into shorts.",
+    "input": "A video already in your Clueso account, or a brief for a new video",
+    "output": "An edited video exported from Clueso",
+    "needs": [],
+    "works_with": [
+      "claude-code",
+      "mcp",
+      "any-agent"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "Every skill needs the Clueso MCP connected, so the work happens on the Clueso service and needs a Clueso account; the README does not state pricing. Many of the 90 skills create videos from text, slides or articles; the Edit videos group changes existing videos.",
+    "stars": 32,
+    "pushed": "2026-10-07",
+    "license": "Apache-2.0",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "davidtvrdon/video-motion-graphics-ai-editor",
+    "category": "broll",
+    "what": "Edits a talking-head video by tightening pauses and filler words, then adding animated scenes, stock B-roll, word-by-word captions, punch-in cuts and a branded outro, rendered as 9:16, 4:5, 1:1 or 16:9.",
+    "input": "A talking-head video file and your brand details (logo, colors, font)",
+    "output": "A rendered MP4 in the chosen aspect ratio",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "node",
+      "free-api-key"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "cursor",
+      "any-agent"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Setup takes about 10 minutes, needs about 6 GB of disk and a free Pexels API key for B-roll. Windows needs WSL. Speech uses WhisperX, with models downloaded on first run. A clip-scout skill can pick the best moments from a long video.",
+    "stars": 24,
+    "pushed": "2026-12-07",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "jinchenma94/jinchenma-ai-video-editing",
+    "category": "cut",
+    "what": "Transcribes a Chinese talking-head recording, lets you strike out retakes and fix wrong characters in the transcript, then cuts a rough edit and exports it with subtitles only or with motion graphics added.",
+    "input": "One or more raw talking-head video files, in recording order",
+    "output": "A rough cut with timecodes, then a final MP4 with subtitles or dark-tech motion graphics",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "mac"
+    ],
+    "works_with": [
+      "any-agent"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "README is in Chinese. The README says the full flow was verified on Apple silicon Macs, and the speech step uses mlx-whisper, which downloads a model on first run. Motion graphics are for 16:9 and use GSAP under its own license.",
+    "stars": 125,
+    "pushed": "2026-12-11",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "uvallie/claude-easy-video-skills",
+    "category": "engine",
+    "what": "Adds a Claude Code plugin whose video-editing skill transcribes your footage, cuts pauses and filler words, slices a long recording into reels, reframes to common aspect ratios, burns in captions and evens out loudness.",
+    "input": "A video file such as a talking-head recording or stream",
+    "output": "Cut, reframed and captioned MP4 files in 9:16, 4:5, 1:1 or 16:9",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "node"
+    ],
+    "works_with": [
+      "claude-code"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "The plugin also includes an animation skill that makes animated videos from scripts. Tested on Mac; Linux and Windows through WSL are untested because the scripts are bash. Needs a paid Claude plan. Speech uses local faster-whisper, which downloads a model. Skill instructions are written in Ukrainian; the skills talk to you in your language.",
+    "stars": 11,
+    "pushed": "2026-11-27",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "AiPersonacademy/capcut-mcp",
+    "category": "editor",
+    "what": "Lets an agent build and edit CapCut Desktop and JianYing Pro projects by writing their draft files, with tools to trim, split, speed up, caption, add keyframes and transitions to clips.",
+    "input": "Video and audio files plus a CapCut or JianYing project on your computer",
+    "output": "An edited CapCut or JianYing project draft, plus an optional FFmpeg preview MP4",
+    "needs": [
+      "node",
+      "ffmpeg",
+      "desktop-app"
+    ],
+    "works_with": [
+      "mcp",
+      "cursor"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Setup means adding a JSON entry to your agent's MCP config. Subtitles come from an SRT file you supply; the tools do not transcribe speech or find silences on their own. Works on Windows and macOS.",
+    "stars": 12,
+    "pushed": "2026-09-18",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "ChatCut-Inc/agent-plugin",
+    "category": "engine",
+    "what": "Connects your agent to the ChatCut editor so it can remove silences and filler words, cut by transcript, add captions, make short vertical cuts and export an editable timeline from your own footage.",
+    "input": "Your own video and audio files, imported into ChatCut",
+    "output": "An editable ChatCut timeline, exported as MP4, Premiere Pro or DaVinci Resolve XML, or CapCut and Jianying drafts (Desktop)",
+    "needs": [
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "cursor",
+      "mcp"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "This repo holds the plugin packages; the editor itself is ChatCut Desktop (macOS 13+ or Windows 10+) or the hosted web app, and the README does not say it is open source. A ChatCut sign-in is required. Generation features use ChatCut credits and the README does not state prices. Part of the toolkit is generation (video, voice, music).",
+    "stars": 1195,
+    "pushed": "2026-12-15",
+    "license": "Apache-2.0",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "HelpFreedom/kadr",
+    "category": "engine",
+    "what": "Gives you a multitrack desktop video editor with Claude Code or Codex built into a side panel, so the assistant can trim, caption, add effects and export the same timeline you edit by hand.",
+    "input": "Video and audio files you add to a Kadr project",
+    "output": "An edited timeline exported as a video file",
+    "needs": [
+      "node",
+      "ffmpeg",
+      "python",
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "README is in Russian; an English README is included. Runs from source (npm ci, npm run dev) with no packaged download named in the README. Captions need faster-whisper installed with pip and download a model on first use. Remotion fragments download dependencies and a render browser. ElevenLabs voice-over is optional and needs your key. License is GPL-3.0.",
+    "stars": 243,
+    "pushed": "2026-12-14",
+    "license": "GPL-3.0",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "MakeMyClip/editor",
+    "category": "cut",
+    "what": "Removes silences and repeated takes from talking-head recordings, cuts by transcript, adds captions, reframes to vertical and exports an MP4 or a Final Cut Pro, DaVinci Resolve or Premiere Pro project.",
+    "input": "A talking-head video recording on your computer",
+    "output": "A cut, captioned MP4 or an FCPXML or Premiere XML project",
+    "needs": [
+      "node",
+      "ffmpeg"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "cursor",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Needs Node 24 or newer. Transcript-based features need whisper.cpp and a model file you download yourself; the editor never downloads one. The Claude Desktop extension does not bundle FFmpeg. A reframed cut exports as MP4 only. Runs locally with no account or API key.",
+    "stars": 107,
+    "pushed": "2026-12-16",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "Orkas-AI/Orkas-VideoStudio",
+    "category": "engine",
+    "what": "Gives a coding agent a command line and MCP tools to trim, join, reframe, caption, cut silences and filler words from your footage, build motion graphics and render a checked MP4.",
+    "input": "Your video clips, images and audio, plus a prompt",
+    "output": "A rendered MP4 and an editable production folder",
+    "needs": [
+      "node",
+      "ffmpeg"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "cursor",
+      "mcp",
+      "any-agent"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Much of the README covers generation and motion graphics from scratch; editing existing footage is one of several features. Needs Node 22 or newer, and renders pages in headless Chrome through HyperFrames. Editing needs no API key; generated shots and narration use your own provider keys. Install is from npm or from source.",
+    "stars": 628,
+    "pushed": "2026-12-13",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "appariciojunior/video-editor-skills",
+    "category": "editor",
+    "what": "Teaches Claude Code to make a first-pass edit of a YouTube vlog in DaVinci Resolve Studio: cutting retakes and dead air, placing B-roll, adding music and captions, and exporting.",
+    "input": "Raw vlog or class footage and a DaVinci Resolve project",
+    "output": "A new Resolve timeline with the cut, B-roll, music and captions",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "The repo contains skills only and no code; Claude builds the scripts with you during setup. Needs DaVinci Resolve Studio (the paid edition) and a speech-to-text API key with word timestamps; the README names no provider or price. License is CC BY-NC 4.0, so no commercial use. Epidemic Sound, Figma and Remotion are optional.",
+    "stars": 533,
+    "pushed": "2026-10-23",
+    "license": "See repo",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "hamzts1412-web/editor-apprentice",
+    "category": "editor",
+    "what": "Teaches Claude Code how a video editor works with each client, then does the stages you hand over (transcribing, rough cuts, zooms, captions) in Premiere Pro, After Effects, DaVinci Resolve, Final Cut Pro or CapCut project files.",
+    "input": "Your editing projects and footage, plus your explanation of how you work",
+    "output": "Edited project files and per-client skills Claude writes on your machine",
+    "needs": [
+      "python",
+      "ffmpeg",
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "On first use Claude checks for Python 3.10+, ffmpeg, faster-whisper and OpenCV and installs them only after you agree. Node.js is needed only if you add an MCP server for your editing app. You need the editing app you want to drive; Premiere Pro and After Effects are paid. Early project with few stars.",
+    "stars": 15,
+    "pushed": "2026-10-31",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "leodavincs/kurgu",
+    "category": "engine",
+    "what": "Lets Claude Code or Codex write a video timeline from your clips, titles, subtitles and music, which you then adjust in a local browser editor and render to MP4.",
+    "input": "Video clips, images and audio in a project folder, plus a prompt",
+    "output": "A project.json timeline and a rendered MP4",
+    "needs": [
+      "python",
+      "ffmpeg"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "mcp"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "One command installs uv, Python 3.12 and a static FFmpeg build with no admin rights; the README shows a curl-to-shell and a PowerShell installer. Automatic captions need faster-whisper and download a model on first use. Chrome is needed only for the code-made video tools. README also exists in Turkish. Some clips can be code-made rather than from footage.",
+    "stars": 16,
+    "pushed": "2026-11-10",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "nextwork-projects/ai-video-editor-cooked",
+    "category": "engine",
+    "what": "Cuts retakes, false starts and pauses from a talking-head video, then edits it in a style measured from three to six reference videos, with approval steps for the cut, the look and the render.",
+    "input": "A talking-head video plus 3 to 6 reference videos for the style",
+    "output": "A rendered edited video in your library folder",
+    "needs": [
+      "python",
+      "ffmpeg",
+      "node",
+      "free-api-key"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "cursor"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "Needs Claude Code and a Claude account (paid plan or API key). Setup installs Python, ffmpeg, Node, a transcription model and the renderer, about 1.5 GB. Gemini and ElevenLabs keys are optional; local Whisper is the fallback. It also makes shorts and product videos from a website. Works on macOS, Windows and Linux.",
+    "stars": 233,
+    "pushed": "2026-12-04",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "TakeOff-Team/claude-shortform-video-editor",
+    "category": "engine",
+    "what": "Cuts raw talking-head footage down to the last good take of each line, adds word-level captions and matching graphics, shows a storyboard for approval, then renders a finished vertical video.",
+    "input": "Raw talking-head video, from a file or pulled off a plugged-in iPhone",
+    "output": "Rendered vertical video with captions, graphics and mastered audio, plus a storyboard page and a QA contact sheet",
+    "needs": [
+      "ffmpeg",
+      "node",
+      "python",
+      "mac"
+    ],
+    "works_with": [
+      "claude-code"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "Setup is one pasted prompt, but the README says to plan on about 5 GB of free space and a Mac; Homebrew must already be installed and needs your Mac password. Speech-to-text runs locally with Whisper. Rendering uses Remotion, which is free for individuals and companies up to 3 employees; larger companies need a paid Remotion license. The first videos need some back and forth to set your style.",
+    "stars": 14,
+    "pushed": "2026-10-26",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "PedroMeloOfficial/Youtube-Agent-Matrix",
+    "category": "editor",
+    "what": "Turns raw recorded footage into Final Cut Pro projects with the best takes chosen, mistakes and pauses cut, animations, camera moves and sound effects on separate layers for you to finish by hand.",
+    "input": "Raw video files, plus an optional script and your spoken editing notes",
+    "output": "Final Cut Pro project files (FCPXML) at the cuts, motion and final stages",
+    "needs": [
+      "ffmpeg",
+      "node",
+      "desktop-app",
+      "mac"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Mainly a YouTube channel system (strategy, scripts, SEO, metadata); the editor is one part of it. Only Final Cut Pro is supported, and grading, final mix and export are left to you. Editor setup on a Mac installs ffmpeg, a local transcription model and Node.js after asking. Plugin install needs a local clone added as a marketplace.",
+    "stars": 14,
+    "pushed": "2026-11-23",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "Liamrjohnston/ai-video-editor",
+    "category": "engine",
+    "what": "Cuts the best take of every line from raw vertical talking-head footage, then adds layouts, short captions, sound effects, motion graphics, a music bed and a cover frame.",
+    "input": "Raw vertical talking-head video, plus optional licensed music tracks you supply",
+    "output": "Finished 9:16 video with captions and sound, and a 1080x1920 cover image",
+    "needs": [
+      "ffmpeg",
+      "node",
+      "python"
+    ],
+    "works_with": [
+      "claude-code"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "Setup is one pasted prompt that installs ffmpeg, Node.js 20+, Python 3.10+, a Remotion project and a caption font. Transcription runs locally with faster-whisper. No music is included; you bring your own licensed tracks. Built for talking-head footage shot to camera.",
+    "stars": 14,
+    "pushed": "2026-12-09",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "ArtCog/chatmonteur",
+    "category": "engine",
+    "what": "Cuts pauses and stumbles from talking-head recordings by meaning, adds subtitles, graphics, zooms, color and a music bed, and refuses to deliver a plan or file that fails its checks.",
+    "input": "Raw talking-head recording",
+    "output": "Rendered video, a mechanical draft first and a finished master after your approval, with a QC report file",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "node"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "cursor"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Version 0.1; the README says growth features such as shorts, podcast and auto-reframe are still planned. Install is a git clone plus setup.sh (Python 3.11+; Node only for motion graphics). Transcription runs locally with faster-whisper. Motion graphics use HyperFrames. A Russian README is also included.",
+    "stars": 10,
+    "pushed": "2026-08-21",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "IMGMANISME/clipen",
+    "category": "engine",
+    "what": "Edits footage from a folder using a template you pick, with Claude Code or Codex doing the cutting, then lets you leave timeline review notes that the agent works through.",
+    "input": "A folder of video, audio and photos, plus an editing template and a brief",
+    "output": "Edited film with captions and graphics, exported as MP4 or as a project for another editor",
+    "needs": [
+      "node",
+      "ffmpeg",
+      "mac"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "Apple silicon Macs only. First install downloads about 3.1 GB at most (speech model, runtime, Chromium and ffmpeg if missing) and wants 4 GB free; it also adds a block to your shell profile. Speech recognition runs locally, but brief, notes, transcript excerpts and frame snapshots go to the AI tool you pick. Every run uses your own Claude Code or Codex plan. README also exists in Traditional Chinese.",
+    "stars": 12,
+    "pushed": "2026-12-15",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "ivetanoro/tallat",
+    "category": "engine",
+    "what": "Lets you cut a talking-to-camera recording by deleting words in a transcript page, then adds animated captions, B-roll, stickers and graphics and exports a vertical reel.",
+    "input": "Talking-to-camera video, mainly in Catalan",
+    "output": "Vertical reel as a draft or a 1080p or 4K final, or a project for Premiere, Final Cut, DaVinci Resolve or CapCut",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "node"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "README is in Catalan. License is AGPL-3.0: code you distribute or run as a service must be shared under the same license; your videos stay yours. Setup is a few typed lines then asking the agent to install, which downloads about 2 to 3 GB. Works in the Code tab of the Claude app or Codex, not in normal chat. Windows support is still in testing. Optional Descript connection or AI image tools for B-roll cost extra.",
+    "stars": 11,
+    "pushed": "2026-11-23",
+    "license": "AGPL-3.0",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "onetwothird/Vedit",
+    "category": "engine",
+    "what": "Cuts dead air, filler words and bad takes from long recordings, picks short highlight clips, and adds captions, B-roll, reframing and audio cleanup, from the command line or a Claude Code skill.",
+    "input": "Long raw video such as a talk, podcast, stream or vlog",
+    "output": "Finished video in YouTube, Shorts, TikTok or Reels formats, with SRT subtitles, thumbnails and an editable JSON edit list",
+    "needs": [
+      "ffmpeg",
+      "python"
+    ],
+    "works_with": [
+      "claude-code"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Also ships a desktop app and a Windows double-click installer. It includes story mode and fact reels that make video from photos and scripts, which is generation. Transcription runs locally; an NVIDIA GPU is optional. Optional OpenAI or ElevenLabs keys are only for premium voices in story mode. Skill setup is a symlink into the Claude skills folder after pip install.",
+    "stars": 11,
+    "pushed": "2026-12-16",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "santmun/editor-tiktok",
+    "category": "engine",
+    "what": "Transcribes a raw vertical talking-head video, cuts silences and repeated takes after you approve the cut list, then adds karaoke captions, animated mockups, punch-in labels and sound effects.",
+    "input": "Raw vertical talking-head video",
+    "output": "Edited vertical video with captions, graphics and sound effects",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "node",
+      "free-api-key"
+    ],
+    "works_with": [
+      "claude-code"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "README is in Spanish. There is no license file, so reuse terms are unclear. Transcription uses an AssemblyAI API key (free account); the skill says not to substitute Whisper. Needs Chrome or Chromium and the HyperFrames CLI. Works on macOS and Linux; on Windows use WSL. Higgsfield MCP for oil-style animations is optional.",
+    "stars": 9,
+    "pushed": "2026-07-22",
+    "license": "See repo",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "Bennettxai/bennetts-ai-editor",
+    "category": "engine",
+    "what": "Picks complete takes from vertical talking-head recordings, reviews every cut and join, then adds timed captions and split-screen graphics and renders a measured 4K MP4.",
+    "input": "Vertical talking-head recording, plus a transcript from local whisper.cpp or imported word-timing JSON",
+    "output": "Rendered MP4 (4K by default, 1080p optional) with technical review files and a contact sheet",
+    "needs": [
+      "ffmpeg",
+      "node"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "License is custom; read it before company use. The README calls the starter code MIT, but GitHub does not detect a license and Remotion has its own terms for commercial or team use. Needs Node.js 22.12+. First render may download a browser. Local transcription needs whisper.cpp and a model installed separately. The editor does not choose takes or certify listening on its own.",
+    "stars": 14,
+    "pushed": "2026-11-18",
+    "license": "See repo",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "ElSalvatore-sys/video-editor-plugin",
+    "category": "engine",
+    "what": "Gives Claude Code 19 slash commands to trim, merge, resize, compress, stabilize, speed up, watermark, caption and level audio on existing video with FFmpeg, plus Remotion title and end cards.",
+    "input": "Video files on your computer",
+    "output": "New edited video files, GIFs or thumbnails (originals are never overwritten)",
+    "needs": [
+      "ffmpeg",
+      "node",
+      "python"
+    ],
+    "works_with": [
+      "claude-code"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "No license file, so reuse terms are unclear. Node.js is needed only for the Remotion commands, which create new title and end cards. Whisper (pip install) is needed only for transcription and auto-captions. Install means copying files into the Claude skills and commands folders by hand. Install examples use Homebrew on macOS.",
+    "stars": 10,
+    "pushed": "2026-02-24",
+    "license": "See repo",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "danielrosehill/Claude-Video-Editor-Plugin",
+    "category": "engine",
+    "what": "Gives Claude Code skills for local video work such as cutting silences, cutting segments, burning subtitles, normalizing loudness, transcoding and building Kdenlive or melt projects, plus optional cloud voice cleanup and intro or outro stings.",
+    "input": "Video files on your computer",
+    "output": "Edited, subtitled or re-rendered video files and Kdenlive projects",
+    "needs": [
+      "ffmpeg"
+    ],
+    "works_with": [
+      "claude-code"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "Installed through the author's Claude Code plugin marketplace with two commands. The cloud skills (voice cleanup on a GPU, intro and outro render) need a Modal account and its CLI; the local skills do not. Kdenlive and melt are only needed for the project and render skills.",
+    "stars": 8,
+    "pushed": "2026-12-06",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "KyaniteLabs/kinocut",
+    "category": "engine",
+    "what": "Gives an agent an MCP server, Python client and CLI of FFmpeg-based tools that trim, merge, caption, reframe, level loudness and cut shorts, checking each edit first and writing a new file instead of overwriting.",
+    "input": "Video and audio files on your computer",
+    "output": "New edited video files with a receipt and quality check report",
+    "needs": [
+      "ffmpeg",
+      "python"
+    ],
+    "works_with": [
+      "claude-code",
+      "cursor",
+      "mcp"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "Setup is one command for Claude Code (claude mcp add with uvx), which needs uv installed. Captions need an optional local transcription package. Formerly named mcp-video. The README also lists code-driven motion graphics tools, but the main use is editing existing footage.",
+    "stars": 311,
+    "pushed": "2026-12-13",
+    "license": "Apache-2.0",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "John201-del/phrasesplice",
+    "category": "editor",
+    "what": "Lets an agent or built-in assistant edit a multi-track timeline in a desktop video editor from plain-language requests, such as joining clips, splitting, trimming, finding silences, adding subtitles and exporting.",
+    "input": "Video, audio and image files imported into the app",
+    "output": "An editable project and exported MP4",
+    "needs": [
+      "desktop-app"
+    ],
+    "works_with": [
+      "codex",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Developer preview for Windows 11 x64 only, installed from a Start script that downloads components on first run (about 3 GB). The main README is in Chinese; an English README exists. The assistant needs your own Codex login, a compatible API key or local Ollama; other agents connect over MCP. Cloud video generation and speech features use separate accounts. License is GPL-3.0.",
+    "stars": 251,
+    "pushed": "2026-11-17",
+    "license": "GPL-3.0",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "VelornLabs/velorn",
+    "category": "editor",
+    "what": "Provides a desktop video editor with a local MCP server of more than 100 tools that let an agent inspect the timeline, preview and apply edits, add captions and start exports.",
+    "input": "Video, audio and image files imported into the app",
+    "output": "An editable project and exported video",
+    "needs": [
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "cursor",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Desktop app for Windows, macOS and Linux. The editor is also built for generating media: the Visuals and Sound tabs need a Comfy key and credits, and local models need ComfyUI. Editing, captions and MCP tools work without ComfyUI. Agent setup is a copy-paste command in the app settings. License is GPL-3.0.",
+    "stars": 564,
+    "pushed": "2026-12-08",
+    "license": "GPL-3.0",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "b-editor/beutl",
+    "category": "editor",
+    "what": "Exposes a desktop video compositing editor to an agent over MCP so it can build and change layers, keyframes, effects and shaders on the open project's timeline while you watch.",
+    "input": "A Beutl project with video, text, shapes and audio",
+    "output": "Edits in the open project, exported as MP4, MOV, MKV or WebM",
+    "needs": [
+      "desktop-app"
+    ],
+    "works_with": [
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Mainly a motion graphics and compositing editor; agent editing of existing footage works through the same timeline. Install the desktop app from the website, then enable the MCP server in Settings and register it. Runs on Windows, macOS and Linux; building from source needs .NET. The FFmpeg worker is GPL-3.0; the rest is MIT.",
+    "stars": 1258,
+    "pushed": "2026-12-16",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "aacamara/ai-video-editor",
+    "category": "shorts",
+    "what": "Transcribes a long video with Whisper, picks the strongest moments, cuts them, joins them with crossfades, optionally mixes in music and exports versions for different platforms.",
+    "input": "A long video file such as a talk or presentation",
+    "output": "A highlight reel plus per-platform exports",
+    "needs": [
+      "ffmpeg",
+      "python"
+    ],
+    "works_with": [
+      "claude-code"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Installed with one npx command, but FFmpeg and a Whisper package (mlx-whisper on Apple Silicon or openai-whisper) must be installed with brew and pip first. Whisper downloads a model on first use.",
+    "stars": 8,
+    "pushed": "2026-02-27",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "burningion/video-editing-mcp",
+    "category": "engine",
+    "what": "Provides an MCP server that uploads videos to the Video Jungle service, searches them by what is said and shown, and builds edits from the matches, including a cut from a single existing video.",
+    "input": "Video URLs or local video files uploaded to Video Jungle",
+    "output": "A rendered edit, or an OpenTimelineIO project for DaVinci Resolve Studio",
+    "needs": [
+      "python"
+    ],
+    "works_with": [
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Needs a Video Jungle account and API key; the README does not state pricing. Videos are uploaded to that service for analysis. Opening an edit locally needs DaVinci Resolve Studio already running. Searching the Photos app is macOS only. The repo has no license file. Last pushed in October 2025.",
+    "stars": 297,
+    "pushed": "2025-10-09",
+    "license": "See repo",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "francozanardi/tscaps",
+    "category": "captions",
+    "what": "Lets an agent drive an in-browser editor that transcribes a talking-head video, adds animated captions, cuts silences, splits shots and exports a short vertical video.",
+    "input": "A talking-head video file on your disk, or an SRT or VTT subtitle file",
+    "output": "An edited MP4 exported back to your disk",
+    "needs": [
+      "node"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "cursor",
+      "mcp"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "Needs Node.js 20 or later and Chrome, Edge, Chromium or Brave. Setup is two npx commands or a prompt you paste. Whisper runs on your device. Licence is AGPL-3.0, with the engine, presets and skills under MIT. The README also describes a separate hosted cloud version with watermarks on its free plan; that is not this repository.",
+    "stars": 154,
+    "pushed": "2026-12-10",
+    "license": "AGPL-3.0",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "dzhng/yap",
+    "category": "engine",
+    "what": "Records your screen and voice or takes a video you already have, transcribes it locally and gives an agent a CLI and skill to cut, caption, clean up and export it as a non-destructive revision.",
+    "input": "A screen recording made with the app, or a video file you import",
+    "output": "Edited video exports, plus transcripts and frames your agent can read",
+    "needs": [
+      "desktop-app",
+      "mac"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "mcp"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "Needs Apple Silicon and macOS 26 or newer. Releases are not notarized, so a browser download needs Open Anyway in System Settings. The README says the agent can install it from a pasted prompt. No license file is at the repository root, so reuse rights are unclear. About half of the README is about recording to show an agent a bug, not about editing video.",
+    "stars": 120,
+    "pushed": "2026-12-13",
+    "license": "See repo",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "misbahsy/video-audio-mcp",
+    "category": "engine",
+    "what": "Exposes FFmpeg operations as MCP tools so an agent can trim, join, change speed, remove silence, burn subtitles, add text and image overlays, insert B-roll and convert video and audio formats.",
+    "input": "Video and audio files on your computer",
+    "output": "Edited video or audio files",
+    "needs": [
+      "ffmpeg",
+      "python"
+    ],
+    "works_with": [
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "You clone the repo, install with uv or pip and add a JSON entry to your client config; a hosted install through Smithery is also listed. Needs Python 3.8 or newer. Last pushed in May 2025.",
+    "stars": 91,
+    "pushed": "2025-05-24",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "rakesh0x/OpenCardboard",
+    "category": "engine",
+    "what": "Runs a desktop editor where a built-in chat or any MCP client can remove pauses and repeated takes, edit by transcript, add captions, cut to the beat and export from footage you import.",
+    "input": "Video and music files you import into a project",
+    "output": "Exports for TikTok, Reels, Shorts or YouTube, plus an OTIO file for Resolve, Premiere or Final Cut",
+    "needs": [
+      "node",
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "cursor",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "No release download is listed; you clone the repo and run pnpm install, then pnpm dev for the Electron app. The first speech model download is about 150 MB. The built-in chat needs a provider key (Anthropic, OpenAI or Google) or a local Ollama model. The agent can also write motion graphics such as lower thirds.",
+    "stars": 108,
+    "pushed": "2026-10-04",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "rk0neki/OpenKatana",
+    "category": "engine",
+    "what": "Gives an agent 75 CLI and MCP tools to cut footage to music, add transitions, effects, typography and sound, and render the result from one editable project.",
+    "input": "Footage, photos and music files, plus a written brief",
+    "output": "An editable project and a rendered MP4",
+    "needs": [
+      "python",
+      "ffmpeg"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Needs Python 3.11 or newer, Git, FFmpeg and a supported browser installed separately. Setup is a clone plus python scripts/setup.py, or a prompt you paste to your agent. Claude Code and Codex are the tested agents; MCP is optional. Much of the README is about building 3D scenes and motion graphics from code, and optional image or video generation models are installed separately.",
+    "stars": 105,
+    "pushed": "2026-11-04",
+    "license": "Apache-2.0",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "GrepCut/OpenClipper",
+    "category": "shorts",
+    "what": "Turns long videos from YouTube or local files into short clips with local or cloud transcription, subject-following reframing and styled captions, and lets an external MCP agent pick the clips from the transcript.",
+    "input": "A long video file or a YouTube link",
+    "output": "Vertical, square or wide clips exported as files, or published to TikTok or YouTube",
+    "needs": [
+      "desktop-app"
+    ],
+    "works_with": [
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Windows desktop app; the installer comes from the project's own website. The MCP part only covers clip picking and export metadata; there is no in-app chat. You paste a JSON snippet into your MCP client, and the installed app serves MCP over HTTP only while it is running. Needs a vocals model download of about 67 MB plus a Whisper or Parakeet model, or a Groq or OpenRouter key for cloud transcription.",
+    "stars": 81,
+    "pushed": "2026-12-06",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "hoodini/yuv-studio",
+    "category": "engine",
+    "what": "Runs a local browser video editor with 63 MCP tools so an agent can cut silences and filler words, edit by transcript, caption in Hebrew and English, reframe to vertical, add titles and zooms, and export.",
+    "input": "Video files imported into the editor",
+    "output": "MP4 exports with presets for YouTube, Shorts, Reels, TikTok and others",
+    "needs": [
+      "node",
+      "ffmpeg"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "cursor",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Needs Node.js 22 or later, FFmpeg and Chrome or Edge, and you clone and build it. Captions need pip install faster-whisper or a cloud key (OpenAI, Groq or ElevenLabs). Face-following reframe and background removal need more Python packages. Narration needs a voice key. Licence is AGPL-3.0. The README offers a prompt that lets an agent install it.",
+    "stars": 79,
+    "pushed": "2026-12-16",
+    "license": "AGPL-3.0",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "Engine-Room-Games/after-effects-mcp",
+    "category": "editor",
+    "what": "Lets an agent read and change an open After Effects project: layers, keyframes, effects, expressions and text, with each change undoable, plus background rendering.",
+    "input": "An open After Effects project",
+    "output": "Edits inside After Effects, rendered files and Motion Graphics templates for Premiere",
+    "needs": [
+      "desktop-app",
+      "node"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "cursor",
+      "mcp"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "Needs a paid Adobe After Effects on macOS or Windows (tested on 2026). Needs Node 22 or later unless you use the Claude Desktop bundle or the standalone download. It does not work with claude.ai in a browser or ChatGPT. The examples mostly build animations and graphics from scratch; replacing or relinking footage is listed as not covered.",
+    "stars": 64,
+    "pushed": "2026-12-15",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "descriptinc/descript-mcp",
+    "category": "engine",
+    "what": "Connects an agent to Descript's hosted editor so it can cut video by transcript, remove filler words, clean audio, make social clips, add captions and translated subtitles, and export for other editors.",
+    "input": "A file, a link or a recording in your Descript drive",
+    "output": "An editable Descript project, shareable link, SRT files or timelines for Premiere, Resolve or Final Cut",
+    "needs": [],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "cursor",
+      "mcp"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "The editing runs on Descript's hosted server; this repository holds only plugin manifests and skills. Needs a Descript account with OAuth sign-in, and edits use your plan's AI credits; the README does not say whether the free plan is enough. Descript's generative tools are left out of the Claude directory connector. The service itself is closed source.",
+    "stars": 64,
+    "pushed": "2026-12-16",
+    "license": "Apache-2.0",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "AH64-dll/OpenEdit",
+    "category": "engine",
+    "what": "Runs a local video editor with an MCP server so an agent can inspect transcript ranges and frames, edit the timeline, add transitions and animated graphics, render previews and export.",
+    "input": "Video, audio and image files in a project folder",
+    "output": "Rendered previews and final video exports",
+    "needs": [
+      "desktop-app",
+      "python"
+    ],
+    "works_with": [
+      "mcp",
+      "codex",
+      "any-agent"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Install is a Windows 10/11 or Linux x64 ZIP from GitHub Releases plus a PowerShell or bash script; no macOS build is listed. The installer downloads Node, FFmpeg/MLT and Chromium, and local transcription is an optional model download. You merge the generated MCP config into your agent yourself. Vendored parts use MPL-2.0, and Remotion use has separate terms.",
+    "stars": 64,
+    "pushed": "2026-10-17",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "sorsama/wabcut",
+    "category": "engine",
+    "what": "Lets an agent edit a Wabcut project over a local MCP server, with typed edit commands such as removing silences, cutting by transcript and captioning, each one undoable.",
+    "input": "A Wabcut project with your footage",
+    "output": "Edits saved in the project, exported as video or as Premiere, Resolve or Final Cut timelines",
+    "needs": [
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "cursor",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Alpha (0.7.0), tested only on Windows; Linux and macOS builds are previews. Not code-signed, so Windows SmartScreen warns. The MCP server is read-only unless started with --allow-edit, and needs a command-line config entry. Cloud AI features use your own keys.",
+    "stars": 60,
+    "pushed": "2026-11-07",
+    "license": "GPL-3.0",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "marvtub/takes-public",
+    "category": "engine",
+    "what": "Records talking-head takes on a Mac and lets your agent cut the starred take into a rough cut, trim pauses, add captions and make a vertical version through an MCP server and skills.",
+    "input": "Takes you record in the app (camera and screen)",
+    "output": "A draft edit and vertical version for review, plus post drafts",
+    "needs": [
+      "ffmpeg",
+      "desktop-app",
+      "mac"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "cursor",
+      "mcp"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "Apple silicon Mac with macOS 15 or later only. Setup is one curl install command that also installs ffmpeg and Apple developer tools. The agent (Claude Code, Codex or pi) runs on your own plan. Gemini key and whisper are optional extras. Takes does not accept pull requests. Also covers scripting and posting, not only editing.",
+    "stars": 45,
+    "pushed": "2026-12-14",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "navidshad/frameflow",
+    "category": "engine",
+    "what": "Edits video on a timeline from plain requests such as cutting filler words and pauses, switching multicam angles and adding captions and motion graphics, and lets outside agents use the same tools over MCP.",
+    "input": "Video files or a YouTube or Google Drive link",
+    "output": "Edited timeline exported as MP4 or ProRes",
+    "needs": [
+      "desktop-app",
+      "free-api-key"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "mcp"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "License is PolyForm Noncommercial; commercial use needs a separate license. A Google Gemini API key is required, and a free FrameFlow account is needed to export. Windows build is unsigned. The MCP server is off by default and local only. Claude Code is optional and runs on your own plan. Some features use ElevenLabs or image generation.",
+    "stars": 45,
+    "pushed": "2026-12-01",
+    "license": "See repo",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "OpenVFXStudio/Open-VFX-Studio",
+    "category": "engine",
+    "what": "Lets Claude Code, Codex or another MCP agent edit a project in a free desktop editor: cutting footage, adding captions, blurring names, masking people, leveling audio and adding titles.",
+    "input": "Video footage imported into the app",
+    "output": "Edited project rendered on your PC",
+    "needs": [
+      "desktop-app",
+      "gpu"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "mcp"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "Public beta, Windows 10/11 only; macOS and Linux are listed as coming. Local AI models need an NVIDIA GPU, download on first use and video models are several GB. Installer is unsigned. License is AGPL-3.0. Also generates video and motion graphics from prompts, so it is partly a generation tool.",
+    "stars": 35,
+    "pushed": "2026-12-16",
+    "license": "AGPL-3.0",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "AMMIROSOH/Kdenlive-mcp",
+    "category": "editor",
+    "what": "Gives an agent an MCP server that edits a Kdenlive-compatible timeline, placing clips, ripple edits, effects, transitions, captions and markers, then renders previews and exports with checks on the output.",
+    "input": "Video and audio files in an allowed folder",
+    "output": "Rendered video, plus an editable Kdenlive or OTIO project",
+    "needs": [
+      "ffmpeg",
+      "node"
+    ],
+    "works_with": [
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Public preview; local AI analysis is planned and unavailable. Needs Node.js 22+, pnpm 9 and Kdenlive or separate MLT and FFmpeg installs. Install scripts are given for Windows and Linux only; setup means cloning the repo and adding an MCP config entry.",
+    "stars": 23,
+    "pushed": "2026-09-21",
+    "license": "Apache-2.0",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "jub0t/Concat",
+    "category": "engine",
+    "what": "Offers a free desktop video editor with a built-in MCP server so an agent can import footage, cut, add captions, titles, keyframes and effects, preview frames and export.",
+    "input": "Video footage in a Concat project",
+    "output": "Exported video from the edited project",
+    "needs": [
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code",
+      "mcp"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "Beta. The agent edits its own projects, not the one open in the window; live mode is planned. License is AGPL-3.0-or-later, with a separate commercial license. Windows builds are unsigned. Optional AI models for captions and cutout download from Settings.",
+    "stars": 27625,
+    "pushed": "2026-12-16",
+    "license": "AGPL-3.0",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "0xnyn/vibestudio",
+    "category": "engine",
+    "what": "Exposes FFmpeg operations such as trim, merge, resize, filters, subtitle burn-in and audio normalization as an MCP server written in Bash.",
+    "input": "Video or audio files on your computer",
+    "output": "Converted, trimmed, merged or filtered media files",
+    "needs": [
+      "ffmpeg"
+    ],
+    "works_with": [
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Needs Bash 4+ and jq. No license file in the repo, though the README says MIT. Last updated June 2025. Setup means cloning the repo and registering the script with your MCP client.",
+    "stars": 27,
+    "pushed": "2025-06-05",
+    "license": "See repo",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "ronak-create/FableCut",
+    "category": "engine",
+    "what": "Gives an agent a browser-based timeline editor whose whole project is one JSON file, so it can cut, caption, grade, add transitions and export while you watch.",
+    "input": "Video, audio and image files dropped into the editor, or an HTTPS URL",
+    "output": "An edited timeline and exported video",
+    "needs": [
+      "node"
+    ],
+    "works_with": [
+      "claude-code",
+      "mcp"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "Needs Node 22+ and a Chromium-based browser. FFmpeg is optional but recommended for fast export. Browser transcription downloads a Whisper model once, and AI background removal fetches a model on first use. Also includes music, SFX and motion-graphics features.",
+    "stars": 854,
+    "pushed": "2026-12-12",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "WeftCut/WeftCut",
+    "category": "engine",
+    "what": "Lets an agent drive an open-source desktop video editor over MCP, trimming, captioning, mixing and exporting while each change shows on the timeline for approval or revert.",
+    "input": "Video and audio files in a WeftCut project",
+    "output": "An edited project and exported H.264, HEVC, AV1 or ProRes video",
+    "needs": [
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "cursor",
+      "mcp"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "Installed as a desktop app (Homebrew cask on macOS, installers for Windows and Linux; macOS build is for Apple silicon). No AI model is bundled, so you bring your own agent. Captions can use local whisper.cpp or FunASR models, which download on demand, or cloud providers. README says features may change before v1.0.0.",
+    "stars": 763,
+    "pushed": "2026-12-16",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "hyepartners-gmail/vibevideo-mcp",
+    "category": "engine",
+    "what": "Runs an MCP server and web editor that let an agent apply FFmpeg filters and edits to local video and audio files through natural-language requests.",
+    "input": "Local video and audio files",
+    "output": "Edited video and audio files",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "node"
+    ],
+    "works_with": [
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Setup starts three local servers (Python, Node and a React front end); Docker Compose is optional. The bundled agent script uses a local Ollama model. No license file; the README says open use with attribution requested. README lists better timeline editing and rendering as roadmap items.",
+    "stars": 217,
+    "pushed": "2025-06-05",
+    "license": "See repo",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "vericontext/vibeframe",
+    "category": "engine",
+    "what": "Gives agents a CLI and MCP server that run media jobs with cost caps, including commands to add captions, cut silence, build highlight edits and duck audio on existing video.",
+    "input": "Existing video files, or a brief for generated scenes",
+    "output": "Edited or rendered video files plus a JSON record of each run",
+    "needs": [
+      "node",
+      "ffmpeg"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "cursor",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Mainly a generation tool: most of the README covers making video with Seedance, Runway, Veo or Kling. Those need your own paid provider keys, with a spending cap you set. Editing commands (caption, silence-cut, highlights, audio duck) are listed as one-off commands. Also needs Chrome or Chromium.",
+    "stars": 186,
+    "pushed": "2026-12-13",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "video-creator/ffmpeg-mcp",
+    "category": "engine",
+    "what": "Lets an agent search for local videos and trim, join, overlay and resize them through FFmpeg-based MCP tools.",
+    "input": "Local video files",
+    "output": "Trimmed, concatenated, overlaid or scaled video files, and extracted frames",
+    "needs": [
+      "python",
+      "mac"
+    ],
+    "works_with": [
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "README says only macOS is supported (Apple silicon or Intel). Install uses git clone and uv, then a path edit in the MCP client config. README shows a Cline config.",
+    "stars": 161,
+    "pushed": "2026-05-20",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "egoist/ffmpeg-mcp",
+    "category": "engine",
+    "what": "Provides a small MCP server that lets an agent speed up a video or extract its audio as MP3 using FFmpeg.",
+    "input": "Local video file",
+    "output": "Sped-up video or MP3 audio",
+    "needs": [
+      "ffmpeg",
+      "node"
+    ],
+    "works_with": [
+      "mcp"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "Only two tools exist so far (speed up, extract audio); the README says more are to come. There is no license file, although the README says MIT. Last push was March 2025.",
+    "stars": 122,
+    "pushed": "2025-03-29",
+    "license": "See repo",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "js713-lab/sonic-match-mcp",
+    "category": "audio-color",
+    "what": "Analyzes a video clip through MCP and suggests license-labeled background music, a short hook window and an FFmpeg ducking recipe for mixing it under speech.",
+    "input": "Local video file or public URL",
+    "output": "Ranked music suggestions with licenses, cut suggestions, a mix spec and FFmpeg command, plus an optional preview mix",
+    "needs": [
+      "ffmpeg",
+      "python"
+    ],
+    "works_with": [
+      "codex",
+      "cursor",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Works without API keys using a built-in seed catalog of about 20 tracks that have no hosted audio, so the preview mix uses a generated demo bed. Optional Gemini, Jamendo and Freesound keys add video analysis and real music search. The code is MIT, but each track has its own license, which the README says to check.",
+    "stars": 153,
+    "pushed": "2026-10-23",
+    "license": "MIT",
+    "checked": "2026-12-16"
   }
 ]

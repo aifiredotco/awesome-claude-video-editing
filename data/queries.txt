@@ -77,3 +77,22 @@ screencast retake removal agent cli
 agent skills video edit decision list json ffmpeg
 topic:video-editor topic:mcp-server
 agent video editor timeline claude code codex
+remotion talking head video skill
+faster-whisper filler word removal claude skill
+agent skill video reframe 9:16 captions ffmpeg
+MCP server CapCut draft editing
+agent skill DaVinci Resolve rough cut
+claude code plugin edit talking head video retakes
+talking head video editor claude code skill
+fcpxml agent skill video editing
+remotion captions skill talking head cut
+kdenlive agent skill
+MCP server OpenTimelineIO video edit
+MCP server transcript-based video editing agent
+agent skill cut footage to music beat sync
+Descript alternative open source agent editing
+MCP server video editor timeline
+agent skill rough cut talking head
+local MCP server FFmpeg trim merge subtitles
+MCP server video editing timeline agent
+ffmpeg mcp server trim concat
