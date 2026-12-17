@@ -37,7 +37,7 @@
 <!-- LIST:START -->
 **604 repos** listed · every note checked against the repo's own README · none tested by hand yet (🔎 marks untested entries).
 
-**Review progress:** 1,072 repos reviewed: 604 listed, 468 not included (each with its reason in [data/candidates.json](data/candidates.json)). 6 candidates are still in the queue.
+**Review progress:** 1,072 repos reviewed: 604 listed, 468 not included (each with its reason in [data/candidates.json](data/candidates.json)). 946 candidates are still in the queue.
 
 > 🔎 **[Search and filter all 604 tools →](https://aifiredotco.github.io/awesome-claude-video-editing/)** by job, editing app, setup and cost.
 
