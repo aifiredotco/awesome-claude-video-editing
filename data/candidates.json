@@ -6327,119 +6327,123 @@
   },
   {
     "repo": "jeffreycayao/Drama-Studio",
-    "status": "todo",
+    "status": "added",
     "source": "search: video timeline mcp",
     "stars": 39,
     "description": "Drama Studio: AI video workstation with a timeline editor, built-in AI assistant and MCP tools"
   },
   {
     "repo": "CaYatur/SoundVisualizer",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: video timeline mcp",
     "stars": 37,
-    "description": "CaYaDev SoundVisualizer — free, open-source music visualizer and VJ software for Windows, macOS, Linux, Android and the web. MilkDrop engine with 60+ presets, 77+ modes, OBS overlay, Spout/Syphon, pro"
+    "description": "CaYaDev SoundVisualizer — free, open-source music visualizer and VJ software for Windows, macOS, Linux, Android and the web. MilkDrop engine with 60+ presets, 77+ modes, OBS overlay, Spout/Syphon, pro",
+    "reason": "music visualizer that generates visuals from audio, no source footage editing"
   },
   {
     "repo": "x777/frontstage",
-    "status": "todo",
+    "status": "added",
     "source": "search: video timeline mcp",
     "stars": 17,
     "description": "The AI-native video editor. Free, open source — in your browser or on Windows. Real timeline editing, AI generation with your keys, an agent that edits for you, MCP server."
   },
   {
     "repo": "martinsbrezauckis/shellx-cut",
-    "status": "todo",
+    "status": "added",
     "source": "search: video timeline mcp",
     "stars": 9,
     "description": "Open-source, local-first AI video editor for Windows, macOS, and Linux—co-edit by timeline, text, REST, or MCP, with screen recording and verified renders."
   },
   {
     "repo": "nodemode-dev/formcraft",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: video timeline mcp",
     "stars": 9,
-    "description": "FormCraft - instead of ArtCraft: the generation studio from the FormAI family of apps. AI images, video, audio, 3D & worlds, staged in canvases & scenes & cut on a timeline; agents drive it over MCP. "
+    "description": "FormCraft - instead of ArtCraft: the generation studio from the FormAI family of apps. AI images, video, audio, 3D & worlds, staged in canvases & scenes & cut on a timeline; agents drive it over MCP. ",
+    "reason": "generation studio for images, video, audio and 3D; no source footage editing focus"
   },
   {
     "repo": "soysebas-reyes/reelo",
-    "status": "todo",
+    "status": "added",
     "source": "search: video timeline mcp",
     "stars": 8,
     "description": "Open-source AI-native video editor for Windows. Independent cross-platform derivative of palmier-io/palmier-pro (macOS, GPL-3.0). You and your agent edit video together on the timeline."
   },
   {
     "repo": "verticalrectangle/pop-maker-studio",
-    "status": "todo",
+    "status": "added",
     "source": "search: video timeline mcp",
     "stars": 8,
     "description": "The agent-native video editor for music & shortform: voice conversion, lyric & karaoke videos, auto-subtitles, and a full FX stack. AI drives the real timeline over MCP. Linux-native C++/ImGui, zero d"
   },
   {
     "repo": "DruidCat237/kitty-open-studio",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: video timeline mcp",
     "stars": 6,
-    "description": "Open-source AI video studio on your own ComfyUI: many open-weights workflows, a timeline editor, and MCP for Claude/ChatGPT"
+    "description": "Open-source AI video studio on your own ComfyUI: many open-weights workflows, a timeline editor, and MCP for Claude/ChatGPT",
+    "reason": "generation only, no source footage (ComfyUI image and video generation studio)"
   },
   {
     "repo": "Merluzzo93/cupcat",
-    "status": "todo",
+    "status": "added",
     "source": "search: video timeline mcp",
     "stars": 6,
     "description": "🧁 Free, local, AI-native video editor for Windows — Claude edits your timeline over MCP; the AI toolbox runs on-device. No credits, no watermark."
   },
   {
     "repo": "davidkodar/klipp",
-    "status": "todo",
+    "status": "added",
     "source": "search: video timeline mcp",
     "stars": 6,
     "description": "A native Linux video editor in Rust: magnetic timeline, colour grading in linear light with HDR export, GPU rendering on Vulkan, node-based compositing, titles and motion templates, and an MCP server "
   },
   {
     "repo": "sabbirhasan2304-sys/ai-video-editor",
-    "status": "todo",
+    "status": "added",
     "source": "search: video timeline mcp",
     "stars": 5,
     "description": "Open-source AI video editor: an MCP server + timeline UI that lets Claude and other agents cut, caption, zoom, grade and export real video with ffmpeg. Local, MIT, no paid dependency."
   },
   {
     "repo": "tamphamdesigner92-tb/CrabbyCut",
-    "status": "todo",
+    "status": "added",
     "source": "search: video timeline mcp",
     "stars": 5,
     "description": "Script-driven video editor for Windows. Give it a script and your raw footage: AI transcribes the speech, matches each line to your script, picks the best take and builds the timeline. Free and open s"
   },
   {
     "repo": "Abdulbosit1215/VibeStudio",
-    "status": "todo",
+    "status": "added",
     "source": "search: video timeline mcp",
     "stars": 5,
     "description": "Visual studio that runs beside your AI coding agent: edit your live site like in Figma, cut video and audio on a multi-track timeline, pick UI components inline in the chat, and send pinned feedback t"
   },
   {
     "repo": "ClipWave-io/clipwave-plugins",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: video timeline mcp",
     "stars": 4,
-    "description": "Clipwave plugin marketplace for Claude — AI video generation and multi-track timeline editing via MCP."
+    "description": "Clipwave plugin marketplace for Claude — AI video generation and multi-track timeline editing via MCP.",
+    "reason": "mostly generation on a closed hosted service that needs an account and credits"
   },
   {
     "repo": "skulitom/Cutbolt",
-    "status": "todo",
+    "status": "added",
     "source": "search: video timeline mcp",
     "stars": 4,
     "description": "An original local video editing engine for agents. Rust, exact timelines, transactional sessions, rendering, and MCP stdio."
   },
   {
     "repo": "ishan-parihar/openscript",
-    "status": "todo",
+    "status": "added",
     "source": "search: video timeline mcp",
     "stars": 4,
     "description": "AI-directed video editing pipeline — multi-track timeline, TTS, FFmpeg + Remotion rendering, 43 MCP tools, Rust workspace"
   },
   {
     "repo": "ZeusSheen/video-agent-bridge",
-    "status": "todo",
+    "status": "added",
     "source": "search: video timeline mcp",
     "stars": 4,
     "description": "Video Agent Bridge for Adobe Premiere and After Effects: AI agents edit your timeline and comps, then check their own work. Built on official UXP APIs"
@@ -6454,17 +6458,18 @@
   },
   {
     "repo": "natay1304/minicut",
-    "status": "todo",
+    "status": "added",
     "source": "search: video timeline mcp",
     "stars": 4,
     "description": "Local web video editor for vertical reels: project tabs, multi-track timeline, local speech recognition and person matte, ffmpeg export, HTTP API and an MCP server so Claude can edit with you"
   },
   {
     "repo": "ServerExpiate/CupCat-Video-Editor-2026",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: video timeline mcp",
     "stars": 3,
-    "description": "🧁 Free, local, AI-native video editor for Windows — Claude edits your timeline over MCP; the AI toolbox runs on-device. No credits, no watermark."
+    "description": "🧁 Free, local, AI-native video editor for Windows — Claude edits your timeline over MCP; the AI toolbox runs on-device. No credits, no watermark.",
+    "reason": "suspicious"
   },
   {
     "repo": "mAE7777/vidistill",
@@ -6484,14 +6489,14 @@
   },
   {
     "repo": "NoBanks/shotcut-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: video timeline mcp",
     "stars": 2,
     "description": "MCP server for Shotcut/MLT video editing - programmatic timelines, cuts, filters, and renders via melt"
   },
   {
     "repo": "geniefu/editkin-video-autopilot",
-    "status": "todo",
+    "status": "added",
     "source": "search: video timeline mcp",
     "stars": 2,
     "description": "Editkin + Video Autopilot Kit — Antigravity AI 自動剪輯整合套件 (Skill + 64 MCP Tools + Web Timeline Engine)"
@@ -6506,7 +6511,7 @@
   },
   {
     "repo": "Theolin-Nadasen/cwm-editor",
-    "status": "todo",
+    "status": "added",
     "source": "search: video timeline mcp",
     "stars": 2,
     "description": "Agent-drivable video editor: timeline as data, ffmpeg as the renderer"
@@ -6521,91 +6526,93 @@
   },
   {
     "repo": "nodetool-ai/nodetool",
-    "status": "todo",
+    "status": "added",
     "source": "search: topic:video-editing topic:claude",
     "stars": 705,
     "description": "Creative AI Studio"
   },
   {
     "repo": "open-ribbi/velocut",
-    "status": "todo",
+    "status": "added",
     "source": "search: topic:video-editing topic:claude",
     "stars": 408,
     "description": "AI-native, local-first video editor by Ribbi — runs entirely in the browser. Rust/WASM engine, WebGPU compositing, WebCodecs export; humans and LLM agents edit through the same JSON command protocol."
   },
   {
     "repo": "beyondtahir/beyondgtaclips",
-    "status": "todo",
+    "status": "added",
     "source": "search: topic:video-editing topic:claude",
     "stars": 181,
     "description": "Turn long GTA 6 streams into viral 9:16 reels automatically. Free, local, works in Claude and ChatGPT."
   },
   {
     "repo": "notivn/AIEV",
-    "status": "todo",
+    "status": "added",
     "source": "search: topic:video-editing topic:claude",
     "stars": 169,
     "description": "Automatic AI video editing. Claude directs HyperFrames (HTML + GSAP motion graphics) and Remotion (timeline assembly) to turn raw footage into a finished MP4 - transcript, kinetic typography, karaoke "
   },
   {
     "repo": "notivn/AIEVv2",
-    "status": "todo",
+    "status": "added",
     "source": "search: topic:video-editing topic:claude",
     "stars": 151,
     "description": "Automatic AI video editing: Claude directs HyperFrames (HTML + GSAP motion graphics) and Remotion (timeline assembly). Karaoke subtitles, kinetic typography, sound effects, a timeline editor, text-to-"
   },
   {
     "repo": "solomondivyananth/aftereffects-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: topic:video-editing topic:claude",
     "stars": 104,
     "description": "An MCP server that lets AI read, view and edit a live Adobe After Effects project — inspect comps, render frames, write keyframes and expressions, and build projects end to end. Works with Claude Code"
   },
   {
     "repo": "assafkip/claude-video-editor",
-    "status": "todo",
+    "status": "added",
     "source": "search: topic:video-editing topic:claude",
     "stars": 60,
     "description": "Edit videos by talking to Claude — or generate them from nothing. Cut, caption, grade real footage; or AI keyframes + image-to-video + v3 voiceover for fully generated explainers."
   },
   {
     "repo": "haiy/opus55-video-guide-zh",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: topic:video-editing topic:claude",
     "stars": 55,
-    "description": "Opus 5.5 视频制作中文教程与导航：GitHub项目、X案例、提示词、MV源码、制作流程与工具。"
+    "description": "Opus 5.5 视频制作中文教程与导航：GitHub项目、X案例、提示词、MV源码、制作流程与工具。",
+    "reason": "guide and link index, no tool; covers generating music videos, not editing footage"
   },
   {
     "repo": "Vibha-Ramprakash/claude-caption-styles",
-    "status": "todo",
+    "status": "added",
     "source": "search: topic:video-editing topic:claude",
     "stars": 55,
     "description": "7 free animated caption styles for Claude Code: Instagram Reels, TikTok and Shorts captions timed to your voice. Type /captions pop-sticker. From Hop Studio by @vibha.in.progress"
   },
   {
     "repo": "faisalkhanzemi/insta-edits-for-claude",
-    "status": "todo",
+    "status": "added",
     "source": "search: topic:video-editing topic:claude",
     "stars": 49,
     "description": "Instagram Edits for Mac + Claude Code: plugin and MCP server that gives Claude the full 274-tool editor. Let Claude edit your Reels: beat cuts, captions, transitions, export."
   },
   {
     "repo": "opus-pro/opus-skills",
-    "status": "todo",
+    "status": "added",
     "source": "search: topic:video-editing topic:claude",
     "stars": 44,
     "description": "Official OpusClip skill for AI coding agents — clip long videos and post to social, from Claude Code, Codex, OpenClaw, or Claude.ai. Bundled CLI, bring your own API key."
   },
   {
     "repo": "utillayer/youtube-agent-skill",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: topic:video-editing topic:claude",
     "stars": 35,
-    "description": "Check a YouTube video before you upload it: score the hook, test the title against the thumbnail, cut dead air from the transcript, find where viewers drop off, and pull Shorts from long videos. Works"
+    "description": "Check a YouTube video before you upload it: score the hook, test the title against the thumbnail, cut dead air from the transcript, find where viewers drop off, and pull Shorts from long videos. Works",
+    "reason": "no video editing; scripting and strategy skills, cut lists from transcripts only"
   },
   {
     "repo": "pouyashahrdami/mimic-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: topic:video-editing topic:claude",
     "stars": 35,
     "description": "MCP server that clones the style of a reference reel onto your footage — analyze, scaffold, render, and self-review with Remotion"
@@ -6620,24 +6627,26 @@
   },
   {
     "repo": "Rahuchpred/agentic-color-grading",
-    "status": "todo",
+    "status": "added",
     "source": "search: topic:video-editing topic:claude",
     "stars": 27,
     "description": "Agentic color grading: an AI agent (Claude Code) color grades your footage in DaVinci Resolve. Copy any creator's look from a YouTube tutorial. Includes a cinematic iPhone Apple Log grade and a code-o"
   },
   {
     "repo": "ChaosRealmsAI/NextFrame",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: topic:video-editing topic:claude",
     "stars": 25,
-    "description": "AI Video Engine — Turn structured data into videos. JSON timeline → Scene components → HTML/MP4."
+    "description": "AI Video Engine — Turn structured data into videos. JSON timeline → Scene components → HTML/MP4.",
+    "reason": "generation only, no source footage: builds videos from JSON compositions"
   },
   {
     "repo": "DenisHumen/cinema-skills",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: topic:video-editing topic:claude",
     "stars": 24,
-    "description": "🎬 Claude Agent Skills for cinematic AI video production: screenplay → directed shots → color grade → voice-over → mini-series, all in one consistent style. Growing library, EN/RU."
+    "description": "🎬 Claude Agent Skills for cinematic AI video production: screenplay → directed shots → color grade → voice-over → mini-series, all in one consistent style. Growing library, EN/RU.",
+    "reason": "no editing skills yet; filmmaking and AI generation guides, repo says structure first"
   },
   {
     "repo": "svenkatreddy/universal-video-skills",
@@ -6649,101 +6658,104 @@
   },
   {
     "repo": "dha-aa/ae-motion",
-    "status": "todo",
+    "status": "added",
     "source": "search: topic:video-editing topic:claude",
     "stars": 20,
     "description": "After Effects MCP server for Claude and other AI assistants: build, animate, preview and render motion graphics in a live Adobe After Effects project. 79 tools for comps, layers, keyframes, springs, t"
   },
   {
     "repo": "krishnasharma2212/stream-clip-machine",
-    "status": "todo",
+    "status": "added",
     "source": "search: topic:video-editing topic:claude",
     "stars": 16,
     "description": "Watches the biggest live GTA 6 streams 24/7, catches the moment chat explodes, and has Claude edit it into a captioned vertical Short. It posts up to 5 a day to YouTube Shorts and Instagram Reels. Pyt"
   },
   {
     "repo": "Teodorox/livecut-ai",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: topic:video-editing topic:claude",
     "stars": 16,
-    "description": "Clipador automático de lives (Twitch, Kick, YouTube): detecta momentos pelo chat/áudio, cura com Claude, edita e envia ao Telegram."
+    "description": "Clipador automático de lives (Twitch, Kick, YouTube): detecta momentos pelo chat/áudio, cura com Claude, edita e envia ao Telegram.",
+    "reason": "no agent angle"
   },
   {
     "repo": "opus-pro/opusclip-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: topic:video-editing topic:claude",
     "stars": 15,
     "description": "OpusClip MCP — turn long videos into AI-curated short clips, from your agent. Hosted (remote) MCP server."
   },
   {
     "repo": "OrellBuehler/kerf",
-    "status": "todo",
+    "status": "added",
     "source": "search: topic:video-editing topic:claude",
     "stars": 15,
     "description": "AI-assisted video & audio editor — Rust + Tauri, with an MCP server that lets Claude cut and assemble your footage."
   },
   {
     "repo": "iamjeeth/claude-edits-skill",
-    "status": "todo",
+    "status": "added",
     "source": "search: topic:video-editing topic:claude",
     "stars": 14,
     "description": "Edit Instagram Reels with AI: Claude Code skill that automates the Instagram Edits Mac app via its MCP automation server (overlays, SFX, captions, export)"
   },
   {
     "repo": "bariswha/losslesscut-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: topic:video-editing topic:claude",
     "stars": 14,
     "description": "MCP server that lets Claude and other AI assistants see videos with FFmpeg and cut them with LosslessCut"
   },
   {
     "repo": "Dakkshin/after-effects-mcp",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: topic:video-editing topic:mcp",
     "stars": 1023,
-    "description": "MCP Server for Adobe After Effects. Enables remote control (compositions, text, shapes, solids, properties) via the Model Context Protocol using ExtendScript."
+    "description": "MCP Server for Adobe After Effects. Enables remote control (compositions, text, shapes, solids, properties) via the Model Context Protocol using ExtendScript.",
+    "reason": "builds compositions and layers from scratch, no source footage editing documented"
   },
   {
     "repo": "Shaitrish/37studio",
-    "status": "todo",
+    "status": "added",
     "source": "search: topic:video-editing topic:mcp",
     "stars": 188,
     "description": "Open-source AI alternative to Buffer and Opus Clip: Claude Code makes on-brand videos, posts them to 9 platforms and drafts replies. Self-hosted, your own keys."
   },
   {
     "repo": "1mrnewton/cutlass",
-    "status": "todo",
+    "status": "added",
     "source": "search: topic:video-editing topic:mcp",
     "stars": 102,
     "description": "A modern open-source video editor with drag-in effects, transitions and text, built in Rust, with a built-in AI agent and an MCP server."
   },
   {
     "repo": "zinan92/park-studio",
-    "status": "todo",
+    "status": "added",
     "source": "search: topic:video-editing topic:mcp",
     "stars": 81,
     "description": "Local-first, Agent-First open-source Creator OS: MCP + SSE live canvas, daily benchmark auto-teardown, dual-mode video cut, 12-platform safe CDP autofill, Douyin AI Avatar & analytics."
   },
   {
     "repo": "matrodrigs/shotcut-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: topic:video-editing topic:mcp",
     "stars": 36,
     "description": "Transactional MCP server for creating, editing, validating, previewing, and rendering Shotcut projects."
   },
   {
     "repo": "heristop/leclap",
-    "status": "todo",
+    "status": "added",
     "source": "search: topic:video-editing topic:mcp",
     "stars": 36,
     "description": "The deterministic video engine for AI agents. A JSON template engine: one template, many videos, compiled to FFmpeg, zero tokens per render. Agents write the templates over MCP. Product promos, reels "
   },
   {
     "repo": "JuneYaooo/rea-video",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: topic:video-editing topic:agent-skills",
     "stars": 19229,
-    "description": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。"
+    "description": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。",
+    "reason": "analysis and report only, does not edit footage"
   },
   {
     "repo": "shinyobjectz/raea",
@@ -6755,45 +6767,46 @@
   },
   {
     "repo": "HeyChengC/wallstreet-explainer",
-    "status": "todo",
+    "status": "added",
     "source": "search: topic:video-editing topic:agent-skills",
     "stars": 1556,
     "description": "华尔街式财经/科技解读短片 skill：设计思路、风格语言，以及找片、截图、配音、渲染和混音工具。"
   },
   {
     "repo": "renezander030/capcut-cli",
-    "status": "todo",
+    "status": "added",
     "source": "search: topic:video-editing topic:agent-skills",
     "stars": 1372,
     "description": "Independent, unofficial CLI to edit CapCut and JianYing (剪映) projects — subtitles, timing, speed, volume, templates, cut long-form to shorts. No API needed, reads draft_content.json and draft_info.jso"
   },
   {
     "repo": "Gitruck/cli",
-    "status": "todo",
+    "status": "added",
     "source": "search: topic:video-editing topic:agent-skills",
     "stars": 904,
     "description": "一条命令，把口播毛片变成可二次精修的剪辑工程。"
   },
   {
     "repo": "linzzzzzz/openclip",
-    "status": "todo",
+    "status": "added",
     "source": "search: topic:video-editing topic:agent-skills",
     "stars": 589,
     "description": "OpenClip - AI-powered highlight extraction for long videos (AI 驱动的长视频精彩时刻提取工具)"
   },
   {
     "repo": "LemonFace0309/charles-skills",
-    "status": "todo",
+    "status": "added",
     "source": "search: topic:video-editing topic:agent-skills",
     "stars": 572,
     "description": "Skills for Claude Code and Codex: design craft, reel editing, quality-of-life helpers, and every skill from my reels"
   },
   {
     "repo": "JuneYaooo/capsule-cinema",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: topic:video-editing topic:agent-skills",
     "stars": 467,
-    "description": "把视频做成模版，一次配方无限视频 · Turn videos into templates. One recipe, unlimited videos."
+    "description": "把视频做成模版，一次配方无限视频 · Turn videos into templates. One recipe, unlimited videos.",
+    "reason": "generation only, no source footage"
   },
   {
     "repo": "FavioVazquez/showtime",
@@ -6813,56 +6826,61 @@
   },
   {
     "repo": "YeJe-cpu/easy-jianying",
-    "status": "todo",
+    "status": "added",
     "source": "search: topic:video-editing topic:agent-skills",
     "stars": 256,
     "description": "让 AI 把剪辑做成剪映草稿，你在剪映里接着改 · AI → editable JianYing (剪映) drafts on macOS"
   },
   {
     "repo": "Xiangyu-CAS/ReaCut",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: topic:video-editing topic:agent-skills",
     "stars": 202,
-    "description": "Open-source AI video editor, a CapCut alternative, built with REA"
+    "description": "Open-source AI video editor, a CapCut alternative, built with REA",
+    "reason": "already listed"
   },
   {
     "repo": "EH-bitcoin/true-story-video",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: topic:video-editing topic:agent-skills",
     "stars": 187,
-    "description": "An agent skill for turning primary sources into short documentaries. Includes a playable example and a local FFmpeg reviewer."
+    "description": "An agent skill for turning primary sources into short documentaries. Includes a playable example and a local FFmpeg reviewer.",
+    "reason": "generation only, builds short documentaries from sources, no source footage to edit"
   },
   {
     "repo": "omnimux-ai/omnimux-client",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: topic:video-editing topic:agent-skills",
     "stars": 182,
-    "description": "Open-source local AI video studio & editor for e-commerce product videos, UGC ads & AI agent workflows (macOS/Windows). 开源本地 AI 电商带货与 UGC 短视频工作台，集成数字人资产库、灵感拆解、无限多模态画布与多轨剪辑。"
+    "description": "Open-source local AI video studio & editor for e-commerce product videos, UGC ads & AI agent workflows (macOS/Windows). 开源本地 AI 电商带货与 UGC 短视频工作台，集成数字人资产库、灵感拆解、无限多模态画布与多轨剪辑。",
+    "reason": "mainly an AI video generation studio with its own built-in agent; no agent skill or MCP for editing existing footage"
   },
   {
     "repo": "xixihhhh/ai-short-drama-skill",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: topic:video-editing topic:agent-skills",
     "stars": 147,
-    "description": "Dramake：面向 Codex、Claude Code、WorkBuddy 的文字转 AI 短剧 Skill；串起剧本、分镜、Wan 3/Seedance/MiniMax H3、配音、剪辑与质检，适配抖音、红果短剧和横竖屏。"
+    "description": "Dramake：面向 Codex、Claude Code、WorkBuddy 的文字转 AI 短剧 Skill；串起剧本、分镜、Wan 3/Seedance/MiniMax H3、配音、剪辑与质检，适配抖音、红果短剧和横竖屏。",
+    "reason": "generation only, text to AI short drama"
   },
   {
     "repo": "derek-zhuolin/motion-skill",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: topic:video-editing topic:agent-skills",
     "stars": 144,
-    "description": "不出镜，用文案或录音把想法做成视频。Script- or voice-driven motion graphics with Codex and Remotion: real footage, captions, editable projects and 96 motion studies."
+    "description": "不出镜，用文案或录音把想法做成视频。Script- or voice-driven motion graphics with Codex and Remotion: real footage, captions, editable projects and 96 motion studies.",
+    "reason": "generation only, motion graphics from a script or voice recording, no source footage"
   },
   {
     "repo": "mileson/chaojifeng-video-content-creator",
-    "status": "todo",
+    "status": "added",
     "source": "search: topic:video-editing topic:agent-skills",
     "stars": 120,
     "description": "Agent Skill for Chinese-language video production: script, storyboard, spoken-audio cleanup, 148 HTML/GSAP effects, subtitles and publish package. 中文视频内容创作 Skill。"
   },
   {
     "repo": "dean9703111/auto-edit-workspace",
-    "status": "todo",
+    "status": "added",
     "source": "search: topic:video-editing topic:agent-skills",
     "stars": 108,
     "description": "AI 自動剪輯工作區：放好素材，用白話文跟 Claude Code、Codex、MiniMax Code、Cursor 說「剪乾淨」「做成片」，自動剪 NG、照講稿上字幕、加資訊卡與情境動畫、配音效。Open-source AI video editing workspace for talking-head videos, built on HyperFrames."
@@ -6877,14 +6895,15 @@
   },
   {
     "repo": "cclank/lanshu-infinite-stream-koubo",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: topic:video-editing topic:agent-skills",
     "stars": 76,
-    "description": "一套母片，持续出片。Agent 驱动的无限流数字人口播 Skill：素材复用、多风格剪辑、可见片段口型与音轨锁定。"
+    "description": "一套母片，持续出片。Agent 驱动的无限流数字人口播 Skill：素材复用、多风格剪辑、可见片段口型与音轨锁定。",
+    "reason": "generation only, digital-human talking-head videos from generated plates"
   },
   {
     "repo": "JuneYaooo/fixslop",
-    "status": "todo",
+    "status": "added",
     "source": "search: topic:video-editing topic:agent-skills",
     "stars": 59,
     "description": "Stop re-rolling. Fix the frame. A full checkup and repair for AI video. | 别再抽卡，哪帧坏了修哪帧——给 AI 视频做一次全身体检。"
@@ -6923,10 +6942,11 @@
   },
   {
     "repo": "zhuyansen/awesome-claude-video-skills",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: topic:claude-skills video",
     "stars": 3875,
-    "description": "Open-source skills and toolkits that let Claude Code, Codex and other coding agents make video. 180 repos by type, each security-graded. English / 中文."
+    "description": "Open-source skills and toolkits that let Claude Code, Codex and other coding agents make video. 180 repos by type, each security-graded. English / 中文.",
+    "reason": "curated list of repos, not a tool"
   },
   {
     "repo": "alchaincyf/huashu-motion",
@@ -6970,10 +6990,11 @@
   },
   {
     "repo": "eternityspring/reelbench-skills",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: topic:claude-skills video",
     "stars": 1285,
-    "description": "Learning notes and tooling skills for AI video - AI 视频相关的学习与工具 skill"
+    "description": "Learning notes and tooling skills for AI video - AI 视频相关的学习与工具 skill",
+    "reason": "shot analysis and metadata stripping, not editing footage"
   },
   {
     "repo": "rohitg00/awesome-claude-design",
@@ -7025,10 +7046,11 @@
   },
   {
     "repo": "social-media-skills/skills",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: topic:claude-skills video",
     "stars": 585,
-    "description": "106 social media skills for AI agents - strategy, writing, video, design, platform growth, publishing, and analytics. Works with Claude, Cursor, OpenClaw, Hermes & 40+ agents."
+    "description": "106 social media skills for AI agents - strategy, writing, video, design, platform growth, publishing, and analytics. Works with Claude, Cursor, OpenClaw, Hermes & 40+ agents.",
+    "reason": "social media writing and planning skills, not video editing"
   },
   {
     "repo": "TubeLabHQ/youtube-research-skills",
@@ -7072,17 +7094,19 @@
   },
   {
     "repo": "oil-oil/oil-cover",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: topic:claude-skills video",
     "stars": 347,
-    "description": "Video cover & thumbnail skill for Claude Code & Codex. 帮你用视频画面做小红书和 B 站封面。"
+    "description": "Video cover & thumbnail skill for Claude Code & Codex. 帮你用视频画面做小红书和 B 站封面。",
+    "reason": "makes cover images from video frames, does not edit video"
   },
   {
     "repo": "BubbleBrainBB/BB-Video",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: topic:claude-skills video",
     "stars": 291,
-    "description": "An agent skill that makes videos in pure code — narrated explainers and product promos in 37 visual styles (whiteboard, ink-wash, shadow puppets, pixel art, isometric worlds, movie trailers, manga, an"
+    "description": "An agent skill that makes videos in pure code — narrated explainers and product promos in 37 visual styles (whiteboard, ink-wash, shadow puppets, pixel art, isometric worlds, movie trailers, manga, an",
+    "reason": "generation only, no source footage"
   },
   {
     "repo": "iart-ai/explainer-video-skills",
@@ -7118,10 +7142,11 @@
   },
   {
     "repo": "michaelrubloff/splat-walkthrough",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: topic:claude-skills video",
     "stars": 167,
-    "description": "Direct your gaussian splat into a completely controllable video. A free skill for Claude Code and other AI coding agents, rendering with Remotion, HyperFrames or PlayCanvas."
+    "description": "Direct your gaussian splat into a completely controllable video. A free skill for Claude Code and other AI coding agents, rendering with Remotion, HyperFrames or PlayCanvas.",
+    "reason": "generation only, renders video from 3D scans, no source footage"
   },
   {
     "repo": "oil-oil/see-skill",
@@ -7173,10 +7198,11 @@
   },
   {
     "repo": "Tejashmakwana/motionmaxxing",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: topic:agent-skills video",
     "stars": 2244,
-    "description": "Looksmaxxing for motion graphics. An agent skill that turns AI slop videos into films that look made by a motion designer."
+    "description": "Looksmaxxing for motion graphics. An agent skill that turns AI slop videos into films that look made by a motion designer.",
+    "reason": "generation only, motion graphics from a website, no source footage"
   },
   {
     "repo": "yuezhiai/jonex",
@@ -7244,14 +7270,14 @@
   },
   {
     "repo": "shang-zhu/violin",
-    "status": "todo",
+    "status": "added",
     "source": "search: topic:agent-skills video",
     "stars": 1097,
     "description": "Open-source Video Translation Skill"
   },
   {
     "repo": "MartinDelophy/ai-video-editor",
-    "status": "todo",
+    "status": "added",
     "source": "search: topic:agent-skills video",
     "stars": 1060,
     "description": "Open-source, local-first video editor where creators and AI agents edit the same real timeline."
@@ -7290,10 +7316,11 @@
   },
   {
     "repo": "staryone/motlab",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: topic:agent-skills video",
     "stars": 798,
-    "description": "Video as code: canvas scenes rendered with WebCodecs in headless Chrome, a review viewer, and agent skills that build the video from your references."
+    "description": "Video as code: canvas scenes rendered with WebCodecs in headless Chrome, a review viewer, and agent skills that build the video from your references.",
+    "reason": "mainly generation: scenes written as code; footage compositing is a side feature"
   },
   {
     "repo": "patch-gg/anymove",
@@ -7305,18 +7332,20 @@
   },
   {
     "repo": "majedphotos/video-ad-editor",
-    "status": "todo",
+    "status": "added",
     "source": "Found while reviewing another candidate, 2026-12-15"
   },
   {
     "repo": "kajisho5/transcription-skill",
-    "status": "todo",
-    "source": "Found while reviewing another candidate, 2026-12-15"
+    "status": "rejected",
+    "source": "Found while reviewing another candidate, 2026-12-15",
+    "reason": "transcription only, does not edit footage"
   },
   {
     "repo": "iart-ai/talking-head-skills",
-    "status": "todo",
-    "source": "Found while reviewing another candidate, 2026-12-15"
+    "status": "rejected",
+    "source": "Found while reviewing another candidate, 2026-12-15",
+    "reason": "generation only, no source footage"
   },
   {
     "repo": "feitangyuan/onetake",
@@ -7326,8 +7355,9 @@
   },
   {
     "repo": "aipauloshimas/kinetic-multicam",
-    "status": "todo",
-    "source": "Found while reviewing another candidate, 2026-12-15"
+    "status": "rejected",
+    "source": "Found while reviewing another candidate, 2026-12-15",
+    "reason": "writes a prompt for an external video generator; does not edit footage itself"
   },
   {
     "repo": "robonuggets/hyperframes-helper",
@@ -7337,18 +7367,20 @@
   },
   {
     "repo": "riffkit/riffsheet",
-    "status": "todo",
-    "source": "Found while reviewing another candidate, 2026-12-15"
+    "status": "rejected",
+    "source": "Found while reviewing another candidate, 2026-12-15",
+    "reason": "analyzes videos only, does not edit footage"
   },
   {
     "repo": "iamajmeena/neonclipping",
-    "status": "todo",
+    "status": "added",
     "source": "Found while reviewing another candidate, 2026-12-15"
   },
   {
     "repo": "kajisho5/media-analysis-skill",
-    "status": "todo",
-    "source": "Found while reviewing another candidate, 2026-12-15"
+    "status": "rejected",
+    "source": "Found while reviewing another candidate, 2026-12-15",
+    "reason": "measures media only, does not edit footage"
   },
   {
     "repo": "brodyautomates/blender-edit-machine",
@@ -7358,32 +7390,37 @@
   },
   {
     "repo": "polysync/polysync",
-    "status": "todo",
-    "source": "Found while reviewing another candidate, 2026-12-16"
+    "status": "rejected",
+    "source": "Found while reviewing another candidate, 2026-12-16",
+    "reason": "Repository not found on GitHub (404)."
   },
   {
     "repo": "jianshuo/polysync",
-    "status": "todo",
-    "source": "Found while reviewing another candidate, 2026-12-16"
+    "status": "rejected",
+    "source": "Found while reviewing another candidate, 2026-12-16",
+    "reason": "no agent angle"
   },
   {
     "repo": "bradautomates/claude-video",
-    "status": "todo",
-    "source": "Found while reviewing another candidate, 2026-12-16"
+    "status": "rejected",
+    "source": "Found while reviewing another candidate, 2026-12-16",
+    "reason": "video understanding (frames and transcript), no editing"
   },
   {
     "repo": "MobAI-App/desktop-recorder-skill",
-    "status": "todo",
-    "source": "Found while reviewing another candidate, 2026-12-16"
+    "status": "rejected",
+    "source": "Found while reviewing another candidate, 2026-12-16",
+    "reason": "records new screencasts; no existing footage as input"
   },
   {
     "repo": "ent-e/video-to-shorts-captions",
-    "status": "todo",
-    "source": "Found while reviewing another candidate, 2026-12-16"
+    "status": "rejected",
+    "source": "Found while reviewing another candidate, 2026-12-16",
+    "reason": "Repository not found on GitHub (404)."
   },
   {
     "repo": "zhouxiaoka/autoclip",
-    "status": "todo",
+    "status": "added",
     "source": "Found while reviewing another candidate, 2026-12-16"
   },
   {
@@ -7394,58 +7431,62 @@
   },
   {
     "repo": "op7418/Youtube-clipper-skill",
-    "status": "todo",
+    "status": "added",
     "source": "Found while reviewing another candidate, 2026-12-16"
   },
   {
     "repo": "vossashtonai/gta6-clipper-windows",
-    "status": "todo",
+    "status": "added",
     "source": "Found while reviewing another candidate, 2026-12-16"
   },
   {
     "repo": "vossashtonai/gta6-clipper",
-    "status": "todo",
+    "status": "added",
     "source": "Found while reviewing another candidate, 2026-12-16"
   },
   {
     "repo": "iart-ai/lower-thirds-skills",
-    "status": "todo",
-    "source": "Found while reviewing another candidate, 2026-12-16"
+    "status": "rejected",
+    "source": "Found while reviewing another candidate, 2026-12-16",
+    "reason": "generates overlay graphics; no source footage"
   },
   {
     "repo": "iart-ai/youtube-video-skills",
-    "status": "todo",
-    "source": "Found while reviewing another candidate, 2026-12-16"
+    "status": "rejected",
+    "source": "Found while reviewing another candidate, 2026-12-16",
+    "reason": "generation only, builds audiograms and intros from audio or a brand file, no source footage"
   },
   {
     "repo": "HW-Team/b-roll-finder",
-    "status": "todo",
-    "source": "Found while reviewing another candidate, 2026-12-16"
+    "status": "rejected",
+    "source": "Found while reviewing another candidate, 2026-12-16",
+    "reason": "Repository not found on GitHub (404)."
   },
   {
     "repo": "RBYHNDRDS/add-zooms",
-    "status": "todo",
+    "status": "added",
     "source": "Found while reviewing another candidate, 2026-12-16"
   },
   {
     "repo": "RBYHNDRDS/match-color",
-    "status": "todo",
+    "status": "added",
     "source": "Found while reviewing another candidate, 2026-12-16"
   },
   {
     "repo": "RBYHNDRDS/add-sfx",
-    "status": "todo",
+    "status": "added",
     "source": "Found while reviewing another candidate, 2026-12-16"
   },
   {
     "repo": "RBYHNDRDS/find-b-roll",
-    "status": "todo",
+    "status": "added",
     "source": "Found while reviewing another candidate, 2026-12-16"
   },
   {
     "repo": "Luissalet/ProsperosHoard",
-    "status": "todo",
-    "source": "Found while reviewing another candidate, 2026-12-16"
+    "status": "rejected",
+    "source": "Found while reviewing another candidate, 2026-12-16",
+    "reason": "mainly generation from prompts and audio, no source footage editing"
   },
   {
     "repo": "lilrepaer-glitch/Vedit",
@@ -7484,6 +7525,31 @@
   },
   {
     "repo": "maxazure/video-editing-skill",
+    "status": "todo",
+    "source": "Found while reviewing another candidate, 2026-12-16"
+  },
+  {
+    "repo": "Hao0321/Editkin",
+    "status": "todo",
+    "source": "Found while reviewing another candidate, 2026-12-16"
+  },
+  {
+    "repo": "Hao0321/video-autopilot-kit",
+    "status": "todo",
+    "source": "Found while reviewing another candidate, 2026-12-16"
+  },
+  {
+    "repo": "xixihhhh/hotclip",
+    "status": "todo",
+    "source": "Found while reviewing another candidate, 2026-12-16"
+  },
+  {
+    "repo": "kajisho5/video-production-agent",
+    "status": "todo",
+    "source": "Found while reviewing another candidate, 2026-12-16"
+  },
+  {
+    "repo": "majedphotos/majed-davinci",
     "status": "todo",
     "source": "Found while reviewing another candidate, 2026-12-16"
   }
