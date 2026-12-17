@@ -1,0 +1,39 @@
+name: Suggest a tool
+description: A skill, plugin, MCP server or toolkit that lets an AI agent edit existing video.
+title: "Suggest: owner/name"
+labels: ["suggestion"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the suggestion. We read the repo's README ourselves and write the entry in our own words, so you do not need to send a description.
+        The list only takes tools that **edit footage that already exists** and that **an AI agent operates**. Text-to-video generators and avatar makers are out of scope.
+  - type: input
+    id: repo
+    attributes:
+      label: Repo link
+      placeholder: https://github.com/owner/name
+    validations:
+      required: true
+  - type: input
+    id: job
+    attributes:
+      label: What does it edit?
+      description: One line, for example "removes silences from talking-head videos" or "lets Claude drive DaVinci Resolve".
+    validations:
+      required: true
+  - type: dropdown
+    id: ran
+    attributes:
+      label: Have you run it yourself?
+      options:
+        - "Yes, on my own footage"
+        - "No, I found it"
+        - "I made it"
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything we should know
+      description: Optional. Paid plans, OS limits, how it went for you.

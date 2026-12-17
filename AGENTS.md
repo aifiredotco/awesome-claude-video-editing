@@ -8,11 +8,13 @@ Build the most complete and most carefully noted list of open-source tools that 
 
 ## Files
 
-- `data/repos.json`: the list. One object per repo. **The README's list section is generated from this file. Never edit the part of README.md between the LIST markers by hand.**
+- `data/repos.json`: the list. One object per repo. **Everything below is generated from this file by `npm run build`. Never edit by hand the parts of README.md between the BADGES and LIST markers, the pages in `lists/`, or `docs/repos.json`.**
+- `lists/<category>.md`: one page per category with every entry and its full notes. The README shows only the top 10 per category, because GitHub stops rendering a README past about 512 KB.
+- `docs/index.html` and `docs/repos.json`: the search page served by GitHub Pages. The HTML is written by hand; the JSON is generated.
 - `data/candidates.json`: the review queue. `status` is `todo`, `added` or `rejected` (with a `reason`).
 - `data/queries.txt`: GitHub searches used to find candidates.
 - `scripts/lib.mjs`: categories, allowed values and validation rules. Read it.
-- `scripts/build-readme.mjs`: validates `repos.json` and rebuilds README.md.
+- `scripts/build-readme.mjs`: validates `repos.json` and rebuilds README.md, `lists/` and `docs/repos.json`. It fails if any page grows past 400 KB.
 - `scripts/search.mjs`: adds new candidates from GitHub search.
 - `scripts/refresh-stats.mjs`: refreshes stars, dates and licenses.
 - `data/blocked.md`: notes on candidates you could not finish, for a human to look at.
@@ -29,7 +31,7 @@ Repeat until the queue is empty, then refill it and continue:
    - Read its full README (`https://raw.githubusercontent.com/<owner>/<name>/HEAD/README.md`). If the README points to a SKILL.md, install.md or docs page for setup, read that too.
    - Decide with the **inclusion rules** below. If it fails, set `status: "rejected"` and a short `reason`.
    - If it passes, write an entry (format below) into `repos.json` and set the candidate's `status: "added"`.
-4. Run `npm test` and `npm run build`. Both must pass.
+4. Run `npm test` and `npm run build`. Both must pass. Commit the rebuilt README.md, `lists/` and `docs/repos.json` together with the data.
 5. Commit with a message like `Add 8 repos, reject 2 (captions, shorts)` and `git push`.
 6. Go back to step 1.
 

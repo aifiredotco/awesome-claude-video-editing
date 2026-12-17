@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="440" viewBox="0 0 1280 440" role="img" aria-labelledby="t d">
+<title id="t">Awesome Claude Video Editing</title><desc id="d">Open-source tools that let AI agents edit the video you already shot.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#121417"/><stop offset="1" stop-color="#0b0c0e"/></linearGradient></defs>
+<rect width="1280" height="440" fill="url(#bg)"/>
+<circle cx="64" cy="58" r="6" fill="#e5484d"/>
+<text x="80" y="63" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#e5484d" letter-spacing="2">REC</text>
+<text x="1216" y="63" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#f5b544" letter-spacing="1">01:00:24:12</text>
+<text x="64" y="150" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="62" font-weight="700" fill="#f2f0ec" letter-spacing="-1.5">Awesome Claude Video Editing</text>
+<text x="64" y="198" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" fill="#a4a8b0">Open-source skills, MCP servers and toolkits that let AI agents</text>
+<text x="64" y="232" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" fill="#a4a8b0">edit the video <tspan fill="#f2f0ec" font-weight="600">you already shot</tspan>.</text>
+<rect x="64" y="272" width="1152" height="146" rx="8" fill="#16181c" stroke="#262a30"/>
+<line x1="80" y1="272" x2="80" y2="284" stroke="#3a3f47" stroke-width="1"/>
+<text x="84" y="294" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#6b717b">00:00:00</text>
+<line x1="104" y1="272" x2="104" y2="278" stroke="#3a3f47" stroke-width="1"/>
+<line x1="128" y1="272" x2="128" y2="278" stroke="#3a3f47" stroke-width="1"/>
+<line x1="152" y1="272" x2="152" y2="278" stroke="#3a3f47" stroke-width="1"/>
+<line x1="176" y1="272" x2="176" y2="278" stroke="#3a3f47" stroke-width="1"/>
+<line x1="200" y1="272" x2="200" y2="278" stroke="#3a3f47" stroke-width="1"/>
+<line x1="224" y1="272" x2="224" y2="278" stroke="#3a3f47" stroke-width="1"/>
+<line x1="248" y1="272" x2="248" y2="278" stroke="#3a3f47" stroke-width="1"/>
+<line x1="272" y1="272" x2="272" y2="284" stroke="#3a3f47" stroke-width="1"/>
+<text x="276" y="294" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#6b717b">00:01:00</text>
+<line x1="296" y1="272" x2="296" y2="278" stroke="#3a3f47" stroke-width="1"/>
+<line x1="320" y1="272" x2="320" y2="278" stroke="#3a3f47" stroke-width="1"/>
+<line x1="344" y1="272" x2="344" y2="278" stroke="#3a3f47" stroke-width="1"/>
+<line x1="368" y1="272" x2="368" y2="278" stroke="#3a3f47" stroke-width="1"/>
+<line x1="392" y1="272" x2="392" y2="278" stroke="#3a3f47" stroke-width="1"/>
+<line x1="416" y1="272" x2="416" y2="278" stroke="#3a3f47" stroke-width="1"/>
+<line x1="440" y1="272" x2="440" y2="278" stroke="#3a3f47" stroke-width="1"/>
+<line x1="464" y1="272" x2="464" y2="284" stroke="#3a3f47" stroke-width="1"/>
+<text x="468" y="294" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#6b717b">00:02:00</text>
+<line x1="488" y1="272" x2="488" y2="278" stroke="#3a3f47" stroke-width="1"/>
+<line x1="512" y1="272" x2="512" y2="278" stroke="#3a3f47" stroke-width="1"/>
+<line x1="536" y1="272" x2="536" y2="278" stroke="#3a3f47" stroke-width="1"/>
+<line x1="560" y1="272" x2="560" y2="278" stroke="#3a3f47" stroke-width="1"/>
+<line x1="584" y1="272" x2="584" y2="278" stroke="#3a3f47" stroke-width="1"/>
+<line x1="608" y1="272" x2="608" y2="278" stroke="#3a3f47" stroke-width="1"/>
+<line x1="632" y1="272" x2="632" y2="278" stroke="#3a3f47" stroke-width="1"/>
+<line x1="656" y1="272" x2="656" y2="284" stroke="#3a3f47" stroke-width="1"/>
+<text x="660" y="294" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#6b717b">00:03:00</text>
+<line x1="680" y1="272" x2="680" y2="278" stroke="#3a3f47" stroke-width="1"/>
+<line x1="704" y1="272" x2="704" y2="278" stroke="#3a3f47" stroke-width="1"/>
+<line x1="728" y1="272" x2="728" y2="278" stroke="#3a3f47" stroke-width="1"/>
+<line x1="752" y1="272" x2="752" y2="278" stroke="#3a3f47" stroke-width="1"/>
+<line x1="776" y1="272" x2="776" y2="278" stroke="#3a3f47" stroke-width="1"/>
+<line x1="800" y1="272" x2="800" y2="278" stroke="#3a3f47" stroke-width="1"/>
+<line x1="824" y1="272" x2="824" y2="278" stroke="#3a3f47" stroke-width="1"/>
+<line x1="848" y1="272" x2="848" y2="284" stroke="#3a3f47" stroke-width="1"/>
+<text x="852" y="294" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#6b717b">00:04:00</text>
+<line x1="872" y1="272" x2="872" y2="278" stroke="#3a3f47" stroke-width="1"/>
+<line x1="896" y1="272" x2="896" y2="278" stroke="#3a3f47" stroke-width="1"/>
+<line x1="920" y1="272" x2="920" y2="278" stroke="#3a3f47" stroke-width="1"/>
+<line x1="944" y1="272" x2="944" y2="278" stroke="#3a3f47" stroke-width="1"/>
+<line x1="968" y1="272" x2="968" y2="278" stroke="#3a3f47" stroke-width="1"/>
+<line x1="992" y1="272" x2="992" y2="278" stroke="#3a3f47" stroke-width="1"/>
+<line x1="1016" y1="272" x2="1016" y2="278" stroke="#3a3f47" stroke-width="1"/>
+<line x1="1040" y1="272" x2="1040" y2="284" stroke="#3a3f47" stroke-width="1"/>
+<text x="1044" y="294" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#6b717b">00:05:00</text>
+<line x1="1064" y1="272" x2="1064" y2="278" stroke="#3a3f47" stroke-width="1"/>
+<line x1="1088" y1="272" x2="1088" y2="278" stroke="#3a3f47" stroke-width="1"/>
+<line x1="1112" y1="272" x2="1112" y2="278" stroke="#3a3f47" stroke-width="1"/>
+<line x1="1136" y1="272" x2="1136" y2="278" stroke="#3a3f47" stroke-width="1"/>
+<line x1="1160" y1="272" x2="1160" y2="278" stroke="#3a3f47" stroke-width="1"/>
+<line x1="1184" y1="272" x2="1184" y2="278" stroke="#3a3f47" stroke-width="1"/>
+<text x="74" y="327" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#6b717b">V1</text>
+<text x="78" y="373" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#6b717b">A1</text>
+<rect x="104" y="306" width="146" height="32" rx="4" fill="#3b5bdb" fill-opacity="0.28" stroke="#3b5bdb" stroke-opacity="0.9"/>
+<text x="114" y="327" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#cfd6ff">cut silences</text>
+<rect x="104" y="348" width="146" height="40" rx="4" fill="#2f9e44" fill-opacity="0.18" stroke="#2f9e44" stroke-opacity="0.7"/>
+<path d="M108 355.6V380.4M112 356.3V379.7M116 352.0V384.0M120 359.4V376.6M124 357.7V378.3M128 363.8V372.2M132 358.8V377.2M136 363.4V372.6M140 350.7V385.3M144 362.2V373.8M148 352.5V383.5M152 361.7V374.3M156 362.5V373.5M160 361.9V374.1M164 355.9V380.1M168 355.9V380.1M172 353.9V382.1M176 354.8V381.2M180 359.2V376.8M184 361.8V374.2M188 362.5V373.5M192 355.5V380.5M196 360.7V375.3M200 350.2V385.8M204 363.0V373.0M208 355.2V380.8M212 363.7V372.3M216 361.3V374.7M220 361.7V374.3M224 352.5V383.5M228 357.8V378.2M232 353.0V383.0M236 358.3V377.7M240 360.9V375.1M244 362.6V373.4" stroke="#69db7c" stroke-opacity="0.7" stroke-width="2"/>
+<rect x="262" y="306" width="158" height="32" rx="4" fill="#3b5bdb" fill-opacity="0.28" stroke="#3b5bdb" stroke-opacity="0.9"/>
+<text x="272" y="327" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#cfd6ff">captions</text>
+<rect x="262" y="348" width="158" height="40" rx="4" fill="#2f9e44" fill-opacity="0.18" stroke="#2f9e44" stroke-opacity="0.7"/>
+<path d="M266 357.4V378.6M270 362.8V373.2M274 360.9V375.1M278 357.2V378.8M282 356.0V380.0M286 352.3V383.7M290 358.2V377.8M294 356.2V379.8M298 363.1V372.9M302 360.8V375.2M306 362.9V373.1M310 351.4V384.6M314 363.2V372.8M318 351.4V384.6M322 361.8V374.2M326 360.5V375.5M330 363.0V373.0M334 357.0V379.0M338 357.1V378.9M342 353.3V382.7M346 354.7V381.3M350 357.8V378.2M354 360.3V375.7M358 363.2V372.8M362 357.3V378.7M366 360.2V375.8M370 350.5V385.5M374 362.0V374.0M378 353.7V382.3M382 363.8V372.2M386 363.3V372.7M390 362.6V373.4M394 353.3V382.7M398 358.7V377.3M402 352.0V384.0M406 358.1V377.9M410 359.2V376.8M414 363.9V372.1" stroke="#69db7c" stroke-opacity="0.7" stroke-width="2"/>
+<rect x="432" y="306" width="136" height="32" rx="4" fill="#3b5bdb" fill-opacity="0.28" stroke="#3b5bdb" stroke-opacity="0.9"/>
+<text x="442" y="327" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#cfd6ff">shorts 9:16</text>
+<rect x="432" y="348" width="136" height="40" rx="4" fill="#2f9e44" fill-opacity="0.18" stroke="#2f9e44" stroke-opacity="0.7"/>
+<path d="M436 355.6V380.4M440 361.8V374.2M444 362.4V373.6M448 358.8V377.2M452 356.0V380.0M456 352.9V383.1M460 357.0V379.0M464 355.0V381.0M468 362.2V373.8M472 362.9V373.1M476 362.7V373.3M480 352.6V383.4M484 363.9V372.1M488 350.6V385.4M492 362.2V373.8M496 358.5V377.5M500 363.9V372.1M504 358.4V377.6M508 358.4V377.6M512 353.0V383.0M516 355.0V381.0M520 356.3V379.7M524 358.9V377.1M528 363.7V372.3M532 359.2V376.8M536 359.9V376.1M540 351.2V384.8M544 361.0V375.0M548 352.5V383.5M552 363.7V372.3M556 362.6V373.4M560 363.3V372.7" stroke="#69db7c" stroke-opacity="0.7" stroke-width="2"/>
+<rect x="580" y="306" width="180" height="32" rx="4" fill="#3b5bdb" fill-opacity="0.28" stroke="#3b5bdb" stroke-opacity="0.9"/>
+<text x="590" y="327" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#cfd6ff">b-roll</text>
+<rect x="580" y="348" width="180" height="40" rx="4" fill="#2f9e44" fill-opacity="0.18" stroke="#2f9e44" stroke-opacity="0.7"/>
+<path d="M584 362.6V373.4M588 361.3V374.7M592 357.0V379.0M596 356.7V379.3M600 351.8V384.2M604 358.8V377.2M608 355.9V380.1M612 363.2V372.8M616 361.0V375.0M620 363.5V372.5M624 351.6V384.4M628 362.4V373.6M632 351.4V384.6M636 361.3V374.7M640 360.3V375.7M644 363.0V373.0M648 357.4V378.6M652 356.6V379.4M656 353.8V382.2M660 354.1V381.9M664 358.1V377.9M668 359.9V376.1M672 363.4V372.6M676 357.4V378.6M680 360.9V375.1M684 350.4V385.6M688 362.8V373.2M692 353.5V382.5M696 363.5V372.5M700 363.6V372.4M704 362.3V373.7M708 353.7V382.3M712 358.0V378.0M716 352.3V383.7M720 357.4V378.6M724 359.3V376.7M728 363.7V372.3M732 360.6V375.4M736 355.2V380.8M740 357.8V378.2M744 351.2V384.8M748 360.6V375.4M752 357.1V378.9" stroke="#69db7c" stroke-opacity="0.7" stroke-width="2"/>
+<rect x="776" y="306" width="124" height="32" rx="4" fill="#3b5bdb" fill-opacity="0.28" stroke="#3b5bdb" stroke-opacity="0.9"/>
+<text x="786" y="327" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#cfd6ff">dub</text>
+<rect x="776" y="348" width="124" height="40" rx="4" fill="#2f9e44" fill-opacity="0.18" stroke="#2f9e44" stroke-opacity="0.7"/>
+<path d="M780 360.8V375.2M784 362.1V373.9M788 361.7V374.3M792 356.9V379.1M796 354.9V381.1M800 355.1V380.9M804 353.7V382.3M808 359.8V376.2M812 361.3V374.7M816 363.0V373.0M820 355.6V380.4M824 362.2V373.8M828 350.0V386.0M832 363.5V372.5M836 354.9V381.1M840 363.2V372.8M844 361.8V374.2M848 360.9V375.1M852 353.3V382.7M856 356.3V379.7M860 353.7V382.3M864 357.2V378.8M868 360.9V375.1M872 362.9V373.1M876 360.3V375.7M880 353.5V382.5M884 359.2V376.8M888 351.1V384.9M892 362.2V373.8" stroke="#69db7c" stroke-opacity="0.7" stroke-width="2"/>
+<rect x="916" y="306" width="184" height="32" rx="4" fill="#3b5bdb" fill-opacity="0.28" stroke="#3b5bdb" stroke-opacity="0.9"/>
+<text x="926" y="327" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#cfd6ff">color</text>
+<rect x="916" y="348" width="184" height="40" rx="4" fill="#2f9e44" fill-opacity="0.18" stroke="#2f9e44" stroke-opacity="0.7"/>
+<path d="M920 354.2V381.8M924 360.7V375.3M928 363.8V372.2M932 360.2V375.8M936 356.8V379.2M940 353.3V382.7M944 356.6V379.4M948 353.8V382.2M952 361.4V374.6M956 362.9V373.1M960 363.0V373.0M964 354.0V382.0M968 363.8V372.2M972 350.1V385.9M976 362.1V373.9M980 356.5V379.5M984 363.3V372.7M988 360.3V375.7M992 359.3V376.7M996 353.5V382.5M1000 354.9V381.1M1004 355.4V380.6M1008 357.4V378.6M1012 362.4V373.6M1016 361.2V374.8M1020 360.5V375.5M1024 352.1V383.9M1028 360.8V375.2M1032 351.4V384.6M1036 363.6V372.4M1040 360.3V375.7M1044 363.7V372.3M1048 356.2V379.8M1052 360.2V375.8M1056 351.2V384.8M1060 357.7V378.3M1064 355.9V380.1M1068 361.1V374.9M1072 362.9V373.1M1076 358.4V377.6M1080 357.2V378.8M1084 352.0V384.0M1088 358.3V377.7M1092 354.3V381.7" stroke="#69db7c" stroke-opacity="0.7" stroke-width="2"/>
+<rect x="1112" y="306" width="88" height="32" rx="4" fill="#3b5bdb" fill-opacity="0.28" stroke="#3b5bdb" stroke-opacity="0.9"/>
+<text x="1122" y="327" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#cfd6ff">export</text>
+<rect x="1112" y="348" width="88" height="40" rx="4" fill="#2f9e44" fill-opacity="0.18" stroke="#2f9e44" stroke-opacity="0.7"/>
+<path d="M1116 350.7V385.3M1120 360.9V375.1M1124 358.3V377.7M1128 363.9V372.1M1132 359.1V376.9M1136 357.5V378.5M1140 354.1V381.9M1144 353.8V382.2M1148 357.1V378.9M1152 358.1V377.9M1156 363.5V372.5M1160 359.3V376.7M1164 361.2V374.8M1168 351.0V385.0M1172 362.6V373.4M1176 352.1V383.9M1180 363.4V372.6M1184 362.1V373.9M1188 362.9V373.1M1192 355.1V380.9" stroke="#69db7c" stroke-opacity="0.7" stroke-width="2"/>
+<line x1="812" y1="268" x2="812" y2="420" stroke="#e5484d" stroke-width="2"/>
+<path d="M804 260h16v8l-8 8l-8-8z" fill="#e5484d"/>
+</svg>

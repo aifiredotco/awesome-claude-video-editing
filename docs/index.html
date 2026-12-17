@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Awesome Claude Video Editing: search open-source tools that let AI agents edit your video</title>
+<meta name="description" content="Search and filter open-source skills, MCP servers and toolkits that let Claude Code, Codex and other AI agents edit video you already shot: cut silences, captions, shorts, B-roll, dubbing, Premiere Pro, DaVinci Resolve, Final Cut Pro and CapCut.">
+<meta property="og:title" content="Awesome Claude Video Editing">
+<meta property="og:description" content="Open-source tools that let AI agents edit the video you already shot. Plain notes on what each one needs.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://raw.githubusercontent.com/aifiredotco/awesome-claude-video-editing/main/assets/social-preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:url" content="https://aifiredotco.github.io/awesome-claude-video-editing/">
+<meta name="theme-color" content="#0d0e10">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230d0e10'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23e5484d'/%3E%3C/svg%3E">
+<style>
+:root {
+  --bg: #0d0e10;
+  --surface: #15171a;
+  --surface-2: #1c1f23;
+  --line: #272b31;
+  --line-strong: #3a3f47;
+  --text: #ecebe8;
+  --muted: #a1a6ae;
+  --faint: #737983;
+  --rec: #e5484d;
+  --tc: #f5b544;
+  --clip: #4c6ef5;
+  --ok: #51cf66;
+  --focus: #8ea2ff;
+  --radius: 8px;
+  --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+  color-scheme: dark;
+}
+@media (prefers-color-scheme: light) {
+  :root {
+    --bg: #f6f5f2; --surface: #ffffff; --surface-2: #f0efeb; --line: #e2e0da; --line-strong: #c9c6be;
+    --text: #1b1c1e; --muted: #55595f; --faint: #6c7077; --rec: #d42f35; --tc: #9a6200; --clip: #3b5bdb; --ok: #2b8a3e; --focus: #3b5bdb;
+    color-scheme: light;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 15px/1.55 var(--sans); }
+a { color: inherit; }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; border-radius: 4px; }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+.mono { font-family: var(--mono); }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* Top bar */
+.topbar { display: flex; align-items: center; justify-content: space-between; padding: 18px 0; font: 13px var(--mono); color: var(--faint); letter-spacing: .04em; }
+.rec { display: inline-flex; align-items: center; gap: 8px; color: var(--rec); text-transform: uppercase; }
+.rec::before { content: ""; width: 9px; height: 9px; border-radius: 50%; background: var(--rec); }
+.topbar nav { display: flex; gap: 18px; }
+.topbar nav a { text-decoration: none; color: var(--muted); }
+.topbar nav a:hover { color: var(--text); }
+
+/* Hero */
+.hero { padding: 40px 0 28px; }
+.hero h1 { margin: 0 0 14px; font-size: clamp(32px, 5vw, 52px); line-height: 1.05; letter-spacing: -0.025em; font-weight: 700; max-width: 16ch; }
+.hero p { margin: 0; max-width: 62ch; color: var(--muted); font-size: 17px; }
+.hero p strong { color: var(--text); font-weight: 600; }
+.tc { margin-top: 22px; display: flex; flex-wrap: wrap; gap: 6px 22px; font: 13px var(--mono); color: var(--faint); letter-spacing: .04em; text-transform: uppercase; }
+.tc b { color: var(--tc); font-weight: 500; }
+
+/* Ruler under the hero */
+.ruler { height: 18px; border-top: 1px solid var(--line); margin-top: 28px;
+  background:
+    repeating-linear-gradient(90deg, var(--line-strong) 0 1px, transparent 1px 96px) 0 0 / 100% 10px no-repeat,
+    repeating-linear-gradient(90deg, var(--line) 0 1px, transparent 1px 12px) 0 0 / 100% 5px no-repeat; }
+
+/* Controls */
+.controls { position: sticky; top: 0; z-index: 5; background: color-mix(in srgb, var(--bg) 92%, transparent); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); padding: 14px 0 12px; }
+.search { display: flex; gap: 10px; }
+.search input { flex: 1; min-width: 0; height: 44px; padding: 0 14px; border-radius: var(--radius); border: 1px solid var(--line-strong); background: var(--surface); color: var(--text); font: 16px var(--sans); }
+.search input::placeholder { color: var(--faint); }
+.search select { flex: 0 0 auto; width: 10.5em; height: 44px; padding: 0 10px; border-radius: var(--radius); border: 1px solid var(--line-strong); background: var(--surface); color: var(--text); font: 14px var(--sans); }
+.rows { margin-top: 10px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; }
+.row { display: flex; align-items: baseline; gap: 10px; }
+.row-label { flex: 0 0 64px; font: 11px var(--mono); color: var(--faint); text-transform: uppercase; letter-spacing: .08em; padding-top: 6px; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; flex: 1; min-width: 0; }
+.chip { appearance: none; border: 1px solid var(--line); background: var(--surface); color: var(--muted); border-radius: 999px; padding: 4px 11px; font: 13px var(--sans); cursor: pointer; white-space: nowrap; }
+.chip:hover { border-color: var(--line-strong); color: var(--text); }
+.chip[aria-pressed="true"] { background: var(--text); color: var(--bg); border-color: var(--text); }
+.chip .n { font: 11px var(--mono); opacity: .7; margin-left: 4px; }
+
+.status { display: flex; justify-content: space-between; align-items: center; padding: 16px 0 6px; font: 13px var(--mono); color: var(--faint); }
+.status button { background: none; border: 0; color: var(--muted); font: inherit; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
+
+/* Results */
+.list { list-style: none; margin: 0; padding: 0 0 40px; display: grid; grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); gap: 12px; }
+.card { position: relative; display: flex; flex-direction: column; gap: 10px; padding: 16px 16px 14px 20px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); }
+.card::before { content: ""; position: absolute; left: 0; top: 14px; bottom: 14px; width: 3px; border-radius: 0 3px 3px 0; background: var(--clip); opacity: .85; }
+.card[data-cat="editor"]::before { background: var(--tc); }
+.card[data-cat="shorts"]::before { background: var(--rec); }
+.card[data-cat="engine"]::before { background: var(--ok); }
+.card-head { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; }
+.name { font-weight: 650; font-size: 16px; text-decoration: none; word-break: break-word; }
+.name:hover { text-decoration: underline; text-underline-offset: 3px; }
+.owner { display: block; font: 12px var(--mono); color: var(--faint); margin-bottom: 2px; }
+.stars { font: 13px var(--mono); color: var(--tc); white-space: nowrap; }
+.what { margin: 0; }
+.io { margin: 0; font-size: 13px; color: var(--muted); }
+.io span { font: 11px var(--mono); color: var(--faint); text-transform: uppercase; letter-spacing: .06em; }
+.tags { display: flex; flex-wrap: wrap; gap: 5px; }
+.tag { font-size: 12px; padding: 2px 8px; border-radius: 5px; background: var(--surface-2); color: var(--muted); border: 1px solid var(--line); }
+.tag.easy { color: var(--ok); }
+.tag.works { background: transparent; }
+details.note { font-size: 13px; color: var(--muted); border-top: 1px dashed var(--line); padding-top: 8px; }
+details.note summary { cursor: pointer; color: var(--text); font-size: 13px; }
+details.note p { margin: 6px 0 0; }
+.meta { margin-top: auto; display: flex; flex-wrap: wrap; gap: 4px 14px; font: 12px var(--mono); color: var(--faint); }
+.more { display: block; margin: 0 auto 48px; padding: 10px 20px; border-radius: var(--radius); border: 1px solid var(--line-strong); background: var(--surface); color: var(--text); font: 14px var(--sans); cursor: pointer; }
+.empty { padding: 48px 0; text-align: center; color: var(--muted); }
+
+footer { border-top: 1px solid var(--line); padding: 28px 0 48px; color: var(--faint); font-size: 13px; }
+footer p { margin: 4px 0; }
+
+@media (max-width: 640px) {
+  .wrap { padding: 0 16px; }
+  .topbar nav a.hide-sm { display: none; }
+  .row { flex-direction: column; align-items: stretch; gap: 4px; }
+  .search select { width: 8.5em; }
+  .row-label { flex: none; padding: 0; }
+  .chips { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 2px; scrollbar-width: none; }
+  .list { grid-template-columns: 1fr; }
+  .controls { position: static; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .chip, .name { transition: background-color .12s, color .12s, border-color .12s; }
+}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <div class="topbar">
+    <span class="rec">Rec</span>
+    <nav aria-label="Project links">
+      <a href="https://github.com/aifiredotco/awesome-claude-video-editing">GitHub</a>
+      <a class="hide-sm" href="https://github.com/aifiredotco/awesome-claude-video-editing/blob/main/CONTRIBUTING.md">Suggest a tool</a>
+    </nav>
+  </div>
+  <div class="hero">
+    <h1>Let an AI agent edit the video you already shot.</h1>
+    <p>Open-source skills, MCP servers and toolkits for <strong>Claude Code, Codex and other agents</strong>: cut silences and retakes, add captions, turn long videos into shorts, add B-roll, dub, fix audio and color, or drive Premiere Pro, DaVinci Resolve, Final Cut Pro and CapCut. Every note comes from the repo's own README.</p>
+    <div class="tc" id="tc" aria-live="off"></div>
+  </div>
+  <div class="ruler" aria-hidden="true"></div>
+</header>
+
+<div class="controls">
+  <div class="wrap">
+    <div class="search" role="search">
+      <label class="sr-only" for="q">Search tools</label>
+      <input id="q" type="search" placeholder="Search: silence, captions, Premiere, Whisper, Chinese…" autocomplete="off">
+      <label class="sr-only" for="sort">Sort</label>
+      <select id="sort">
+        <option value="stars">Most stars</option>
+        <option value="pushed">Recently updated</option>
+        <option value="name">A to Z</option>
+      </select>
+    </div>
+    <div class="rows">
+      <div class="row"><span class="row-label" id="l-cat">Job</span><div class="chips" id="cats" role="group" aria-labelledby="l-cat"></div></div>
+      <div class="row"><span class="row-label" id="l-app">Editor</span><div class="chips" id="apps" role="group" aria-labelledby="l-app"></div></div>
+      <div class="row"><span class="row-label" id="l-set">Setup</span><div class="chips" id="sets" role="group" aria-labelledby="l-set"></div></div>
+      <div class="row"><span class="row-label" id="l-ag">Agent</span><div class="chips" id="agents" role="group" aria-labelledby="l-ag"></div></div>
+    </div>
+  </div>
+</div>
+
+<main class="wrap">
+  <div class="status"><span id="count" role="status" aria-live="polite">Loading…</span><button id="clear" type="button" hidden>Clear filters</button></div>
+  <ul class="list" id="list"></ul>
+  <button class="more" id="more" type="button" hidden>Show more</button>
+</main>
+
+<footer class="wrap">
+  <p>The list is <a href="https://github.com/aifiredotco/awesome-claude-video-editing/blob/main/LICENSE">CC0</a>: copy it freely. Stars, dates and licenses refresh every week. Nothing here is marked tested unless a person ran it on a real clip.</p>
+  <p>Missing a tool or found a wrong note? <a href="https://github.com/aifiredotco/awesome-claude-video-editing/issues/new/choose">Open an issue</a>. Made by <a href="https://www.aifire.co/?utm_source=github&amp;utm_medium=site&amp;utm_campaign=awesome-claude-video-editing">AI Fire</a>.</p>
+</footer>
+
+<script>
+(() => {
+  const PAGE = 60;
+  const $ = id => document.getElementById(id);
+  const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const k = n => n >= 1000 ? (n / 1000).toFixed(n >= 10000 ? 0 : 1).replace(/\.0$/, '') + 'k' : String(n);
+  const SETS = [
+    { id: 'nc', label: '👋 Easy for non-coders', test: r => r.non_coder },
+    { id: 'nopaid', label: 'No paid API', test: r => !r.needs.includes('paid-api') },
+    { id: 'nogpu', label: 'No GPU needed', test: r => !r.needs.includes('gpu') },
+    { id: 'nomac', label: 'Not macOS-only', test: r => !r.needs.includes('mac') },
+    { id: 'noapp', label: 'No desktop app', test: r => !r.needs.includes('desktop-app') },
+  ];
+  const state = { q: '', cat: '', app: '', works: '', sort: 'stars', sets: new Set(), shown: PAGE };
+  let data, byId;
+
+  function readUrl() {
+    const p = new URLSearchParams(location.search);
+    state.q = p.get('q') || '';
+    state.cat = p.get('cat') || '';
+    state.app = p.get('app') || '';
+    state.works = p.get('works') || '';
+    state.sort = ['stars', 'pushed', 'name'].includes(p.get('sort')) ? p.get('sort') : 'stars';
+    state.sets = new Set(SETS.map(s => s.id).filter(id => p.get(id) === '1'));
+  }
+  function writeUrl() {
+    const p = new URLSearchParams();
+    if (state.q) p.set('q', state.q);
+    if (state.cat) p.set('cat', state.cat);
+    if (state.app) p.set('app', state.app);
+    if (state.works) p.set('works', state.works);
+    if (state.sort !== 'stars') p.set('sort', state.sort);
+    for (const id of state.sets) p.set(id, '1');
+    const qs = p.toString();
+    history.replaceState(null, '', qs ? '?' + qs : location.pathname);
+  }
+
+  function matches(r, skip) {
+    if (skip !== 'cat' && state.cat && r.category !== state.cat) return false;
+    if (skip !== 'app' && state.app && !r.apps.includes(state.app)) return false;
+    if (skip !== 'works' && state.works && !r.works_with.includes(state.works)) return false;
+    for (const s of SETS) if (skip !== s.id && state.sets.has(s.id) && !s.test(r)) return false;
+    if (state.q) {
+      const hay = r._hay;
+      for (const w of state.q.toLowerCase().split(/\s+/).filter(Boolean)) if (!hay.includes(w)) return false;
+    }
+    return true;
+  }
+
+  function chip(label, pressed, n, attrs) {
+    return `<button type="button" class="chip" aria-pressed="${pressed}" ${attrs}>${esc(label)}${n === null ? '' : `<span class="n">${n}</span>`}</button>`;
+  }
+
+  function renderChips() {
+    const count = (skip, pred) => data.repos.filter(r => matches(r, skip) && pred(r)).length;
+    const keep = ['cats', 'apps', 'sets', 'agents'].map(id => [id, $(id).scrollLeft]);
+    $('cats').innerHTML = chip('All', !state.cat, count('cat', () => true), 'data-cat=""') +
+      data.categories.map(c => chip(c.title, state.cat === c.id, count('cat', r => r.category === c.id), `data-cat="${c.id}"`)).join('');
+    $('apps').innerHTML = chip('Any', !state.app, null, 'data-app=""') +
+      data.apps.map(a => chip(a.title, state.app === a.id, count('app', r => r.apps.includes(a.id)), `data-app="${a.id}"`)).join('');
+    $('sets').innerHTML = SETS.map(s => chip(s.label, state.sets.has(s.id), null, `data-set="${s.id}"`)).join('');
+    $('agents').innerHTML = chip('Any', !state.works, null, 'data-works=""') +
+      Object.entries(data.works_with).map(([id, label]) => chip(label, state.works === id, count('works', r => r.works_with.includes(id)), `data-works="${id}"`)).join('');
+    for (const [id, left] of keep) {
+      const box = $(id);
+      box.scrollLeft = left;
+      const on = box.querySelector('[aria-pressed="true"]');
+      if (on && box.scrollWidth > box.clientWidth && (on.offsetLeft < box.scrollLeft || on.offsetLeft + on.offsetWidth > box.scrollLeft + box.clientWidth)) box.scrollLeft = on.offsetLeft - box.offsetLeft - 8;
+    }
+  }
+
+  function card(r) {
+    const [owner, name] = r.repo.split('/');
+    const cat = byId[r.category];
+    const needs = r.needs.length ? r.needs.map(n => `<span class="tag">${esc(data.needs[n])}</span>`).join('') : '<span class="tag">🆓 Nothing extra</span>';
+    const works = r.works_with.map(w => `<span class="tag works">${esc(data.works_with[w])}</span>`).join('');
+    const easy = r.non_coder ? '<span class="tag easy">👋 Easy for non-coders</span>' : '';
+    const tested = r.tested ? `<span class="tag easy">✅ Tested</span>` : '';
+    const note = r.note ? `<details class="note"><summary>Before you install</summary><p>${esc(r.note)}</p></details>` : '';
+    return `<li class="card" data-cat="${esc(r.category)}">
+      <div class="card-head"><div><span class="owner">${esc(owner)}</span><a class="name" href="https://github.com/${esc(r.repo)}" target="_blank" rel="noopener">${esc(name)}</a></div><span class="stars" title="GitHub stars">★ ${k(r.stars)}</span></div>
+      <p class="what">${esc(r.what)}</p>
+      <p class="io"><span>In</span> ${esc(r.input)} → <span>Out</span> ${esc(r.output)}</p>
+      <div class="tags">${easy}${tested}${needs}</div>
+      <div class="tags">${works}</div>
+      ${note}
+      <div class="meta"><span>${esc(cat ? cat.title : r.category)}</span><span>pushed ${esc(r.pushed)}</span><span>${esc(r.license)}</span></div>
+    </li>`;
+  }
+
+  function render() {
+    renderChips();
+    const sorters = {
+      stars: (a, b) => b.stars - a.stars || a.repo.localeCompare(b.repo),
+      pushed: (a, b) => b.pushed.localeCompare(a.pushed) || b.stars - a.stars,
+      name: (a, b) => a.repo.split('/')[1].toLowerCase().localeCompare(b.repo.split('/')[1].toLowerCase()),
+    };
+    const hits = data.repos.filter(r => matches(r)).sort(sorters[state.sort]);
+    const total = data.repos.length;
+    $('count').textContent = hits.length === total ? `${total} tools` : `${hits.length} of ${total} tools`;
+    $('clear').hidden = !(state.q || state.cat || state.app || state.works || state.sets.size);
+    $('list').innerHTML = hits.length ? hits.slice(0, state.shown).map(card).join('') : '';
+    if (!hits.length) $('list').innerHTML = `<li class="empty">No tool matches all of these filters. Try removing one, or <a href="https://github.com/aifiredotco/awesome-claude-video-editing/issues/new/choose">suggest a tool</a>.</li>`;
+    $('more').hidden = hits.length <= state.shown;
+    $('more').textContent = `Show more (${hits.length - state.shown} left)`;
+    writeUrl();
+  }
+
+  function on(id, sel, fn) {
+    $(id).addEventListener('click', e => { const b = e.target.closest(sel); if (b) { fn(b); state.shown = PAGE; render(); } });
+  }
+
+  fetch('repos.json').then(r => r.json()).then(d => {
+    data = d;
+    byId = Object.fromEntries(d.categories.map(c => [c.id, c]));
+    for (const r of d.repos) r._hay = [r.repo, r.what, r.input, r.output, r.note, (d.works_with && r.works_with.map(w => d.works_with[w]).join(' ')), byId[r.category]?.title].join(' ').toLowerCase();
+    const s = d.stats;
+    $('tc').innerHTML = `<span><b>${s.listed}</b> tools</span><span><b>${s.reviewed.toLocaleString('en-US')}</b> repos reviewed</span><span>updated <b>${esc(s.updated)}</b></span>`;
+    readUrl();
+    $('q').value = state.q;
+    $('sort').value = state.sort;
+    let t;
+    $('q').addEventListener('input', e => { clearTimeout(t); t = setTimeout(() => { state.q = e.target.value.trim(); state.shown = PAGE; render(); }, 120); });
+    $('sort').addEventListener('change', e => { state.sort = e.target.value; render(); });
+    on('cats', '[data-cat]', b => { state.cat = b.dataset.cat; });
+    on('apps', '[data-app]', b => { state.app = b.dataset.app; });
+    on('agents', '[data-works]', b => { state.works = b.dataset.works; });
+    on('sets', '[data-set]', b => { const id = b.dataset.set; state.sets.has(id) ? state.sets.delete(id) : state.sets.add(id); });
+    $('more').addEventListener('click', () => { state.shown += PAGE; render(); });
+    $('clear').addEventListener('click', () => { Object.assign(state, { q: '', cat: '', app: '', works: '', sets: new Set(), shown: PAGE }); $('q').value = ''; render(); });
+    render();
+  }).catch(() => { $('count').textContent = 'Could not load the list. See the README on GitHub.'; });
+})();
+</script>
+</body>
+</html>

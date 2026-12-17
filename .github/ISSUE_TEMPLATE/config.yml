@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Search the list
+    url: https://aifiredotco.github.io/awesome-claude-video-editing/
+    about: Check whether a tool is already listed before suggesting it.

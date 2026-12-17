@@ -25,5 +25,5 @@ jobs:
         run: |
           git config user.name "AI Fire"
           git config user.email "noreply@aifire.co"
-          git add data/repos.json README.md
+          git add data/repos.json README.md lists docs/repos.json
           git diff --cached --quiet || (git commit -m "Weekly refresh of stars and dates" && git push)

@@ -1,0 +1,19 @@
+name: Fix an entry
+description: A note is wrong or out of date, a repo moved, or a tool no longer works.
+title: "Fix: owner/name"
+labels: ["fix"]
+body:
+  - type: input
+    id: repo
+    attributes:
+      label: Which repo?
+      placeholder: owner/name
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What is wrong, and what should it say?
+      description: Link to the part of the README or the code that shows it, if you can.
+    validations:
+      required: true
