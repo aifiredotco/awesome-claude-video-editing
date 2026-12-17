@@ -149,3 +149,40 @@ MCP server video translate dub
 MCP server burn subtitles into video
 agent skill video translation dubbing existing video
 MCP server video translation dubbing existing video
+premiere pro uxp mcp server
+after effects mcp server claude
+Premiere Pro MCP server
+After Effects ExtendScript MCP bridge
+uxp panel premiere pro mcp
+cep extension premiere mcp server
+labeled gameplay footage agent editing
+premiere pro mcp server cep panel
+claude code premiere pro skill
+davinci resolve free mcp lua bridge
+capcut draft mcp server
+davinci resolve mcp server studio
+resolve scripting api claude code skill
+davinci resolve mcp server claude
+davinci resolve free scripts menu mcp
+davinci resolve free edition mcp lua bridge
+resolve console bridge claude
+DaVinci Resolve Lua bridge MCP
+Resolve free edition MCP server
+Insta360 reframe agent
+jianying draft mcp
+davinci resolve scripting claude skill
+multicam sync resolve python
+CapCut MCP server
+JianYing draft agent skill
+pycapcut MCP
+MCP server CapCut draft editing Claude
+Jianying draft MCP agent
+VectCutAPI MCP
+Final Cut Pro MCP server
+FCPXML agent skill
+SpliceKit MCP
+Final Cut Pro MCP server FCPXML
+Final Cut Pro FCPXML MCP
+VectCutAPI
+jianying draft mcp server
+capcut jianying agent skill draft

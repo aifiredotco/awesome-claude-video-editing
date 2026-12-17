@@ -5012,710 +5012,728 @@
   },
   {
     "repo": "antipaster/Adobe-Premiere-Pro-MCP",
-    "status": "todo",
+    "status": "added",
     "source": "search: premiere pro mcp",
     "stars": 57,
     "description": "Control Adobe Premiere Pro from Claude/Codex with 170+ editing tools via Model Context Protocol"
   },
   {
     "repo": "stewberticus/adobe-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: premiere pro mcp",
     "stars": 15,
     "description": "Unified MCP server for Adobe Creative Suite applications - Control Photoshop, Premiere Pro, Illustrator, and InDesign via AI"
   },
   {
     "repo": "jordanl61/premiere-pro-mcp-server",
-    "status": "todo",
+    "status": "added",
     "source": "search: premiere pro mcp",
     "stars": 14,
     "description": "premiere-pro-mcp-server"
   },
   {
     "repo": "sylphiette269/premiere-mcp-editor-cn",
-    "status": "todo",
+    "status": "added",
     "source": "search: premiere pro mcp",
     "stars": 10,
     "description": "面向 Claude Code、Codex 和 OpenClaw 的 Premiere Pro MCP 剪辑助手，支持文档、参考视频、提示词和本地素材目录驱动的粗剪工作流。"
   },
   {
     "repo": "CaYatur/PremiereProMCP",
-    "status": "todo",
+    "status": "added",
     "source": "search: premiere pro mcp",
     "stars": 9,
     "description": "UXP-first MCP for Adobe Premiere Pro — AI timeline edits, audio & export via Claude/Cursor. Optional CEP bridge only for editable titles."
   },
   {
     "repo": "CodeBuffalo0225/claude-ai-mcp-bridge",
-    "status": "todo",
+    "status": "added",
     "source": "search: premiere pro mcp",
     "stars": 7,
     "description": "Claude AI MCP Bridge for Adobe Premiere Pro — edit, color grade, and build sequences via AI through a CEP WebSocket bridge"
   },
   {
     "repo": "dima-rdnv/claude-skills",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: premiere pro mcp",
     "stars": 7,
-    "description": "Production-tested Claude skills for Houdini, Cinema 4D, Unreal Engine, After Effects and Premiere Pro: verified recipes, dead ends included."
+    "description": "Production-tested Claude skills for Houdini, Cinema 4D, Unreal Engine, After Effects and Premiere Pro: verified recipes, dead ends included.",
+    "reason": "mainly 3D and motion-design skills; the one Premiere skill covers inspection and relinking, not editing"
   },
   {
     "repo": "nepfaff/premiere-pro-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: premiere pro mcp",
     "stars": 6,
     "description": "MCP server for Adobe Premiere Pro — execute arbitrary JavaScript via the UXP API"
   },
   {
     "repo": "DicoRocha/JuniorRocha-MCP-for-Adobe-Creative-Cloud-Apps",
-    "status": "todo",
+    "status": "added",
     "source": "search: premiere pro mcp",
     "stars": 6,
     "description": "Local MCP server that lets Claude and ChatGPT operate Photoshop, Illustrator, InDesign, Lightroom Classic, After Effects and Premiere Pro on your own computer. 220 tools and 87 workflow skills, loaded"
   },
   {
     "repo": "UXxArunjay/adobe-studio-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: premiere pro mcp",
     "stars": 5,
     "description": "An open-source MCP server connecting AI clients to After Effects, Premiere Pro, Photoshop, and Illustrator, with cross-app workflows and media tools."
   },
   {
     "repo": "Brainferno/brainferno-mcp-bridge",
-    "status": "todo",
+    "status": "added",
     "source": "search: premiere pro mcp",
     "stars": 5,
     "description": "MCP server that lets an AI assistant drive Adobe Photoshop, After Effects, Premiere Pro, Illustrator, Audition and Media Encoder software. Independent project, not affiliated with Adobe."
   },
   {
     "repo": "rydersd/ill_tool",
-    "status": "todo",
+    "status": "added",
     "source": "search: premiere pro mcp",
     "stars": 4,
     "description": "MCP server for full Adobe Creative Cloud automation — control Photoshop, Illustrator, Premiere Pro, After Effects, InDesign & more from Claude"
   },
   {
     "repo": "IsaiahDupree/premiere-pro-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: premiere pro mcp",
     "stars": 4,
     "description": "Adobe Premiere Pro MCP — 300 tools across 30 modules for AI-driven video editing and UGC content pipeline"
   },
   {
     "repo": "helloprkr/mcp-adobe-cloud",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: premiere pro mcp",
     "stars": 4,
-    "description": "Adobe MCP is a Model Context Protocol (MCP) implementation for integrating with Adobe software applications, including Lightroom, Premiere Pro, After Effects, and Aero."
+    "description": "Adobe MCP is a Model Context Protocol (MCP) implementation for integrating with Adobe software applications, including Lightroom, Premiere Pro, After Effects, and Aero.",
+    "reason": "Premiere Pro support is described as theoretical; only Lightroom works"
   },
   {
     "repo": "jakob2912/claude-premiere-pro-skills",
-    "status": "todo",
+    "status": "added",
     "source": "search: premiere pro mcp",
     "stars": 3,
     "description": "Claude Code plugin: Claude edits Reels, TikToks and Shorts in Adobe Premiere Pro (MCP bridge, HyperFrames, −14 LUFS master), and a critic agent scores every cut until 8/10."
   },
   {
     "repo": "koptsev63/premiere-claude-bridge",
-    "status": "todo",
+    "status": "added",
     "source": "search: premiere pro mcp",
     "stars": 3,
     "description": "AI assistant editor for Premiere Pro and DaVinci Resolve. Open-source MCP server for Claude Code and Codex: logs footage, transcribes, builds rough cuts, makes subtitles, checks colour and loudness."
   },
   {
     "repo": "himanshuparmeshwar-wq/claude-sound",
-    "status": "todo",
+    "status": "added",
     "source": "search: premiere pro mcp",
     "stars": 3,
     "description": "Claude does the sound design inside Premiere Pro: finds the cues, plans SFX as markers, places them frame-accurately, checks the mix. MCP server + Premiere panel."
   },
   {
     "repo": "sergiopayares-creator/studio-bridge-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: premiere pro mcp",
     "stars": 3,
     "description": "Adobe After Effects & Premiere Pro MCP Server (CEP + UXP + FFmpeg/Whisper). Real-time WebSocket & HTTP broker, visual frame verification, and token-efficient toolkits for Claude, Cursor & AI agents."
   },
   {
     "repo": "Gulubba/Uniprae",
-    "status": "todo",
+    "status": "added",
     "source": "search: premiere pro mcp",
     "stars": 3,
     "description": "adobe-premiere-pro, after-effects, mcp, model-context-protocol, extendscript, groq-whisper, video-editing, motion-graphics, ai-automation"
   },
   {
     "repo": "dcc-mcp/adobepy",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: premiere pro mcp",
     "stars": 3,
-    "description": "Python SDK and Rust broker for Adobe desktop automation through UXP and CEP bridges, connecting AI agent tools and DCC-MCP adapters to Photoshop, Illustrator, InDesign, Premiere Pro, and After Effects"
+    "description": "Python SDK and Rust broker for Adobe desktop automation through UXP and CEP bridges, connecting AI agent tools and DCC-MCP adapters to Photoshop, Illustrator, InDesign, Premiere Pro, and After Effects",
+    "reason": "general Adobe automation SDK, not video editing; no agent tool for editing footage"
   },
   {
     "repo": "quadlzzz/premiere-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: premiere pro mcp",
     "stars": 2,
     "description": "An MCP server that lets Claude edit inside your open Premiere Pro project — reads the real timeline, cuts in place, verifies with rendered frames."
   },
   {
     "repo": "Immersive-Media-Technologies/premiere-mcp-imt",
-    "status": "todo",
+    "status": "added",
     "source": "search: premiere pro mcp",
     "stars": 2,
     "description": "Premiere-MCP-IMT + SKILLS — Premiere Pro for AI agents. Every Adobe UI language; vision: draws Object Masks on what it sees, places speed keyframes on the timeline by sight. A large skills library, bu"
   },
   {
     "repo": "zahediamrei/prmcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: premiere pro mcp",
     "stars": 2,
     "description": "Edit in Adobe Premiere Pro from Claude: an MCP server, a Premiere panel and a skill."
   },
   {
     "repo": "ZermatAbdenour/GameplayStudio",
-    "status": "todo",
+    "status": "added",
     "source": "search: premiere pro mcp",
     "stars": 2,
     "description": "Windows video editor for gameplay footage, with Premiere Pro export and a built-in MCP server"
   },
   {
     "repo": "ihsanalapsi/connect-ai-adobe-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: premiere pro mcp",
     "stars": 2,
     "description": "Connect Claude or any MCP agent to the real After Effects, Premiere Pro, Photoshop and Illustrator on your computer: safe batches, images back, Arabic done right. macOS and Windows."
   },
   {
     "repo": "Vvyiloff/AI-LetsPlay-Editor",
-    "status": "todo",
+    "status": "added",
     "source": "search: premiere pro mcp",
     "stars": 2,
     "description": "🎬 Умный авто-редактор летсплеев и игровых видео на базе ИИ: Faster Whisper, Ollama (Qwen 2.5), OpenRouter, MCP и экспорт в Adobe Premiere Pro."
   },
   {
     "repo": "premierecopilot/video-editing-skill",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: premiere pro mcp",
     "stars": 2,
-    "description": "Video editing skill for AI agents (Claude, Codex, Cursor, Gemini): edit in Premiere Pro and DaVinci Resolve like a senior editor, via the PremiereCopilot MCP server."
+    "description": "Video editing skill for AI agents (Claude, Codex, Cursor, Gemini): edit in Premiere Pro and DaVinci Resolve like a senior editor, via the PremiereCopilot MCP server.",
+    "reason": "core is a closed-source hosted MCP service and panel; repo holds only the skill"
   },
   {
     "repo": "gavostar/HT-Toolkit",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: premiere pro mcp",
     "stars": 2,
-    "description": "HT Toolkit: Claude AI editing and downloads for After Effects and Premiere Pro, plus the HT Captions Mac app for animated captions. Download for macOS."
+    "description": "HT Toolkit: Claude AI editing and downloads for After Effects and Premiere Pro, plus the HT Captions Mac app for animated captions. Download for macOS.",
+    "reason": "core is a closed-source binary; repo holds only a README, images and a macOS download"
   },
   {
     "repo": "okaybhargav/Premiere-Pro-MCP-for-Antigravity",
-    "status": "todo",
+    "status": "added",
     "source": "search: premiere pro mcp",
     "stars": 1,
     "description": "Model Context Protocol (MCP) server and Adobe CEP bridge for Adobe Premiere Pro in Google Antigravity"
   },
   {
     "repo": "dcc-mcp/dcc-mcp-premiere",
-    "status": "todo",
+    "status": "added",
     "source": "search: premiere pro mcp",
     "stars": 1,
     "description": "Adobe Premiere Pro MCP adapter for AI agents to manage projects and media, edit timelines and markers, save copies and export frames through typed UXP tools in the DCC-MCP ecosystem."
   },
   {
     "repo": "premierecopilot/premiere-pro-mcp",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: premiere pro mcp",
     "stars": 1,
-    "description": "Premiere Pro and DaVinci Resolve MCP server: let Claude, ChatGPT, Codex, Cursor or Gemini edit your timeline. 44 tools, OAuth, no API key."
+    "description": "Premiere Pro and DaVinci Resolve MCP server: let Claude, ChatGPT, Codex, Cursor or Gemini edit your timeline. 44 tools, OAuth, no API key.",
+    "reason": "core is closed source; repo holds only setup docs and a registry entry"
   },
   {
     "repo": "taiducdangtran/premiere-pro-mcp",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: premiere pro mcp",
     "stars": 1,
-    "description": "Personal backup fork of premiere-pro-mcp with local fixes, notebug, and roadmap (plan.md)."
+    "description": "Personal backup fork of premiere-pro-mcp with local fixes, notebug, and roadmap (plan.md).",
+    "reason": "copy of leancoderkavy/premiere-pro-mcp (self-described personal backup fork)"
   },
   {
     "repo": "jesusbismark09-prog/mcp-studio-premiere",
-    "status": "todo",
+    "status": "blocked",
     "source": "search: premiere pro mcp",
     "stars": 1,
-    "description": "Editor de video pro 100% celular - Premiere level com agente ChatGPT Free"
+    "description": "Editor de video pro 100% celular - Premiere level com agente ChatGPT Free",
+    "reason": "README missing (404); only a small Vite app skeleton, no instructions"
   },
   {
     "repo": "au-yong/premiere-pro-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: premiere pro mcp",
     "stars": 1,
     "description": ""
   },
   {
     "repo": "Rinellasky/premiere-pro-mcp",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: premiere pro mcp",
     "stars": 1,
-    "description": "Control Adobe Premiere Pro (Beta) with AI — 110 MCP tools: sequence editing, effects, Lumetri, keyframes, audio, transcripts, rendering. Unofficial; not affiliated with Adobe."
+    "description": "Control Adobe Premiere Pro (Beta) with AI — 110 MCP tools: sequence editing, effects, Lumetri, keyframes, audio, transcripts, rendering. Unofficial; not affiliated with Adobe.",
+    "reason": "core is a prebuilt release binary; repo has only a README and install scripts"
   },
   {
     "repo": "skrfilms/premiere-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: premiere pro mcp",
     "stars": 1,
     "description": "Premiere Pro MCP server with fail-closed verification: every mutating tool confirms its effect by readback, fingerprint, or a real composited Program-monitor frame — or returns verified:false. 643 too"
   },
   {
     "repo": "shotbyx-dev/premiere-mcp-server",
-    "status": "todo",
+    "status": "added",
     "source": "search: premiere pro mcp",
     "stars": 1,
     "description": "Windows-first MCP server: drive Adobe Premiere Pro + After Effects from an AI chat. Created by Shotbyx."
   },
   {
     "repo": "matt-j-penny/premiere-pro-bridge",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: premiere pro mcp",
     "stars": 1,
-    "description": "Let Claude edit your open Premiere Pro project. One-command setup for leancoderkavy/premiere-pro-mcp."
+    "description": "Let Claude edit your open Premiere Pro project. One-command setup for leancoderkavy/premiere-pro-mcp.",
+    "reason": "copy of leancoderkavy/premiere-pro-mcp (server code unchanged)"
   },
   {
     "repo": "Jashanxd/premiere-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: premiere pro mcp",
     "stars": 1,
     "description": "MCP server that lets Claude (or any AI assistant) edit in Adobe Premiere Pro: subtitles, jump cuts, presets, color, exports. 90 tools, runs locally on macOS & Windows."
   },
   {
     "repo": "kasseditor-oss/premiere-pro-mcp-plus",
-    "status": "todo",
+    "status": "added",
     "source": "search: premiere pro mcp",
     "stars": 1,
     "description": "Improved MCP server for Adobe Premiere Pro: batch timeline, effect presets, titles, frame previews, inline MCP App widget, one-command setup"
   },
   {
     "repo": "nguyenph88/Media-Editor-MCP",
-    "status": "todo",
+    "status": "added",
     "source": "search: premiere pro mcp",
     "stars": 1,
     "description": "Combine of Capcut, Premiere Pro, Media Analysis MCP "
   },
   {
     "repo": "tro2789/scout-premiere-mcp",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: premiere pro mcp",
     "stars": 1,
-    "description": "MCP server for Scout, the AI-agent editing extension for Adobe Premiere Pro: transcript search, markers, cuts, exports, 277 tools. Releases carry the Claude Desktop .mcpb."
+    "description": "MCP server for Scout, the AI-agent editing extension for Adobe Premiere Pro: transcript search, markers, cuts, exports, 277 tools. Releases carry the Claude Desktop .mcpb.",
+    "reason": "core is a closed-source commercial Premiere extension; repo only hosts the MCP bundle"
   },
   {
     "repo": "per-simmons/opus-premiere-editing",
-    "status": "todo",
+    "status": "added",
     "source": "search: premiere pro mcp",
     "stars": 1,
     "description": "Have Claude Code (Opus 5.5) do the rough cut of your videos inside Adobe Premiere Pro: editing skill + Premiere Pro bridge (MCP)"
   },
   {
     "repo": "MarvelCollin/adobe-premiere-cc-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: premiere pro mcp",
     "stars": 1,
     "description": "MCP server for driving Adobe Premiere Pro from an AI assistant, with tools that verify their own writes, measure colour and loudness, and judge whether an edit is ready to post"
   },
   {
     "repo": "samuelgursky/davinci-resolve-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: davinci resolve mcp",
     "stars": 4785,
     "description": "MCP server integration for DaVinci Resolve Studio"
   },
   {
     "repo": "barckley75/resolve-claude-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: davinci resolve mcp",
     "stars": 409,
     "description": "Connect DaVinci Resolve Studio to Claude AI through the Model Context Protocol (MCP)"
   },
   {
     "repo": "hiteshK03/davinci-resolve-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: davinci resolve mcp",
     "stars": 187,
     "description": "Control DaVinci Resolve from AI assistants (Cursor, Claude) via MCP. Full read + write bridge with 44 tools and local Whisper transcription."
   },
   {
     "repo": "flamexnreal/davinci-resolve-ai-bridge-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: davinci resolve mcp",
     "stars": 82,
     "description": "DaVinci Resolve (Free Version and Studio) MCP server for Claude, Cursor, Codex, and Antigravity. Full timeline editing, cuts, camera zoom, and color grading."
   },
   {
     "repo": "apvlv/davinci-resolve-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: davinci resolve mcp",
     "stars": 80,
     "description": "A Model Context Protocol (MCP) server for interacting with DaVinci Resolve and Fusion"
   },
   {
     "repo": "emircbngl/davinci-resolve-mcp-free",
-    "status": "todo",
+    "status": "added",
     "source": "search: davinci resolve mcp",
     "stars": 40,
     "description": "Claude MCP server that runs inside DaVinci Resolve Free — the no-cost edition that doesn't have the Studio Python scripting API. FCPXML export + Lua console snippets + macOS UI automation."
   },
   {
     "repo": "wassermanproductions/unofficial-davinci-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: davinci resolve mcp",
     "stars": 39,
     "description": "Let any AI agent run DaVinci Resolve — MCP server with live Studio control, free-edition FCPXML/LUT workflows, reference color matching, beat-aware music cuts, dialogue tightening, broadcast-loudness "
   },
   {
     "repo": "willturner-maker/resolve-ai-workflow",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: davinci resolve mcp",
     "stars": 38,
-    "description": "DaVinci Resolve Studio + local AI workstation: installer, start/stop launchers, three MCP servers, headless Blender title pipeline"
+    "description": "DaVinci Resolve Studio + local AI workstation: installer, start/stop launchers, three MCP servers, headless Blender title pipeline",
+    "reason": "setup scripts for a local LLM and third-party Resolve MCP servers; no editing tool of its own"
   },
   {
     "repo": "hoyt-harness/davinci-mcp-professional",
-    "status": "todo",
+    "status": "added",
     "source": "search: davinci resolve mcp",
     "stars": 27,
     "description": "Token-efficient MCP server for DaVinci Resolve Studio — kernel + domain architecture keeps context cost proportional to the work."
   },
   {
     "repo": "legionsound/open-fusion-mcp",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: davinci resolve mcp",
     "stars": 24,
-    "description": "MCP server and agent skills for motion design in DaVinci Resolve Fusion: 179 checked operations, a one-call scene builder and a render-and-look loop."
+    "description": "MCP server and agent skills for motion design in DaVinci Resolve Fusion: 179 checked operations, a one-call scene builder and a render-and-look loop.",
+    "reason": "generation only, no source footage (builds motion graphics from scratch in Fusion)"
   },
   {
     "repo": "Tooflex/davinci-resolve-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: davinci resolve mcp",
     "stars": 22,
     "description": ""
   },
   {
     "repo": "guycochran/resolve-mcp-server",
-    "status": "todo",
+    "status": "added",
     "source": "search: davinci resolve mcp",
     "stars": 18,
     "description": "DaVinci Resolve MCP Server — 53 tools for AI-powered remote video editing via Claude"
   },
   {
     "repo": "Simbastack-hq/resolve-edit-kit",
-    "status": "todo",
+    "status": "added",
     "source": "search: davinci resolve mcp",
     "stars": 17,
     "description": "Runbook and tools for letting an AI agent edit videos in DaVinci Resolve Studio 21.1+: paper edit, tightening, A/B picks, timeline patching, HTML motion graphics, music, captions, QA."
   },
   {
     "repo": "saadk408/davinci-resolve-lua-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: davinci resolve mcp",
     "stars": 16,
     "description": "Control the free edition of DaVinci Resolve 21.1 from Claude through a Lua script that runs inside Resolve."
   },
   {
     "repo": "mhadifilms/dvr",
-    "status": "todo",
+    "status": "added",
     "source": "search: davinci resolve mcp",
     "stars": 15,
     "description": "DaVinci Resolve CLI, Python library, and MCP server. Automate editing, color, and rendering with LLM-friendly tools for AI agents (Claude, Cursor), declarative specs, and structured JSON output. No mo"
   },
   {
     "repo": "allwavemedia/resolve-ai-toolkit",
-    "status": "todo",
+    "status": "added",
     "source": "search: davinci resolve mcp",
     "stars": 11,
     "description": "AI-powered MCP toolkit for DaVinci Resolve — 21 tools across Fusion/VFX, editing, audio, color grading, and organization"
   },
   {
     "repo": "Yasei-no-otoko/codex-skill-davinci-resolve-edit",
-    "status": "todo",
+    "status": "blocked",
     "source": "search: davinci resolve mcp",
     "stars": 9,
-    "description": "Codex skill for local video editing with DaVinci Resolve 21.1 MCP and UI workflows"
+    "description": "Codex skill for local video editing with DaVinci Resolve 21.1 MCP and UI workflows",
+    "reason": "No README (404). Only a Japanese SKILL.md, two reference files and two scripts, so rule 3 cannot be confirmed."
   },
   {
     "repo": "CiprianSpiridon/davinci-resolve-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: davinci resolve mcp",
     "stars": 8,
     "description": "Full-coverage MCP server for DaVinci Resolve: 334 tools for editing, media, color, Fusion, Fairlight, AI, rendering, and offline workflows."
   },
   {
     "repo": "2sem/davinci-resolve-lite-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: davinci resolve mcp",
     "stars": 8,
     "description": "MCP server to control DaVinci Resolve free (Lite) edition from Claude — runs as a Workspace>Scripts menu server, zero dependencies"
   },
   {
     "repo": "Iamkewl/Davinci-MCP",
-    "status": "todo",
+    "status": "added",
     "source": "search: davinci resolve mcp",
     "stars": 7,
     "description": "An OpenSource mcp for Da Vinci Resolve, to allow agents to automatically compile, edit, and direct clips"
   },
   {
     "repo": "znznzna/davinci-cli",
-    "status": "todo",
+    "status": "added",
     "source": "search: davinci resolve mcp",
     "stars": 6,
     "description": "DaVinci Resolve CLI & MCP server — agent-first design"
   },
   {
     "repo": "Mun1to/vidorq",
-    "status": "todo",
+    "status": "added",
     "source": "search: davinci resolve mcp",
     "stars": 6,
     "description": "Open-source AI video editor built on DaVinci Resolve Free. Describe the edit, train it with your taste, get professional results. | ES: Editor de vídeo con IA sobre DaVinci Resolve gratis: describe la"
   },
   {
     "repo": "CelaviiHQ/cutmaster-ai",
-    "status": "todo",
+    "status": "added",
     "source": "search: davinci resolve mcp",
     "stars": 5,
     "description": "Maximum-control MCP server for DaVinci Resolve Studio — 227 tools, AI-enhanced workflows, Claude Code skills, and domain agents."
   },
   {
     "repo": "DigitalWorkflowCompany/resolve-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: davinci resolve mcp",
     "stars": 5,
     "description": "MCP server providing full API coverage for DaVinci Resolve 21 — 88 tools and 20 resources for project management, timeline editing, media import, color grading, rendering, export, and composite workfl"
   },
   {
     "repo": "SpaceWasTaken/Davinci-Claude-MCP",
-    "status": "todo",
+    "status": "added",
     "source": "search: davinci resolve mcp",
     "stars": 5,
     "description": "Fork of the https://github.com/samuelgursky/davinci-resolve-mcp repo. But with additional features like smart cut, giving claude the ability to find scenes in a timelines and create cuts."
   },
   {
     "repo": "ahmedsalman74/vods-editor",
-    "status": "todo",
+    "status": "added",
     "source": "search: davinci resolve mcp",
     "stars": 5,
     "description": "Selectable stream-editing skills for Claude Code and Codex, with multi-platform VOD intake and DaVinci Resolve Free bridge or Studio native MCP setup."
   },
   {
     "repo": "EddieRivers/davinci-resolve-mcp-free",
-    "status": "todo",
+    "status": "added",
     "source": "search: davinci resolve mcp",
     "stars": 4,
     "description": "MCP server for DaVinci Resolve that works on the FREE edition (in-app bridge). Security-hardened fork with docs for AI assistants."
   },
   {
     "repo": "SergioCZ28/Resolve-fusion-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: davinci resolve mcp",
     "stars": 4,
     "description": "MCP server for DaVinci Resolve's Fusion page. Works on the free version -- no Studio required."
   },
   {
     "repo": "ET-sec/resolve-console-bridge",
-    "status": "todo",
+    "status": "added",
     "source": "search: davinci resolve mcp",
     "stars": 4,
     "description": "Your AI assistant can drive DaVinci Resolve on the free edition. A Lua bridge started from Resolve's Console that speaks the davinci-resolve-mcp protocol."
   },
   {
     "repo": "lastpack/claude-resolve-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: davinci resolve mcp",
     "stars": 4,
     "description": "Edit in DaVinci Resolve with Claude — even the free version. A Lua bridge + MCP server that lets Claude cut timelines, add Fusion motion effects, kinetic text (Remotion), mix audio, render and QC. Ins"
   },
   {
     "repo": "hiteshK03/video-production-skill",
-    "status": "todo",
+    "status": "added",
     "source": "search: davinci resolve mcp",
     "stars": 4,
     "description": "Cursor Agent Skill for video production — 241 MCP tools across DaVinci Resolve and Video Editor"
   },
   {
     "repo": "flowsai/davinci-resolve-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: davinci resolve mcp",
     "stars": 3,
     "description": ""
   },
   {
     "repo": "sandraschi/davinci-resolve-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: davinci resolve mcp",
     "stars": 3,
     "description": "DaVinci Resolve timeline/Fairlight automation via FastMCP — agent control of the NLE. For Cursor / Claude Desktop. Webapp."
   },
   {
     "repo": "Thefrizzy1/Davinci-resolve-mcp-bridge",
-    "status": "todo",
+    "status": "added",
     "source": "search: davinci resolve mcp",
     "stars": 3,
     "description": ""
   },
   {
     "repo": "Seiger/DaVinci-Resolve-Agent",
-    "status": "todo",
+    "status": "added",
     "source": "search: davinci resolve mcp",
     "stars": 3,
     "description": "AI video editing agent and MCP server for DaVinci Resolve Free on Windows. 157 tools with runtime capability checks, a local Lua bridge and guarded editing/render workflows."
   },
   {
     "repo": "justhung69/resolve-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: davinci resolve mcp",
     "stars": 3,
     "description": "MCP server that lets Claude control DaVinci Resolve 21.0.4 FREE on Windows: in-app socket bridge, verified writes, state diff, Color-page DRX grades with power windows"
   },
   {
     "repo": "nishanthsr7-eng/framewright",
-    "status": "todo",
+    "status": "added",
     "source": "search: davinci resolve mcp",
     "stars": 3,
     "description": "AI-assisted video editing framework built on MCP: 19 Python servers expose 45 tools for media analysis and preparation, enabling an AI agent to build frame-accurate DaVinci Resolve timelines."
   },
   {
     "repo": "rick8393/reference-color-match",
-    "status": "todo",
+    "status": "added",
     "source": "search: davinci resolve mcp",
     "stars": 3,
     "description": "参考图仿色 LUT 技能：参考图色彩匹配生成 .cube 3D LUT，默认通过 DaVinci Resolve MCP 直接套入当前镜头"
   },
   {
     "repo": "kingjamesch/davinci-resolve-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: davinci resolve mcp",
     "stars": 2,
     "description": "Let Claude Code drive the free edition of DaVinci Resolve 21.1 through a Lua bridge (MCP server, no dependencies)"
   },
   {
     "repo": "robgallardof/davinci-resolve-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: davinci resolve mcp",
     "stars": 2,
     "description": "🎬 Edit in DaVinci Resolve by talking to an AI producer: vertical/horizontal cuts, motion, captions, beat-synced music and QA. 65-tool MCP server."
   },
   {
     "repo": "joshp123/reframe360",
-    "status": "todo",
+    "status": "added",
     "source": "search: davinci resolve mcp",
     "stars": 2,
     "description": "MCP server and CLI for reframing raw Insta360 360° dual-fisheye video with 1000 Hz IMU horizon lock and DaVinci Resolve Fusion export"
   },
   {
     "repo": "MDizzleZA/davinci-resolve-mcp-free",
-    "status": "todo",
+    "status": "added",
     "source": "search: davinci resolve mcp",
     "stars": 2,
     "description": "The only MCP server for DaVinci Resolve that works on the Free version. 17 grouped tools, async jobs, local AI (transcribe, voice isolation, background removal). Fork of hiteshK03's."
   },
   {
     "repo": "Mandrilsquad1441/codex-davinci-resolve-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: davinci resolve mcp",
     "stars": 2,
     "description": "Secure, local-first Codex plugin and MCP control plane for DaVinci Resolve studio workflows"
   },
   {
     "repo": "Aedelon/davinci-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: davinci resolve mcp",
     "stars": 2,
     "description": "Typed, safe MCP server for DaVinci Resolve: every write verified by read-back, deletes confirmed, snapshots, audit log."
   },
   {
     "repo": "continuumpraxis-ux/davinci-bridge",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: davinci resolve mcp",
     "stars": 2,
-    "description": "Public DaVinci Resolve MCP bridge — connect cloud agents to DaVinci Resolve Studio via the native 21.1 API"
+    "description": "Public DaVinci Resolve MCP bridge — connect cloud agents to DaVinci Resolve Studio via the native 21.1 API",
+    "reason": "private bridge to the author's own host and tunnel, no usable setup, no license"
   },
   {
     "repo": "VideoFrameExpedition/video-frame-expedition-resolve",
-    "status": "todo",
+    "status": "added",
     "source": "search: davinci resolve mcp",
     "stars": 2,
     "description": "Video Frame Expedition for DaVinci Resolve (Windows and macOS): local video analysis for editors, with DaVinci Resolve and MCP integration"
   },
   {
     "repo": "ericabooth/multicam-resolve-skill",
-    "status": "todo",
+    "status": "added",
     "source": "search: davinci resolve mcp",
     "stars": 2,
     "description": "MCP/skill for LLM to autobuild Davinci Resolve MultiCam audio-synced timeline"
   },
   {
     "repo": "mrbuslov/capcut-ai-editor",
-    "status": "todo",
+    "status": "added",
     "source": "search: capcut mcp",
     "stars": 133,
     "description": "AI Capcut MCP server for automated \"talking head\" video processing. Removes pauses, detects duplicate takes, adds subtitles — and exports to CapCut project."
   },
   {
     "repo": "Atx-Guy/capcut-mcp-server",
-    "status": "todo",
+    "status": "added",
     "source": "search: capcut mcp",
     "stars": 119,
     "description": ""
   },
   {
     "repo": "chenzhaohua11/CapCutAPI-Complete",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: capcut mcp",
     "stars": 98,
-    "description": "完整的CapCutAPI视频编辑API项目，包含HTTP API和MCP协议支持，支持视频、音频、图像、文本、特效等多种媒体处理功能"
+    "description": "完整的CapCutAPI视频编辑API项目，包含HTTP API和MCP协议支持，支持视频、音频、图像、文本、特效等多种媒体处理功能",
+    "reason": "MCP server imports modules missing from the repo; README claims features the code does not contain"
   },
   {
     "repo": "nuzkyapp/nuzky",
-    "status": "todo",
+    "status": "added",
     "source": "search: capcut mcp",
     "stars": 35,
     "description": "Free, open source video editor for Reels, TikTok and Shorts. A CapCut alternative for Mac, Windows and Linux with local Whisper captions and AI agents over MCP."
   },
   {
     "repo": "JmsLdrn/capcut-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: capcut mcp",
     "stars": 32,
     "description": "MCP server that lets Claude read and edit CapCut desktop drafts — add/move/trim/split clips, text, audio; validate & save safely. Free & open source."
   },
   {
     "repo": "nodemode-dev/formcut",
-    "status": "todo",
+    "status": "added",
     "source": "search: capcut mcp",
     "stars": 19,
     "description": "FormCut - instead of CapCut: the video editor from the FormAI family of apps. Multi-track timeline, one renderer for preview & export, grades, effects & transitions, local captions & cutout; agents ed"
   },
   {
     "repo": "Hommy-master/capcut-mate-mcp",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: capcut mcp",
     "stars": 16,
-    "description": "剪映小助手-提供MCP插件"
+    "description": "剪映小助手-提供MCP插件",
+    "reason": "README describes a generic user-management API, no video editing or agent features"
   },
   {
     "repo": "MigueDuque/capcut-mcp-server-extended",
-    "status": "todo",
+    "status": "added",
     "source": "search: capcut mcp",
     "stars": 15,
     "description": "CapCut MCP server for Claude Code with extended tools, presets and parametrized workflows for automated video editing"
   },
   {
     "repo": "Mal-Suen/JianYing-AutoEdit-MCP",
-    "status": "todo",
+    "status": "added",
     "source": "search: capcut mcp",
     "stars": 14,
     "description": "剪映自动化剪辑 | JianYing draft automation via MCP"
   },
   {
     "repo": "MrFadiAi/kino-seedance-studio",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: capcut mcp",
     "stars": 13,
-    "description": "Open-source AI film studio: director agent + Seedance 2.5 (Atlas Cloud MCP / MuAPI) + CapCut-style timeline editor. Generate, QA, assemble, and export cinematic videos from your photos."
+    "description": "Open-source AI film studio: director agent + Seedance 2.5 (Atlas Cloud MCP / MuAPI) + CapCut-style timeline editor. Generate, QA, assemble, and export cinematic videos from your photos.",
+    "reason": "generation only, no source footage"
   },
   {
     "repo": "useapi/dreamina-api",
@@ -5727,570 +5745,585 @@
   },
   {
     "repo": "mane23-ai/claude-capcut-skill",
-    "status": "todo",
+    "status": "added",
     "source": "search: capcut mcp",
     "stars": 11,
     "description": "Claude Code skill for automating CapCut/JianYing projects via capcut-cli. Natural-language timecode edits, content-based scene search, talking-head auto-cut, long-to-shorts, subtitle styling."
   },
   {
     "repo": "burnshall-ui/capcut-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: capcut mcp",
     "stars": 6,
     "description": "Direct AI manipulation of CapCut project files via Model Context Protocol. A local tool for AI agents built with Elixir and OTP."
   },
   {
     "repo": "LogicCuteGuy/capcut-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: capcut mcp",
     "stars": 5,
     "description": "MCP server for CapCut PC: background control of the open CapCut window and project editing by file"
   },
   {
     "repo": "Altergom/capcut-claude-skill",
-    "status": "todo",
+    "status": "added",
     "source": "search: capcut mcp",
     "stars": 5,
     "description": "Claude Code skill for editing CapCut cloud drafts via CapCut's official MCP (unofficial adaptation of the Codex plugin)"
   },
   {
     "repo": "EastMG/dsh-jianying-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: capcut mcp",
     "stars": 5,
     "description": "JianYing Pro (剪映专业版) MCP bridge and agent skill for DeepSeek Harness"
   },
   {
     "repo": "BryceOB13/cutscene",
-    "status": "todo",
+    "status": "added",
     "source": "search: capcut mcp",
     "stars": 5,
     "description": "Video editing for Claude Code, Codex and other AI agents. An open-source, non-generative editor that runs as an MCP server and CLI: the agent writes an edit decision list, FFmpeg renders your real foo"
   },
   {
     "repo": "iamtatenda/Capcut-MCP",
-    "status": "todo",
+    "status": "added",
     "source": "search: capcut mcp",
     "stars": 4,
     "description": "Direct video edits inside CapCut using plain conversational language. Connects AI coding agents (Antigravity, Claude, Cursor) to CapCut AI Lab with automated timeline assembly, multi-track audio, and "
   },
   {
     "repo": "mynrd/capcut_mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: capcut mcp",
     "stars": 4,
     "description": "MCP server that lets an AI assistant edit CapCut desktop projects by rewriting their project files."
   },
   {
     "repo": "xuliang2024/nex-agent",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: capcut mcp",
     "stars": 4,
-    "description": "Open-source Electron desktop AI agent with multi-template system, 19 built-in skills (Seedream/Flux/Seedance/CapCut/FFmpeg etc.), MCP integration and i18n (zh/en/ja)"
+    "description": "Open-source Electron desktop AI agent with multi-template system, 19 built-in skills (Seedream/Flux/Seedance/CapCut/FFmpeg etc.), MCP integration and i18n (zh/en/ja)",
+    "reason": "mainly generation; editing existing footage is not a documented feature"
   },
   {
     "repo": "yabdulaziz2009-dev/capcut-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: capcut mcp",
     "stars": 3,
     "description": "MCP server that assembles CapCut International projects — inspect drafts, restyle every caption at once, import SRT, and render alpha-channel motion graphics with Remotion. Independent and unofficial."
   },
   {
     "repo": "simopa/capcut-mcp-kit",
-    "status": "todo",
+    "status": "added",
     "source": "search: capcut mcp",
     "stars": 3,
     "description": "Edit CapCut videos by talking to your AI. Cuts the pauses, writes the subtitles, ducks the music and adds 65 pro camera moves aimed at your face, then opens as a real CapCut project you can still twea"
   },
   {
     "repo": "drhema/mcp-cut",
-    "status": "todo",
+    "status": "added",
     "source": "search: capcut mcp",
     "stars": 3,
     "description": "MCP server for programmatic CapCut macOS drafts"
   },
   {
     "repo": "Msh4i/ccut",
-    "status": "todo",
+    "status": "added",
     "source": "search: capcut mcp",
     "stars": 3,
     "description": "Free, open-source desktop video editor with CapCut-style effects, filters and beat-synced editing. GPU-rendered (Rust + WebGPU), local AI, built on OpenCut."
   },
   {
     "repo": "bchenner/capcut-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: capcut mcp",
     "stars": 2,
     "description": "Model Context Protocol (MCP) server for CapCut Desktop: AI Background Removal, Audio Improver (-14 LUFS / Demucs), and Timeline Video Assembly"
   },
   {
     "repo": "batuhantncr16/capcut-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: capcut mcp",
     "stars": 2,
     "description": "Let Claude edit videos in CapCut: MCP server + skill that builds real CapCut projects (cuts, captions, effects, keyframes, audio)"
   },
   {
     "repo": "baizo7/capcut_MCP_server-",
-    "status": "todo",
+    "status": "added",
     "source": "search: capcut mcp",
     "stars": 2,
     "description": ""
   },
   {
     "repo": "Rajbagus/rabbitorial-capcut-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: capcut mcp",
     "stars": 2,
     "description": "Local MCP server for editing CapCut projects with an AI agent"
   },
   {
     "repo": "goransmoljanovic015-cell/capcut-mcp-server",
-    "status": "todo",
+    "status": "added",
     "source": "search: capcut mcp",
     "stars": 2,
     "description": "MCP server that lets Claude drive CapCut/Jianying video editing via the local VectCutAPI HTTP backend"
   },
   {
     "repo": "furkancavlak/claude-edit-yarisi",
-    "status": "todo",
+    "status": "added",
     "source": "search: capcut mcp",
     "stars": 2,
     "description": "Claude Opus 5.5 vs Fable 5.2 edit race: HyperFrames vs CapCut MCP. Agent-installable kit + fixed capcut-mcp fork. MIT + attribution."
   },
   {
     "repo": "dr-ashraf-s-MCP-LABS/video-editor-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: capcut mcp",
     "stars": 2,
     "description": "Conversational video-editing MCP server for Claude — ffmpeg, Whisper captions, beat-sync, style matching, optional DaVinci/CapCut integration"
   },
   {
     "repo": "bryankwandou/cutloupe",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: capcut mcp",
     "stars": 2,
-    "description": "MCP video editor your agent can see: live studio, real rendered frames, exports to Resolve, Premiere, CapCut and Remotion"
+    "description": "MCP video editor your agent can see: live studio, real rendered frames, exports to Resolve, Premiere, CapCut and Remotion",
+    "reason": "Repository not found on GitHub (404)."
   },
   {
     "repo": "DanikVR/dreamina-seedance-mcp",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: capcut mcp",
     "stars": 2,
-    "description": "MCP server for Dreamina (Seedance 2.5): batch video generation from Claude — 50 cinematic techniques, references, first/last frames, edits. Bridge for the SeedFlow Chrome extension."
+    "description": "MCP server for Dreamina (Seedance 2.5): batch video generation from Claude — 50 cinematic techniques, references, first/last frames, edits. Bridge for the SeedFlow Chrome extension.",
+    "reason": "generation only, no source footage"
   },
   {
     "repo": "FullFran/vertir",
-    "status": "todo",
+    "status": "added",
     "source": "search: capcut mcp",
     "stars": 2,
     "description": "AI-first vertical (9:16) video editor engine — the LLM plans a declarative Timeline IR; a deterministic FFmpeg renderer executes. Drivable from Claude Code via MCP."
   },
   {
     "repo": "alfredang/LahLahVideo",
-    "status": "todo",
+    "status": "added",
     "source": "search: capcut mcp",
     "stars": 2,
     "description": "LahLah Video: a simple CapCut-style video editor for Mac and Windows, from the makers of LahLah Voice. Open Claude's Higgsfield hand-off, edit by voice or let Claude drive it (MCP), export MP4 for Tik"
   },
   {
     "repo": "gAlexander77/openframe",
-    "status": "todo",
+    "status": "added",
     "source": "search: capcut mcp",
     "stars": 2,
     "description": "OpenFrame — an open, desktop-first video editor an AI agent can drive, built in a week by AI coding agents (Claude Code and Codex). CapCut's ease with Premiere and VEGAS depth, local AI tools, 156 MCP"
   },
   {
     "repo": "coreselfmastery/FUNCUT",
-    "status": "todo",
+    "status": "added",
     "source": "search: capcut mcp",
     "stars": 2,
     "description": "Free, open-source, local-first CapCut replacement for Linux (x86_64, aarch64), tuned for 4-6 GB laptops. 327 effects, local AI captions/voices/cutout, 33 motion presets, native CPU 3D, 114 MCP tools a"
   },
   {
     "repo": "oknehcvark/capcut-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: capcut mcp",
     "stars": 1,
     "description": "MCP server for CapCut desktop on macOS and Windows: build projects with video, audio fades, voice effects, animations, text, captions and tunable effects. Fork of VectCutAPI."
   },
   {
     "repo": "yuta-okkotsu-007/Capcut_mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: capcut mcp",
     "stars": 1,
     "description": "opencode capcut mcp"
   },
   {
     "repo": "elliotttate/SpliceKit",
-    "status": "todo",
+    "status": "added",
     "source": "search: final cut pro mcp",
     "stars": 243,
     "description": "Final Cut Pro, unlocked. A Command Palette, MCP server, and an open plugin framework to do almost anything."
   },
   {
     "repo": "DareDev256/fcp-mcp-server",
-    "status": "todo",
+    "status": "added",
     "source": "search: final cut pro mcp",
     "stars": 185,
     "description": "Final Cut Pro MCP server: connect Claude to Final Cut Pro to read, edit and generate real timelines (FCPXML). Cut detection, markers, roles, transcript editing, previews you can check. Frame.io commen"
   },
   {
     "repo": "elliotttate/finalcutpro-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: final cut pro mcp",
     "stars": 18,
     "description": "MCP server for controlling Final Cut Pro with 99 tools - editing, AI features, 360/VR, color grading, and more"
   },
   {
     "repo": "dreliq9/fcp-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: final cut pro mcp",
     "stars": 17,
     "description": "The most capable Final Cut Pro MCP server — 88 tools: FCPXML engine + live FCP control + media analysis + parametric puppets"
   },
   {
     "repo": "morshoto/framekit",
-    "status": "todo",
+    "status": "added",
     "source": "search: final cut pro mcp",
     "stars": 13,
     "description": "AI video editing with MCP agents and Final Cut Pro"
   },
   {
     "repo": "AFangTeam/chatcut-to-fcpxml",
-    "status": "todo",
+    "status": "added",
     "source": "search: final cut pro mcp",
     "stars": 11,
     "description": "Export a ChatCut timeline to Final Cut Pro with editable cuts, zoom keyframes and captions."
   },
   {
     "repo": "Poechant/final-cut-pro-cli",
-    "status": "todo",
+    "status": "added",
     "source": "search: final cut pro mcp",
     "stars": 6,
     "description": "Agent-friendly CLI for Apple Final Cut Pro: create Libraries, Events, Projects, import media, edit timeline clips, and expose FCP workflows to AI agents via MCP."
   },
   {
     "repo": "timastras9/apple-creator-mcp",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: final cut pro mcp",
     "stars": 4,
-    "description": "MCP server for Apple Creator Studio — Keynote, Pages, Numbers, Final Cut Pro, Logic Pro + video/audio/image tools (43 tools)"
+    "description": "MCP server for Apple Creator Studio — Keynote, Pages, Numbers, Final Cut Pro, Logic Pro + video/audio/image tools (43 tools)",
+    "reason": "mainly Keynote, Pages and Numbers control; Final Cut Pro tools only open and export, video tools are basic ffmpeg trim and convert"
   },
   {
     "repo": "teemukinos/creator-studio-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: final cut pro mcp",
     "stars": 2,
     "description": "Unofficial MCP server and agent skill that drive Apple Creator Studio apps (Final Cut Pro, Logic Pro, Pixelmator Pro, Keynote, Pages, Numbers, Compressor), headless Blender, Godot and the Rive CLI on "
   },
   {
     "repo": "JackLee992/invisible-cut-auto-editor",
-    "status": "todo",
+    "status": "added",
     "source": "search: final cut pro mcp",
     "stars": 1,
     "description": "Codex skill for Invisible Cut-informed Final Cut Pro auto-editing with SpliceKit MCP"
   },
   {
     "repo": "WUHAO19831214/fcp-teaching-editor-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: final cut pro mcp",
     "stars": 1,
     "description": "Review-first Chinese teaching video editing for Final Cut Pro: local ASR, auditable cuts, synchronized captions, and FCPXML handoff."
   },
   {
     "repo": "xhj-cloud/capcut-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: final cut pro mcp",
     "stars": 1,
     "description": "Local AI video editing as an MCP server: VLM highlight selection → JianYing Pro (CapCut Pro) / Final Cut Pro project files. No cloud, no render."
   },
   {
     "repo": "abdulfatiraziz/fcp-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: final cut pro mcp",
     "stars": 1,
     "description": "MCP server for Final Cut Pro on macOS: build, import and read FCPXML timelines, and drive the app from Claude or any MCP client"
   },
   {
     "repo": "curtdp/final-cut-pro-mcp",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: final cut pro mcp",
     "stars": 0,
-    "description": ""
+    "description": "",
+    "reason": "only launches Final Cut Pro, reads libraries, imports XML and creates title projects; no footage editing; README identical to rlaalsdn4564/final-cut-pro-mcp"
   },
   {
     "repo": "rlaalsdn4564/final-cut-pro-mcp",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: final cut pro mcp",
     "stars": 0,
-    "description": ""
+    "description": "",
+    "reason": "only launches Final Cut Pro, reads libraries, imports XML and creates title projects; no footage editing"
   },
   {
     "repo": "valentinahez9999/fcpxml-mcp-server",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: final cut pro mcp",
     "stars": 0,
-    "description": "🎬 The first AI-powered MCP server for Final Cut Pro XML. Control your edits with natural language."
+    "description": "🎬 The first AI-powered MCP server for Final Cut Pro XML. Control your edits with natural language.",
+    "reason": "copy of DareDev256/fcp-mcp-server"
   },
   {
     "repo": "mikagosz/SpliceKit-FCP11",
-    "status": "todo",
+    "status": "added",
     "source": "search: final cut pro mcp",
     "stars": 0,
     "description": "SpliceKit for Final Cut Pro 11 — mikagosz edition. MCP bridge that lets Claude edit Final Cut Pro 11.2 projects. Based on SpliceKit by Elliott Tate (MIT)."
   },
   {
     "repo": "nrh2855/fcpkit-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: final cut pro mcp",
     "stars": 0,
     "description": "Exact, safety-first FCPXML / Final Cut Pro toolkit + read-only MCP server: multicam-aware resolver, transition handle & jump-cut dissolve checks, effect checks, timeline diff, guarded import"
   },
   {
     "repo": "kks0488/fcp-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: final cut pro mcp",
     "stars": 0,
     "description": "MCP server that lets Claude analyze, edit, QC and generate Final Cut Pro (FCPXML) timelines — 30 tools incl. AppleScript & GUI automation"
   },
   {
     "repo": "DareDev256/frameio-to-final-cut-pro",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: final cut pro mcp",
     "stars": 0,
-    "description": "Frame.io to Final Cut Pro, free and no plugin: Frame.io comments and client notes become to-do markers on the right clips (Cut Review). Then compare two FCPXML exports: what changed, and which notes t"
+    "description": "Frame.io to Final Cut Pro, free and no plugin: Frame.io comments and client notes become to-do markers on the right clips (Cut Review). Then compare two FCPXML exports: what changed, and which notes t",
+    "reason": "writes review markers and compares exports only, does not edit footage"
   },
   {
     "repo": "alyssasworld/edit-twin-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: final cut pro mcp",
     "stars": 0,
     "description": "A local Final Cut Pro MCP to help you speed up your editing time, aimed for creators or video editing hobby-ists!"
   },
   {
     "repo": "msfbeast/cutsmith",
-    "status": "todo",
+    "status": "added",
     "source": "search: final cut pro mcp",
     "stars": 0,
     "description": "Workflow-level MCP server for Final Cut Pro: rough-cut assembly, silence removal, glitch fixing, ducking plans, captions, DTD-certified FCPXML — lets any LLM edit video."
   },
   {
     "repo": "AlessandroB1989/fcp-live",
-    "status": "todo",
+    "status": "added",
     "source": "search: final cut pro mcp",
     "stars": 0,
     "description": "Claude edits Final Cut Pro live, in your brand kit — SpliceKit MCP + brand-driven FCPXML titles"
   },
   {
     "repo": "rhinorescuejason-cpu/video-edl-nle-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: final cut pro mcp",
     "stars": 0,
     "description": "Zero-dependency local MCP Server & CLI converting GPT-6.3 Astra / AI video JSON EDLs into DaVinci Resolve, Premiere Pro & Final Cut Pro timelines (CMX 3600 .edl, FCPXML v1.10, YouTube chapters)."
   },
   {
     "repo": "terumitt-dev/scissaihands",
-    "status": "todo",
+    "status": "added",
     "source": "search: final cut pro mcp",
     "stars": 0,
     "description": "Final Cut Pro の編集を Claude や ChatGPT から MCP 経由で支援するローカルツール"
   },
   {
     "repo": "nrh2855/multicam-audio-sync",
-    "status": "todo",
+    "status": "added",
     "source": "search: final cut pro mcp",
     "stars": 0,
     "description": "macOS multicam audio sync with sample-accurate time maps, lossless frame-mapped FCPXML export, and a native stdio MCP server for Final Cut Pro"
   },
   {
     "repo": "hey-jian-wei/jianying-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: jianying mcp",
     "stars": 349,
     "description": "jiangying mcp"
   },
   {
     "repo": "Xanthus-Sanslab/jianying-ai-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: jianying mcp",
     "stars": 21,
     "description": ""
   },
   {
     "repo": "Capricornus-joe/jianying-local-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: jianying mcp",
     "stars": 17,
     "description": "AI 用剪映自动剪片。Mac 本地 MCP，支持镜头编排、关键帧动画、SRT 字幕和批量编辑，附川剧短片案例。AI video editing with Jianying."
   },
   {
     "repo": "jedliuai/jianying-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: jianying mcp",
     "stars": 7,
     "description": "Windows 剪映本地 MCP 与 CLI：读取现有草稿、使用缓存内置音效、保留可编辑轨道。"
   },
   {
     "repo": "ZhangYukwiver/JianYingAPI",
-    "status": "todo",
+    "status": "added",
     "source": "search: jianying mcp",
     "stars": 3,
     "description": "面向 Windows 剪映的非官方本地 HTTP/MCP 接口：时间线编辑、草稿生成与原位修复、素材商店界面桥接，不含视频导出。"
   },
   {
     "repo": "18700922076/jianying-ai-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: jianying mcp",
     "stars": 2,
     "description": "Jianying vlog MCP and the food-visit edit skill"
   },
   {
     "repo": "antianqi/jianying-plugin",
-    "status": "todo",
+    "status": "added",
     "source": "search: jianying mcp",
     "stars": 2,
     "description": "MiniMax Code 插件：不点剪映 GUI —— 逐像素复刻的调色数学出 10bit 成片，剪映本机管道改草稿。8 个 MCP 动词 + 6 个 skill。"
   },
   {
     "repo": "yufeiyufei888/jianying-MCP",
-    "status": "todo",
+    "status": "added",
     "source": "search: jianying mcp",
     "stars": 1,
     "description": "Community Windows Jianying native draft CLI and local MCP: full-original references, copy-only editing, BGM, SRT and safe relinking"
   },
   {
     "repo": "Ppppan9/jianying-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: jianying mcp",
     "stars": 1,
     "description": "Generate JianYing Pro (剪映) draft projects programmatically — zero-dependency MCP server + MiniMax Code Plugin. Reverse-engineered draft format, validated field-by-field against the upstream reference."
   },
   {
     "repo": "daaimengermengzhu/jianying-assets-handsfree",
-    "status": "todo",
+    "status": "added",
     "source": "search: jianying mcp",
     "stars": 1,
     "description": "剪映官方素材库 + 剪映配音（含会员音色），交给 AI 在后台调用，全程不接管电脑。MCP + skill for JianYing Pro on Windows."
   },
   {
     "repo": "SiLeDeAnSha/jianying-auto",
-    "status": "todo",
+    "status": "added",
     "source": "search: jianying mcp",
     "stars": 1,
     "description": "macOS 剪映专业版 AI 三层自动化剪辑工具集与 Agent Skill（pyJianYingDraft 离线草稿 + Flue 式零 Token 本地 UI 桥接 CLI + cua-driver MCP 兜底）"
   },
   {
     "repo": "newvision798/Codex-Integration-with-Creative-Industry-Software",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: jianying mcp",
     "stars": 0,
-    "description": "Windows-first local MCP stdio server and safety bridge for AI agents connecting to ComfyUI, Blender, AutoCAD/DXF, Photoshop, Illustrator, and CapCut/Jianying."
+    "description": "Windows-first local MCP stdio server and safety bridge for AI agents connecting to ComfyUI, Blender, AutoCAD/DXF, Photoshop, Illustrator, and CapCut/Jianying.",
+    "reason": "JianYing support is a draft-folder probe only; mostly other creative software"
   },
   {
     "repo": "Pinepure/Mcp_jianyingcut",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: jianying mcp",
     "stars": 0,
-    "description": "jianying auto cut"
+    "description": "jianying auto cut",
+    "reason": "README is empty"
   },
   {
     "repo": "wanghao198822/jianying-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: jianying mcp",
     "stars": 0,
     "description": "Unofficial zero-vision MCP server for Jianying Pro 11.8+ on Apple Silicon macOS（非官方零视觉剪映专业版 MCP 服务端）"
   },
   {
     "repo": "Kesaramb/hirean-ai-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: jianying mcp",
     "stars": 0,
     "description": "HireAn AI MCP: build editable CapCut and Jianying video projects with AI assistants."
   },
   {
     "repo": "sdjvhbuw/jianying-draft-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: jianying mcp",
     "stars": 0,
     "description": "MCP server for CapCut / JianYing Pro draft projects - 47 tools, stdio + HTTP/SSE"
   },
   {
     "repo": "iudd/mcp-video-extraction-plus",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: jianying mcp",
     "stars": 0,
-    "description": "MCP server for video/audio transcription with multi-ASR support (Whisper, JianYing, Bcut)"
+    "description": "MCP server for video/audio transcription with multi-ASR support (Whisper, JianYing, Bcut)",
+    "reason": "transcription only, no editing; fork of another project"
   },
   {
     "repo": "G-GGbond/jianying-edit-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: jianying mcp",
     "stars": 0,
     "description": "让 AI 生成可二次修改的剪映工程并出片。MCP server，支持豆包/Claude/Trae/Cursor。"
   },
   {
     "repo": "Angelo236/jianying-draft-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "search: jianying mcp",
     "stars": 0,
     "description": "Local MCP server for validated, editable Jianying drafts. Independent unofficial project; no business Skills or media."
   },
   {
     "repo": "yuchen0x1/AutoCut-AI",
-    "status": "todo",
+    "status": "added",
     "source": "search: jianying mcp",
     "stars": 0,
     "description": "Local-first AI video editing workstation with FFmpeg, MCP and Jianying adapter"
   },
   {
     "repo": "full-aigc-plugins/jianying-craft-plugin",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: jianying mcp",
     "stars": 0,
-    "description": "JianyingCraft editor plugin: MCP adapter, browser panel bridge and scenario skills"
+    "description": "JianyingCraft editor plugin: MCP adapter, browser panel bridge and scenario skills",
+    "reason": "unfinished; README says the editor panel and engine bridge are not working yet"
   },
   {
     "repo": "DeathKnight88/jianying-bridge",
-    "status": "todo",
+    "status": "added",
     "source": "search: jianying mcp",
     "stars": 0,
     "description": "Safe local MCP bridge that creates new editable JianYing Pro drafts from one compact edit manifest."
   },
   {
     "repo": "jaden20030518-lgtm/mindsync-content-automation",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: jianying mcp",
     "stars": 0,
-    "description": "Local MindSync CLI, MCP, FastAPI bridge, n8n canvas, Feishu extraction, and Jianying delivery automation"
+    "description": "Local MindSync CLI, MCP, FastAPI bridge, n8n canvas, Feishu extraction, and Jianying delivery automation",
+    "reason": "generation only, no source footage"
   },
   {
     "repo": "ppppotato0321/dsh-jianying-workbench",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: jianying mcp",
     "stars": 0,
-    "description": "剪映工作台：把剪映专业版接进 DeepSeek Harness 的右侧栏与官方 MCP 连接器"
+    "description": "剪映工作台：把剪映专业版接进 DeepSeek Harness 的右侧栏与官方 MCP 连接器",
+    "reason": "empty repository"
   },
   {
     "repo": "yufeiyufei888/vlogforge-ai-video-skill",
-    "status": "todo",
+    "status": "added",
     "source": "search: jianying mcp",
     "stars": 0,
     "description": "Carefully reviewed travel and food Vlog narratives: editable Jianying original-reference drafts via MCP or pinned versioned MP4 rendering"
   },
   {
     "repo": "xuboboo/dsh-opencut",
-    "status": "todo",
+    "status": "added",
     "source": "search: jianying mcp",
     "stars": 0,
     "description": "Natural-language Jianying Pro editing for DSH: ASR cleanup, packaging, drafts and MP4."
   },
   {
     "repo": "regrevia/Envoy",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: video timeline mcp",
     "stars": 298,
-    "description": "蒸馏一切链接。视频、图文、本地文件，丢给你的 AI 就行。Envoy 按时间戳对齐关键帧与转写，让视觉模型对着画面听懂讲解，不必逐帧消耗 token。 / Distill every link. Hand your AI a video, an article, or a local file. Envoy aligns keyframes and transcripts on one timel"
+    "description": "蒸馏一切链接。视频、图文、本地文件，丢给你的 AI 就行。Envoy 按时间戳对齐关键帧与转写，让视觉模型对着画面听懂讲解，不必逐帧消耗 token。 / Distill every link. Hand your AI a video, an article, or a local file. Envoy aligns keyframes and transcripts on one timel",
+    "reason": "not a video editing tool"
   },
   {
     "repo": "jeffreycayao/Drama-Studio",
@@ -6413,10 +6446,11 @@
   },
   {
     "repo": "Nadercr7/tapetum",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: video timeline mcp",
     "stars": 4,
-    "description": "Give any AI agent eyes. Paste a video link, get a timeline of what was said and shown. No cookies, no keys."
+    "description": "Give any AI agent eyes. Paste a video link, get a timeline of what was said and shown. No cookies, no keys.",
+    "reason": "not a video editing tool"
   },
   {
     "repo": "natay1304/minicut",
@@ -6434,17 +6468,19 @@
   },
   {
     "repo": "mAE7777/vidistill",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: video timeline mcp",
     "stars": 3,
-    "description": "CLI and MCP server that turns a video into files an AI can read: a transcript with speakers, slide and screen notes, screenshots (local files), code reconstructed from live coding with a change timeli"
+    "description": "CLI and MCP server that turns a video into files an AI can read: a transcript with speakers, slide and screen notes, screenshots (local files), code reconstructed from live coding with a change timeli",
+    "reason": "not a video editing tool"
   },
   {
     "repo": "gandzekas/llm-video-mcp",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: video timeline mcp",
     "stars": 2,
-    "description": "MCP server that lets any coding agent watch videos within a token budget — scene-aware ffmpeg frames, whisper transcription, shot timeline"
+    "description": "MCP server that lets any coding agent watch videos within a token budget — scene-aware ffmpeg frames, whisper transcription, shot timeline",
+    "reason": "not a video editing tool"
   },
   {
     "repo": "NoBanks/shotcut-mcp",
@@ -6462,10 +6498,11 @@
   },
   {
     "repo": "OmriGanor/goa-mcp",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: video timeline mcp",
     "stars": 2,
-    "description": "Connect your own AI agent to Goa — generate short-form reels (images, voice, video, timeline) over an authenticated remote MCP server."
+    "description": "Connect your own AI agent to Goa — generate short-form reels (images, voice, video, timeline) over an authenticated remote MCP server.",
+    "reason": "generation only, no source footage"
   },
   {
     "repo": "Theolin-Nadasen/cwm-editor",
@@ -6476,10 +6513,11 @@
   },
   {
     "repo": "digitalsamba/agent-video-toolkit",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: topic:video-editing topic:claude",
     "stars": 3035,
-    "description": "Make videos with your coding agent: script, AI voiceover, music, video clips and render, on open-source models that cost cents"
+    "description": "Make videos with your coding agent: script, AI voiceover, music, video clips and render, on open-source models that cost cents",
+    "reason": "generation only, no source footage"
   },
   {
     "repo": "nodetool-ai/nodetool",
@@ -6574,10 +6612,11 @@
   },
   {
     "repo": "krillinai/awesome-opus-animation",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: topic:video-editing topic:claude",
     "stars": 33,
-    "description": "A curated collection of AI-assisted animations, interactive scenes, and playable projects, with previews, prompts, and creator credits. Starting with Claude Opus 5.5."
+    "description": "A curated collection of AI-assisted animations, interactive scenes, and playable projects, with previews, prompts, and creator credits. Starting with Claude Opus 5.5.",
+    "reason": "not a video editing tool"
   },
   {
     "repo": "Rahuchpred/agentic-color-grading",
@@ -6602,10 +6641,11 @@
   },
   {
     "repo": "svenkatreddy/universal-video-skills",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: topic:video-editing topic:claude",
     "stars": 24,
-    "description": "Vendor-neutral AI video production skills for Muse, Claude, Grok, Gemini and other Agent Skills clients: prompt craft, cinematic direction, storyboarding, character consistency, dialogue and audio, as"
+    "description": "Vendor-neutral AI video production skills for Muse, Claude, Grok, Gemini and other Agent Skills clients: prompt craft, cinematic direction, storyboarding, character consistency, dialogue and audio, as",
+    "reason": "generation only, no source footage"
   },
   {
     "repo": "dha-aa/ae-motion",
@@ -6707,10 +6747,11 @@
   },
   {
     "repo": "shinyobjectz/raea",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: topic:video-editing topic:agent-skills",
     "stars": 6358,
-    "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows."
+    "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+    "reason": "generation only, no source footage"
   },
   {
     "repo": "HeyChengC/wallstreet-explainer",
@@ -6756,17 +6797,19 @@
   },
   {
     "repo": "FavioVazquez/showtime",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: topic:video-editing topic:agent-skills",
     "stars": 355,
-    "description": "A local video studio for your coding agent. Describe a video in one sentence: your agent directs, your machine renders. Claude Code, Codex, Cursor, Devin and more. No API keys, no uploads."
+    "description": "A local video studio for your coding agent. Describe a video in one sentence: your agent directs, your machine renders. Claude Code, Codex, Cursor, Devin and more. No API keys, no uploads.",
+    "reason": "generation only, no source footage"
   },
   {
     "repo": "AtlasCloudAI/awesome-seedance-2.5-prompts-skills",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: topic:video-editing topic:agent-skills",
     "stars": 290,
-    "description": "100+ curated Seedance 2.5 prompts with real video previews, plus an installable Agent Skill that optimizes prompts, creates storyboards, and generates videos via Seedance models."
+    "description": "100+ curated Seedance 2.5 prompts with real video previews, plus an installable Agent Skill that optimizes prompts, creates storyboards, and generates videos via Seedance models.",
+    "reason": "generation only, no source footage"
   },
   {
     "repo": "YeJe-cpu/easy-jianying",
@@ -6826,10 +6869,11 @@
   },
   {
     "repo": "apenasdouglas/ai-motion-library",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: topic:video-editing topic:agent-skills",
     "stars": 96,
-    "description": "Biblioteca de Motion apenasdouglas: 24 efeitos de animação com o nome em português e o termo pra pedir pra IA. Receitas pra canal dark, tema escuro e claro, skill pro Claude Code. Motion graphics prom"
+    "description": "Biblioteca de Motion apenasdouglas: 24 efeitos de animação com o nome em português e o termo pra pedir pra IA. Receitas pra canal dark, tema escuro e claro, skill pro Claude Code. Motion graphics prom",
+    "reason": "generation only, no source footage"
   },
   {
     "repo": "cclank/lanshu-infinite-stream-koubo",
@@ -6847,31 +6891,35 @@
   },
   {
     "repo": "tt-a1i/archify",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: topic:claude-skills video",
     "stars": 110533,
-    "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Curso"
+    "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Curso",
+    "reason": "not a video editing tool"
   },
   {
     "repo": "latent-spaces/brag",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: topic:claude-skills video",
     "stars": 24236,
-    "description": "You built it. Now brag. Turn the project you just created into a short, shareable launch video with one command."
+    "description": "You built it. Now brag. Turn the project you just created into a short, shareable launch video with one command.",
+    "reason": "generation only, no source footage"
   },
   {
     "repo": "alchaincyf/huashu-art-motion",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: topic:claude-skills video",
     "stars": 8723,
-    "description": "艺术动画skill：35种艺术风格、9种解说语法，用代码让画动起来。"
+    "description": "艺术动画skill：35种艺术风格、9种解说语法，用代码让画动起来。",
+    "reason": "generation only, no source footage"
   },
   {
     "repo": "scenario-labs/skills",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: topic:claude-skills video",
     "stars": 5100,
-    "description": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus e"
+    "description": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus e",
+    "reason": "generation only, no source footage"
   },
   {
     "repo": "zhuyansen/awesome-claude-video-skills",
@@ -6882,38 +6930,43 @@
   },
   {
     "repo": "alchaincyf/huashu-motion",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: topic:claude-skills video",
     "stars": 3695,
-    "description": "让你的agent一键直出商业级产品宣传片：会作曲，能指着画面改。Commercial-grade launch films by your coding agent — point at the frame to change it."
+    "description": "让你的agent一键直出商业级产品宣传片：会作曲，能指着画面改。Commercial-grade launch films by your coding agent — point at the frame to change it.",
+    "reason": "generation only, no source footage"
   },
   {
     "repo": "UnderleveledBuilder/awesome-short-drama-skills",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: topic:claude-skills video",
     "stars": 3475,
-    "description": "AI 短剧 · 漫剧 Skill（技能包）精选：剧本、改编、分镜、Seedance / 可灵 / MiniMax 视频提示词，千问、豆包、龙虾 OpenClaw、WorkBuddy、Claude Code、Codex 等智能体可用 | Curated agent skills for AI short drama, micro drama / microdrama, vertical drama "
+    "description": "AI 短剧 · 漫剧 Skill（技能包）精选：剧本、改编、分镜、Seedance / 可灵 / MiniMax 视频提示词，千问、豆包、龙虾 OpenClaw、WorkBuddy、Claude Code、Codex 等智能体可用 | Curated agent skills for AI short drama, micro drama / microdrama, vertical drama ",
+    "reason": "generation only, no source footage"
   },
   {
     "repo": "alexgreensh/anidoodle",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: topic:claude-skills video",
     "stars": 3176,
-    "description": "Art and animation, written as code. Illustrations, loops, interactive web art, launch-videos and scored films in dozens of styles, identical on every render."
+    "description": "Art and animation, written as code. Illustrations, loops, interactive web art, launch-videos and scored films in dozens of styles, identical on every render.",
+    "reason": "generation only, no source footage"
   },
   {
     "repo": "iart-ai/motion-skills",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: topic:claude-skills video",
     "stars": 3131,
-    "description": "56 open-source skills that teach your AI coding agent to make motion graphics, animation & video — kinetic typography, data-viz, explainers, TikTok/Reels, WebGL, Manim. 19 installable packs. By iart.a"
+    "description": "56 open-source skills that teach your AI coding agent to make motion graphics, animation & video — kinetic typography, data-viz, explainers, TikTok/Reels, WebGL, Manim. 19 installable packs. By iart.a",
+    "reason": "generation only, no source footage"
   },
   {
     "repo": "fengyiqicoder/awesome-fable-5.2",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: topic:claude-skills video",
     "stars": 2577,
-    "description": "Games, 3D worlds and web pages built with Claude Fable 5.2 that you can actually open — 309 live works (every link checked) + 179 video demos, each with a GIF preview and creator credit. Updated daily"
+    "description": "Games, 3D worlds and web pages built with Claude Fable 5.2 that you can actually open — 309 live works (every link checked) + 179 video demos, each with a GIF preview and creator credit. Updated daily",
+    "reason": "not a video editing tool"
   },
   {
     "repo": "eternityspring/reelbench-skills",
@@ -6924,45 +6977,51 @@
   },
   {
     "repo": "rohitg00/awesome-claude-design",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: topic:claude-skills video",
     "stars": 1284,
-    "description": "Claude Design DESIGN.md prompts by aesthetic family, remix recipes, skills, video teardowns, X signal, honest community takes."
+    "description": "Claude Design DESIGN.md prompts by aesthetic family, remix recipes, skills, video teardowns, X signal, honest community takes.",
+    "reason": "not a video editing tool"
   },
   {
     "repo": "doorlessai/explainer-video",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: topic:claude-skills video",
     "stars": 1030,
-    "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, An"
+    "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, An",
+    "reason": "generation only, no source footage"
   },
   {
     "repo": "charlie947/motion-graphics-skills",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: topic:claude-skills video",
     "stars": 1026,
-    "description": "13 Claude Code skills for launch-grade motion graphics. Every frame is code. No After Effects, no video generator."
+    "description": "13 Claude Code skills for launch-grade motion graphics. Every frame is code. No After Effects, no video generator.",
+    "reason": "generation only, no source footage"
   },
   {
     "repo": "masonmosen/muse-video-prompt-skill",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: topic:claude-skills video",
     "stars": 834,
-    "description": "Prompt engineering workflow skill for Muse built-in video generation (Muse Video): six-part prompt templates → generation → multi-segment stitching → frame verification. Muse 内置视频提示词实战：写提示词 → 生成 → 拼长片"
+    "description": "Prompt engineering workflow skill for Muse built-in video generation (Muse Video): six-part prompt templates → generation → multi-segment stitching → frame verification. Muse 内置视频提示词实战：写提示词 → 生成 → 拼长片",
+    "reason": "generation only, no source footage"
   },
   {
     "repo": "yanhua1010/self-media-content-workflow",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: topic:claude-skills video",
     "stars": 779,
-    "description": "Modular, tool-agnostic agent skills for social media content: briefs, trend research, platform-native copy for Xiaohongshu, WeChat, X and YouTube, short video, publishing, and analytics."
+    "description": "Modular, tool-agnostic agent skills for social media content: briefs, trend research, platform-native copy for Xiaohongshu, WeChat, X and YouTube, short video, publishing, and analytics.",
+    "reason": "not a video editing tool"
   },
   {
     "repo": "jnMetaCode/ai-shortfilm-prompts",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: topic:claude-skills video",
     "stars": 609,
-    "description": "Claude Code Skill that turns any idea into a cinematic, model-ready video prompt — Sora · Kling · Veo · Seedance. 21 genre templates, 5-stage structure, eval-tested. Distilled from the AI short Hollyw"
+    "description": "Claude Code Skill that turns any idea into a cinematic, model-ready video prompt — Sora · Kling · Veo · Seedance. 21 genre templates, 5-stage structure, eval-tested. Distilled from the AI short Hollyw",
+    "reason": "generation only, no source footage"
   },
   {
     "repo": "social-media-skills/skills",
@@ -6973,38 +7032,43 @@
   },
   {
     "repo": "TubeLabHQ/youtube-research-skills",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: topic:claude-skills video",
     "stars": 575,
-    "description": "AI agent skills for YouTube research. Outlier videos, niche finding & validation, competitor research, comment mining, title formulas, thumbnail concepts, script breakdowns, monetization gaps & sponso"
+    "description": "AI agent skills for YouTube research. Outlier videos, niche finding & validation, competitor research, comment mining, title formulas, thumbnail concepts, script breakdowns, monetization gaps & sponso",
+    "reason": "not a video editing tool"
   },
   {
     "repo": "cclank/lanshu-awesome-ai-video-kit",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: topic:claude-skills video",
     "stars": 482,
-    "description": "做企业 AI 视频项目逼出来的工具包 · 411 prompt · 15 模型 · 7 Claude Skill · 14 篇方法论"
+    "description": "做企业 AI 视频项目逼出来的工具包 · 411 prompt · 15 模型 · 7 Claude Skill · 14 篇方法论",
+    "reason": "generation only, no source footage"
   },
   {
     "repo": "mromidev/claude-blender-skills",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: topic:claude-skills video",
     "stars": 380,
-    "description": "Free Claude skills for realistic Blender animations: full workflows + the real scripts behind my YouTube videos"
+    "description": "Free Claude skills for realistic Blender animations: full workflows + the real scripts behind my YouTube videos",
+    "reason": "generation only, no source footage"
   },
   {
     "repo": "SupercmoHQ/superCMO-skills",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: topic:claude-skills video",
     "stars": 372,
-    "description": "Open-source skills that empower any AI agent (Claude, Cursor, Hermes, etc.) to generate end-to-end marketing campaigns - UGC videos, ad videos, product photography and more."
+    "description": "Open-source skills that empower any AI agent (Claude, Cursor, Hermes, etc.) to generate end-to-end marketing campaigns - UGC videos, ad videos, product photography and more.",
+    "reason": "generation only, no source footage"
   },
   {
     "repo": "frankxai/awesome-motion-design-agent-skills",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: topic:claude-skills video",
     "stars": 355,
-    "description": "Curated motion design agent skills: GSAP, Motion, Remotion, Lottie and Rive for web animation, programmatic video and motion QA. Installable in Claude Code, Codex, Copilot."
+    "description": "Curated motion design agent skills: GSAP, Motion, Remotion, Lottie and Rive for web animation, programmatic video and motion QA. Installable in Claude Code, Codex, Copilot.",
+    "reason": "not a video editing tool"
   },
   {
     "repo": "oil-oil/oil-cover",
@@ -7022,31 +7086,35 @@
   },
   {
     "repo": "iart-ai/explainer-video-skills",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: topic:claude-skills video",
     "stars": 246,
-    "description": "Explainer video skills for Claude Code: script, storyboard, and render narrated explainers, year-in-review recaps, and animated diagrams."
+    "description": "Explainer video skills for Claude Code: script, storyboard, and render narrated explainers, year-in-review recaps, and animated diagrams.",
+    "reason": "generation only, no source footage"
   },
   {
     "repo": "Cuongyd196/auto-compare-video",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: topic:claude-skills video",
     "stars": 235,
-    "description": "🎬 Tạo video \"so sánh kiến thức\" ngắn tự động — HyperFrames + AI voice, 1 template nhiều chủ đề."
+    "description": "🎬 Tạo video \"so sánh kiến thức\" ngắn tự động — HyperFrames + AI voice, 1 template nhiều chủ đề.",
+    "reason": "generation only, no source footage"
   },
   {
     "repo": "unclejobs-ai/motion-video-skill",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: topic:claude-skills video",
     "stars": 187,
-    "description": "Agent Skill for 15–90 s motion graphics, promo and character videos: reference analysis, seven stage gates, Remotion and HyperFrames engines."
+    "description": "Agent Skill for 15–90 s motion graphics, promo and character videos: reference analysis, seven stage gates, Remotion and HyperFrames engines.",
+    "reason": "generation only, no source footage"
   },
   {
     "repo": "sergebulaev/tiktok-skills",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: topic:claude-skills video",
     "stars": 177,
-    "description": "TikTok marketing skills for Claude Code and Codex: 3-second video hooks, captions, trend mapping, and a weekly plan. Draft, humanize, and publish via Publora. MIT. Content engineering by Creative Cont"
+    "description": "TikTok marketing skills for Claude Code and Codex: 3-second video hooks, captions, trend mapping, and a weekly plan. Draft, humanize, and publish via Publora. MIT. Content engineering by Creative Cont",
+    "reason": "not a video editing tool"
   },
   {
     "repo": "michaelrubloff/splat-walkthrough",
@@ -7057,45 +7125,51 @@
   },
   {
     "repo": "oil-oil/see-skill",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: topic:claude-skills video",
     "stars": 163,
-    "description": "Vision & image analysis skill for Claude Code & Codex. 帮不能看图的模型看懂图片和视频。"
+    "description": "Vision & image analysis skill for Claude Code & Codex. 帮不能看图的模型看懂图片和视频。",
+    "reason": "not a video editing tool"
   },
   {
     "repo": "JimmyLv/bibigpt-skill",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: topic:claude-skills video",
     "stars": 156,
-    "description": "Video summarizer MCP server + agent skills for Claude Code, Cursor, Codex & ChatGPT — summarize YouTube, Bilibili (B站) and podcasts (小宇宙) with timestamps"
+    "description": "Video summarizer MCP server + agent skills for Claude Code, Cursor, Codex & ChatGPT — summarize YouTube, Bilibili (B站) and podcasts (小宇宙) with timestamps",
+    "reason": "not a video editing tool"
   },
   {
     "repo": "nexu-io/open-design",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: topic:agent-skills video",
     "stars": 112290,
-    "description": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Sha"
+    "description": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Sha",
+    "reason": "not a video editing tool"
   },
   {
     "repo": "lemomo-ai/lemo-opuscar",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: topic:agent-skills video",
     "stars": 29838,
-    "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Le"
+    "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Le",
+    "reason": "generation only, no source footage"
   },
   {
     "repo": "Vincentwei1021/video-talkcraft",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: topic:agent-skills video",
     "stars": 2838,
-    "description": "Agent skill that turns Claude Code / Codex into a motion-design studio for voiceover-driven explainer videos — word-level voiceover sync, 109 motion recipe cards, an anti-slideshow camera system, Remo"
+    "description": "Agent skill that turns Claude Code / Codex into a motion-design studio for voiceover-driven explainer videos — word-level voiceover sync, 109 motion recipe cards, an anti-slideshow camera system, Remo",
+    "reason": "generation only, no source footage"
   },
   {
     "repo": "HUANGCHIHHUNGLeo/claude-real-video",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: topic:agent-skills video",
     "stars": 2438,
-    "description": "Let Claude (or any LLM) actually watch a video — scene-aware, deduplicated frames + transcript, from a URL or local file. Runs locally, MIT."
+    "description": "Let Claude (or any LLM) actually watch a video — scene-aware, deduplicated frames + transcript, from a URL or local file. Runs locally, MIT.",
+    "reason": "not a video editing tool"
   },
   {
     "repo": "Tejashmakwana/motionmaxxing",
@@ -7106,59 +7180,67 @@
   },
   {
     "repo": "yuezhiai/jonex",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: topic:agent-skills video",
     "stars": 2064,
-    "description": "All-in-One Multimodal Parsing Engine + Ontology-Powered, LLM Wiki-Driven AI-Ready Knowledge Engine"
+    "description": "All-in-One Multimodal Parsing Engine + Ontology-Powered, LLM Wiki-Driven AI-Ready Knowledge Engine",
+    "reason": "not a video editing tool"
   },
   {
     "repo": "Moh4696/cinematic-skill",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: topic:agent-skills video",
     "stars": 1916,
-    "description": "Agent skill for narrated cinematic films built entirely from code."
+    "description": "Agent skill for narrated cinematic films built entirely from code.",
+    "reason": "generation only, no source footage"
   },
   {
     "repo": "Agents365-ai/video-podcast-maker",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: topic:agent-skills video",
     "stars": 1750,
-    "description": "Agent skill that turns a topic into a narrated explainer video."
+    "description": "Agent skill that turns a topic into a narrated explainer video.",
+    "reason": "generation only, no source footage"
   },
   {
     "repo": "dacnay816y62-hub/cinema-dna-21x9x3",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: topic:agent-skills video",
     "stars": 1718,
-    "description": "梵想美学 CINEMA DNA｜电影感图像生成、分镜与视频生成前期 Skill：AI 导演、影视摄影、胶片滤镜质感与色彩设计。Cinematic image generation, video-generation planning, storyboards, AI director & film look. 中文提示词 + HTML 工作台；实际生成依赖可用图像/视频后端。"
+    "description": "梵想美学 CINEMA DNA｜电影感图像生成、分镜与视频生成前期 Skill：AI 导演、影视摄影、胶片滤镜质感与色彩设计。Cinematic image generation, video-generation planning, storyboards, AI director & film look. 中文提示词 + HTML 工作台；实际生成依赖可用图像/视频后端。",
+    "reason": "generation only, no source footage"
   },
   {
     "repo": "chubbyguan/chubbyskills",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: topic:agent-skills video",
     "stars": 1383,
-    "description": "把中文全渠道内容（抖音 / B站 / 小红书 / 公众号 / X / 播客）采集进个人知识库的 14 个 AI Skill：图文存图、视频转文字稿、字幕优先免 GPU、RSS/YouTube 订阅调度与每日情报简报，附带知识库 MCP server。｜ Ingest Chinese content into your personal knowledge base — image/video ro"
+    "description": "把中文全渠道内容（抖音 / B站 / 小红书 / 公众号 / X / 播客）采集进个人知识库的 14 个 AI Skill：图文存图、视频转文字稿、字幕优先免 GPU、RSS/YouTube 订阅调度与每日情报简报，附带知识库 MCP server。｜ Ingest Chinese content into your personal knowledge base — image/video ro",
+    "reason": "not a video editing tool"
   },
   {
     "repo": "komako-workshop/stringers",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: topic:agent-skills video",
     "stars": 1279,
-    "description": "The open-source indie mobile app stack for AI agents: 300+ iOS UI styles, 100 60fps SwiftUI/Expo motions, 166 paywalls, 1,000 ASO storefronts, 814 video ads, preflight CLI & 520k-app MCP."
+    "description": "The open-source indie mobile app stack for AI agents: 300+ iOS UI styles, 100 60fps SwiftUI/Expo motions, 166 paywalls, 1,000 ASO storefronts, 814 video ads, preflight CLI & 520k-app MCP.",
+    "reason": "not a video editing tool"
   },
   {
     "repo": "ZeroPointRepo/youtube-skills",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: topic:agent-skills video",
     "stars": 1276,
-    "description": "YouTube Transcript API skills for AI agents. Get transcripts, search videos, browse channels. Works with OpenClaw, Hermes Agent, and other agent runtimes."
+    "description": "YouTube Transcript API skills for AI agents. Get transcripts, search videos, browse channels. Works with OpenClaw, Hermes Agent, and other agent runtimes.",
+    "reason": "not a video editing tool"
   },
   {
     "repo": "Leonxlnx/cook",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: topic:agent-skills video",
     "stars": 1202,
-    "description": "Give your agent a target, a bar and time, then let it cook. An agent skill for visual builds that have to match reference images or videos."
+    "description": "Give your agent a target, a bar and time, then let it cook. An agent skill for visual builds that have to match reference images or videos.",
+    "reason": "not a video editing tool"
   },
   {
     "repo": "shang-zhu/violin",
@@ -7176,31 +7258,35 @@
   },
   {
     "repo": "op7418/guizang-product-video-skill",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: topic:agent-skills video",
     "stars": 1008,
-    "description": "归藏 product video skill：复用真实产品组件和设计语言，用代码制作软件更新宣传片。包含分镜文案、原创配乐、动作音效与视频渲染，支持 Claude Code 和 Codex。"
+    "description": "归藏 product video skill：复用真实产品组件和设计语言，用代码制作软件更新宣传片。包含分镜文案、原创配乐、动作音效与视频渲染，支持 Claude Code 和 Codex。",
+    "reason": "generation only, no source footage"
   },
   {
     "repo": "zenstory-ai/oh-story-dsh",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: topic:agent-skills video",
     "stars": 901,
-    "description": "DeepSeek Harness 故事创作插件：集成网文写作、短剧漫剧、小说改游戏与视频解说四个可视化工作台 ｜ DeepSeek Harness plugin for novels, short dramas, games & video recaps"
+    "description": "DeepSeek Harness 故事创作插件：集成网文写作、短剧漫剧、小说改游戏与视频解说四个可视化工作台 ｜ DeepSeek Harness plugin for novels, short dramas, games & video recaps",
+    "reason": "not a video editing tool"
   },
   {
     "repo": "petergyang/video-explainer",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: topic:agent-skills video",
     "stars": 857,
-    "description": "Turn any topic, doc, codebase, or URL into a crisp 1-minute explainer video in Motion, Illustrated, or 3D style"
+    "description": "Turn any topic, doc, codebase, or URL into a crisp 1-minute explainer video in Motion, Illustrated, or 3D style",
+    "reason": "generation only, no source footage"
   },
   {
     "repo": "JamesDimachkie/make-the-film",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: topic:agent-skills video",
     "stars": 853,
-    "description": "Agent skill for coding agents making short films and motion pieces with synced picture and sound from an open brief"
+    "description": "Agent skill for coding agents making short films and motion pieces with synced picture and sound from an open brief",
+    "reason": "generation only, no source footage"
   },
   {
     "repo": "staryone/motlab",
@@ -7211,10 +7297,11 @@
   },
   {
     "repo": "patch-gg/anymove",
-    "status": "todo",
+    "status": "rejected",
     "source": "search: topic:agent-skills video",
     "stars": 790,
-    "description": "Motion capture for any creature from one AI video: two cameras in one frame, a DINOv2 joint reader, the rig fitted in both views, a GLB out."
+    "description": "Motion capture for any creature from one AI video: two cameras in one frame, a DINOv2 joint reader, the rig fitted in both views, a GLB out.",
+    "reason": "not a video editing tool: builds 3D creature animation rigs from AI-generated video"
   },
   {
     "repo": "majedphotos/video-ad-editor",
@@ -7233,8 +7320,9 @@
   },
   {
     "repo": "feitangyuan/onetake",
-    "status": "todo",
-    "source": "Found while reviewing another candidate, 2026-12-15"
+    "status": "rejected",
+    "source": "Found while reviewing another candidate, 2026-12-15",
+    "reason": "generation only, no source footage"
   },
   {
     "repo": "aipauloshimas/kinetic-multicam",
@@ -7243,8 +7331,9 @@
   },
   {
     "repo": "robonuggets/hyperframes-helper",
-    "status": "todo",
-    "source": "Found while reviewing another candidate, 2026-12-15"
+    "status": "rejected",
+    "source": "Found while reviewing another candidate, 2026-12-15",
+    "reason": "generation only, no source footage"
   },
   {
     "repo": "riffkit/riffsheet",
@@ -7263,8 +7352,9 @@
   },
   {
     "repo": "brodyautomates/blender-edit-machine",
-    "status": "todo",
-    "source": "Found while reviewing another candidate, 2026-12-16"
+    "status": "rejected",
+    "source": "Found while reviewing another candidate, 2026-12-16",
+    "reason": "generation only, no source footage"
   },
   {
     "repo": "polysync/polysync",
@@ -7354,6 +7444,46 @@
   },
   {
     "repo": "Luissalet/ProsperosHoard",
+    "status": "todo",
+    "source": "Found while reviewing another candidate, 2026-12-16"
+  },
+  {
+    "repo": "lilrepaer-glitch/Vedit",
+    "status": "todo",
+    "source": "Found while reviewing another candidate, 2026-12-16"
+  },
+  {
+    "repo": "filmcademy/davinci-resolve-mcp",
+    "status": "todo",
+    "source": "Found while reviewing another candidate, 2026-12-16"
+  },
+  {
+    "repo": "kerwilgil/davinci-resolve-mcp",
+    "status": "todo",
+    "source": "Found while reviewing another candidate, 2026-12-16"
+  },
+  {
+    "repo": "chandler767/mcp-video-editor",
+    "status": "todo",
+    "source": "Found while reviewing another candidate, 2026-12-16"
+  },
+  {
+    "repo": "VideoFrameExpedition/video-frame-expedition-claude-plugin",
+    "status": "todo",
+    "source": "Found while reviewing another candidate, 2026-12-16"
+  },
+  {
+    "repo": "sun-guannan/VectCutAPI",
+    "status": "todo",
+    "source": "Found while reviewing another candidate, 2026-12-16"
+  },
+  {
+    "repo": "GuanYixuan/pyJianYingDraft",
+    "status": "todo",
+    "source": "Found while reviewing another candidate, 2026-12-16"
+  },
+  {
+    "repo": "maxazure/video-editing-skill",
     "status": "todo",
     "source": "Found while reviewing another candidate, 2026-12-16"
   }

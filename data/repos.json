@@ -8696,5 +8696,3416 @@
     "pushed": "2026-10-24",
     "license": "See repo",
     "checked": "2026-12-16"
+  },
+  {
+    "repo": "antipaster/Adobe-Premiere-Pro-MCP",
+    "category": "editor",
+    "what": "Lets an agent drive Adobe Premiere Pro through an MCP server with more than 170 tools for importing media, cutting and arranging clips, effects, captions and export.",
+    "input": "A Premiere Pro project with your footage",
+    "output": "Edits made in the open Premiere Pro project, plus exported video",
+    "needs": [
+      "node",
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Windows only. Needs Adobe Premiere Pro (paid Adobe plan) and a CEP panel that the install.bat script sets up by enabling unsigned extensions. The optional AI voiceover tools need an ElevenLabs API key.",
+    "stars": 56,
+    "pushed": "2026-10-29",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "stewberticus/adobe-mcp",
+    "category": "editor",
+    "what": "Lets an agent control Premiere Pro, Photoshop, Illustrator and InDesign through MCP servers, with Premiere tools for building sequences, adding clips, applying blur and black-and-white effects, and exporting frames.",
+    "input": "A Premiere Pro project with your footage",
+    "output": "Edits in the open Premiere Pro sequence and exported frames",
+    "needs": [
+      "python",
+      "node",
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Premiere support is small compared with Photoshop. Needs Adobe Premiere Pro 25.3 or newer, the UXP Developer Tool and a local proxy server. The README clone URL is a placeholder. Last pushed in July 2025.",
+    "stars": 15,
+    "pushed": "2025-07-08",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "jordanl61/premiere-pro-mcp-server",
+    "category": "editor",
+    "what": "Exposes Premiere Pro project, sequence and timeline details to an agent over MCP and can create sequences, trim clips by a number of frames and start exports.",
+    "input": "A Premiere Pro project with your footage",
+    "output": "Trimmed clips and new sequences in the open project, plus exports",
+    "needs": [
+      "node",
+      "desktop-app"
+    ],
+    "works_with": [
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Mostly read-only tools; trimming is the only editing tool listed. Needs Adobe Premiere Pro and a CEP panel with developer mode enabled. The README setup steps are generic and the project is not affiliated with Adobe. Last pushed in July 2025.",
+    "stars": 14,
+    "pushed": "2025-07-08",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "sylphiette269/premiere-mcp-editor-cn",
+    "category": "editor",
+    "what": "Turns a brief, a reference video or a prompt plus a folder of your clips into a rough-cut plan, then places the clips on the Premiere Pro timeline after you confirm it.",
+    "input": "A folder of local clips plus a Word brief, a reference video or a prompt",
+    "output": "A rough cut built on the Premiere Pro timeline for you to review",
+    "needs": [
+      "node",
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "README is in Chinese. Needs Adobe Premiere Pro and a CEP bridge panel installed with npm scripts; the README examples use Windows paths. Described as a rough-cut workflow, not a one-click finished video.",
+    "stars": 10,
+    "pushed": "2026-03-21",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "CaYatur/PremiereProMCP",
+    "category": "editor",
+    "what": "Lets an agent edit in Premiere Pro through an MCP server, with automatic edit playbooks, timeline cuts, audio work, vertical reframing, grading and export.",
+    "input": "A Premiere Pro project with your footage",
+    "output": "Edits in the open Premiere Pro project, plus exported video",
+    "needs": [
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code",
+      "cursor",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Windows is the main tested platform. Needs Adobe Premiere Pro 26.0 or newer and the free Adobe UXP Developer Tool to load the panel. Setup is a downloaded ZIP with a Setup.bat installer that bundles its own Node.js. Connects through a local config file, not Claude's remote connector dialog.",
+    "stars": 9,
+    "pushed": "2026-12-13",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "CodeBuffalo0225/claude-ai-mcp-bridge",
+    "category": "editor",
+    "what": "Lets Claude Code control Premiere Pro and After Effects through two MCP servers, covering cuts, trims, transitions, color grading, sound work and shorts creation.",
+    "input": "A Premiere Pro or After Effects project with your footage",
+    "output": "Edits in the open Adobe project",
+    "needs": [
+      "node",
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Needs Adobe Premiere Pro and After Effects 2024 or newer and CEP panels installed with debug mode enabled. Without the apps it runs in a simulation mode with mock responses. The README says MIT but the repo has no license file.",
+    "stars": 7,
+    "pushed": "2026-12-14",
+    "license": "See repo",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "nepfaff/premiere-pro-mcp",
+    "category": "editor",
+    "what": "Gives an agent one MCP tool that runs JavaScript written on the fly against the Premiere Pro UXP API, so it can edit sequences, import media and export.",
+    "input": "A Premiere Pro project with your footage",
+    "output": "Edits made through scripts in the open Premiere Pro project",
+    "needs": [
+      "node",
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Tested on macOS; the README says Windows is untested. Needs Premiere Pro 25.3 or newer and the free UXP Developer Tool, which must stay open and the plugin reloaded after each Premiere restart. The plugin runs any script the agent sends. The repo has no license file.",
+    "stars": 6,
+    "pushed": "2026-02-10",
+    "license": "See repo",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "DicoRocha/JuniorRocha-MCP-for-Adobe-Creative-Cloud-Apps",
+    "category": "editor",
+    "what": "Lets Claude or ChatGPT operate Premiere Pro, After Effects, Photoshop, Illustrator, InDesign and Lightroom Classic through one local MCP server, with skills for the Premiere timeline work.",
+    "input": "An Adobe project with your footage",
+    "output": "Edits in the open Adobe project",
+    "needs": [
+      "node",
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "mcp"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "Marked as a preview. Windows is the main tested platform; macOS was validated once on Apple Silicon. Needs the Adobe apps you want to drive. Install is a downloaded zip with plug-ins to double-click; Node.js 20 or newer is needed for the ChatGPT route and for building from source. Most tools are for non-video apps.",
+    "stars": 6,
+    "pushed": "2026-12-11",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "UXxArunjay/adobe-studio-mcp",
+    "category": "editor",
+    "what": "Lets an agent control Premiere Pro, After Effects, Audition, Photoshop and Illustrator through one MCP server, with Premiere tools for razor cuts, trims, speed, captions, auto-reframe and scene detection.",
+    "input": "An Adobe project with your footage",
+    "output": "Edits in the open Adobe project, plus exports through Media Encoder",
+    "needs": [
+      "node",
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Windows first, macOS supported. Needs the Adobe apps, Node.js 18 or newer and Git; the installer enables unsigned CEP extensions and changes an After Effects scripting setting. Includes a tool that downloads media with yt-dlp, and an optional free Pixabay key. Bundles several other MCP projects as submodules.",
+    "stars": 5,
+    "pushed": "2026-11-23",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "Brainferno/brainferno-mcp-bridge",
+    "category": "editor",
+    "what": "Lets an agent drive Premiere Pro, After Effects, Photoshop, Audition and other Adobe apps to build sequences, trim and move clips, add transitions and effects, level audio and export.",
+    "input": "Footage and projects open in your Adobe apps",
+    "output": "Edits in the open Adobe project, plus exports and frame previews",
+    "needs": [
+      "desktop-app",
+      "node"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Runs on Windows 10/11 or macOS 14+ only. Needs the Adobe apps you want to control and a small panel opened inside each one; Photoshop and Premiere panels load through Adobe's UXP Developer Tool. FFmpeg is optional and only used for the audio tools. Most of its 135 tools cover graphics apps rather than video.",
+    "stars": 5,
+    "pushed": "2026-12-16",
+    "license": "Apache-2.0",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "Gulubba/Uniprae",
+    "category": "editor",
+    "what": "Connects an agent to Premiere Pro and After Effects so it can inspect the timeline, cut and ripple-delete silence, place media, change clip speed and add subtitles from a Whisper transcript.",
+    "input": "A Premiere Pro or After Effects project with your footage",
+    "output": "Edits and subtitle tracks in the open project",
+    "needs": [
+      "desktop-app",
+      "node",
+      "python",
+      "free-api-key"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "cursor",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "The installer is a Windows batch file that edits the registry; the README gives no macOS steps. Transcription uses a Groq API key from a free account. Python is needed for the local silence-removal scripts. No license file is in the repo, although the README says MIT. MCP config is edited by hand.",
+    "stars": 3,
+    "pushed": "2026-09-27",
+    "license": "See repo",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "IsaiahDupree/premiere-pro-mcp",
+    "category": "editor",
+    "what": "Gives an agent about 270 tools to control Premiere Pro, covering imports, timeline edits, trims, transitions, effects, keyframes, markers and exports.",
+    "input": "A Premiere Pro project with your footage",
+    "output": "Edits in the open Premiere project, exported by Premiere",
+    "needs": [
+      "desktop-app",
+      "node"
+    ],
+    "works_with": [
+      "mcp",
+      "cursor"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Needs a small panel (MCP Bridge) running inside Premiere and a temp folder path that matches the MCP client config. The MCP client config is edited by hand. Works on macOS and Windows.",
+    "stars": 4,
+    "pushed": "2026-11-27",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "himanshuparmeshwar-wq/claude-sound",
+    "category": "audio-color",
+    "what": "Reads a Premiere Pro timeline, plans sound effects as markers for you to approve, then places your own SFX on empty audio tracks and checks the mix against the voice.",
+    "input": "A finished Premiere Pro timeline and a folder of your own sound effects",
+    "output": "SFX clips placed on the audio tracks you name, with a mix check",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "desktop-app",
+      "mac"
+    ],
+    "works_with": [
+      "claude-code",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "macOS only; the README says Windows is not supported yet. Needs a paid Claude plan for Claude Code. No sound effects are included. Install uses Homebrew and about four pasted commands. Transcript lookups need Whisper, installed separately.",
+    "stars": 3,
+    "pushed": "2026-12-06",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "jakob2912/claude-premiere-pro-skills",
+    "category": "engine",
+    "what": "Edits raw talking-head or phone footage into vertical reels by cutting on word boundaries, adding zooms, captions and sound, writing a new Premiere sequence, then scoring the result with a critic agent.",
+    "input": "Raw phone footage or screen recordings, plus a script or voice memo",
+    "output": "A 1080x1920 master at -14 LUFS and a new Premiere Pro sequence",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "node",
+      "desktop-app",
+      "mac"
+    ],
+    "works_with": [
+      "claude-code",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "README lists macOS on Apple Silicon because transcription uses mlx-whisper; the first run downloads a Whisper model of about 1.6 GB. Needs Premiere Pro plus a separate Premiere MCP bridge and the HyperFrames skills. Faceless reels built from a voice memo and script are also supported. No sound effects, music or fonts are included. A 40 second reel is estimated at 1 to 2 hours.",
+    "stars": 3,
+    "pushed": "2026-10-29",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "koptsev63/premiere-claude-bridge",
+    "category": "editor",
+    "what": "Lets an agent log footage, transcribe speech, remove pauses, lay out rough cuts, add subtitles, match color and check loudness inside Premiere Pro or DaVinci Resolve Studio.",
+    "input": "A folder of footage and a Premiere Pro or DaVinci Resolve Studio project",
+    "output": "Rough cuts, markers, SRT or burned-in subtitles and checked exports",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "node",
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "mcp"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "The project is marked beta. The Resolve path needs the paid Resolve Studio and is tested on macOS; Windows install steps are unconfirmed. Transcription uses openai-whisper installed with pip. A panel option that shares an anonymized outline of your edits is on by default and can be turned off. The README is partly in Russian.",
+    "stars": 3,
+    "pushed": "2026-12-12",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "rydersd/ill_tool",
+    "category": "editor",
+    "what": "Gives an agent tools to control Adobe apps, including Premiere Pro, where it can create projects and sequences, import media, add clips to the timeline, apply effects and export.",
+    "input": "Media files and Adobe app projects on your computer",
+    "output": "Premiere Pro projects and sequences, exports through Media Encoder",
+    "needs": [
+      "python",
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Windows 10/11 only because it uses COM automation. Premiere has 6 of its 45 tools, and the rest cover Photoshop, Illustrator, After Effects and other Adobe apps. Needs a licensed Adobe app installed.",
+    "stars": 4,
+    "pushed": "2026-03-29",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "sergiopayares-creator/studio-bridge-mcp",
+    "category": "editor",
+    "what": "Connects an agent to Premiere Pro and After Effects for razor cuts, inserts, transitions, effects and markers, and adds local FFmpeg tools for silence detection, lossless trims and Whisper transcripts.",
+    "input": "A Premiere Pro or After Effects project, or video files on disk",
+    "output": "Edits in the open project, cut lists, SRT files and preview frames",
+    "needs": [
+      "ffmpeg",
+      "node",
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code",
+      "cursor",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Needs a panel installed in each Adobe app and MCP config edited by hand, including a folder allowlist for writes. The Premiere UXP panel loads through Adobe's UXP Developer Tool. Local Whisper is optional and set up separately.",
+    "stars": 3,
+    "pushed": "2026-12-09",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "Immersive-Media-Technologies/premiere-mcp-imt",
+    "category": "editor",
+    "what": "Lets an agent work inside a running Premiere Pro project to read the timeline, cut, trim, move and ripple clips, add effects, transitions, keyframes, markers and captions, reframe, check frames and export, with a skill that explains how to use Premiere's own AI tools.",
+    "input": "An open Premiere Pro project with your footage",
+    "output": "Edits made in the open Premiere project, plus exports",
+    "needs": [
+      "desktop-app",
+      "node"
+    ],
+    "works_with": [
+      "mcp",
+      "cursor"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "Needs Premiere Pro 2024 to 2026 running on macOS or Windows, and a small connector extension installed inside Premiere (the agent installs it after asking; Premiere must then be restarted). Node.js 20.19+ is not needed with the Claude Desktop extension. Reading the frame and drawing Object Masks work on macOS; on Windows you click the subject. Premiere's generative tools spend Adobe credits. The README warns that scripted undo covers only some edits, so work on a copy.",
+    "stars": 2,
+    "pushed": "2026-11-06",
+    "license": "Apache-2.0",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "Vvyiloff/AI-LetsPlay-Editor",
+    "category": "cut",
+    "what": "Transcribes recorded gameplay with separate speaker audio tracks, picks highlight moments with a local or cloud model or an outside agent over MCP, and exports a multi-track timeline to Premiere Pro.",
+    "input": "Gameplay or let's play recordings with multiple audio tracks",
+    "output": "An edit on an in-app timeline, exported as a Premiere Pro XML sequence",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "node",
+      "desktop-app"
+    ],
+    "works_with": [
+      "mcp",
+      "codex",
+      "claude-code"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "README is in Russian. Windows 10 or 11 only. Setup needs Python 3.11+, Node.js, Rust (to build the Tauri app) and Git; an NVIDIA GPU is recommended but speech recognition falls back to CPU. Local mode downloads Ollama models (a Qwen 2.5 7B model and a vision model); OpenRouter mode needs an API key. The README says the project is in active development and advises backing up source files.",
+    "stars": 2,
+    "pushed": "2026-08-23",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "ZermatAbdenour/GameplayStudio",
+    "category": "engine",
+    "what": "Runs a multi-track video editor as an MCP server with about 110 editing tools, so an agent can cut gameplay footage, including from a game-generated label track that marks highlights, then color grade and render.",
+    "input": "Gameplay recordings, ideally with a labels.json sidecar from the Labeled Recorder Unity package",
+    "output": "Edited timeline in the Gameplay Studio project, rendered with FFmpeg",
+    "needs": [
+      "node",
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code",
+      "cursor",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "The prebuilt app is a Windows installer; building from source needs Node 20+ and Git, with FFmpeg fetched as npm dependencies. Agent setup means editing an MCP config with a path to the built server. Footage without a label sidecar falls back to pixel-based highlight tools, which the README says guess. The README says it is a renamed derivative of Vedit Studio and states MIT, but GitHub does not detect the license, so check the LICENSE file. An in-app AI copilot needs your own API key and endpoint.",
+    "stars": 2,
+    "pushed": "2026-11-02",
+    "license": "See repo",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "dcc-mcp/dcc-mcp-premiere",
+    "category": "editor",
+    "what": "Lets an agent drive Premiere Pro through a fixed set of typed tools to import media, build sequences, insert or overwrite clips, add markers, save project copies, export frames and queue Media Encoder exports.",
+    "input": "An open Premiere Pro project and media files in allowed folders",
+    "output": "Sequences, markers, saved project copies and exported frames in the open project",
+    "needs": [
+      "desktop-app",
+      "python"
+    ],
+    "works_with": [
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Needs Premiere Pro 25.6 or later, a UXP bridge plugin loaded in developer mode, a shared token set in the environment, and the separate DCC Buddy CLI and gateway. The tool list covers assembling and inspecting sequences; it does not list trim, razor or effect tools. The README says its automated tests use fakes, not a live Premiere host. Paths are limited to allowlisted folders.",
+    "stars": 1,
+    "pushed": "2026-12-17",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "ihsanalapsi/connect-ai-adobe-mcp",
+    "category": "editor",
+    "what": "Connects an agent to the open After Effects, Premiere Pro, Photoshop and Illustrator apps so it can edit Premiere sequences by inserting, trimming and moving clips, adding effects, transitions and markers, and exporting, with changes grouped into batches that roll back if a step fails.",
+    "input": "An open Adobe project on your computer",
+    "output": "Edits made in the open Adobe project, plus exports",
+    "needs": [
+      "desktop-app",
+      "node"
+    ],
+    "works_with": [
+      "claude-code",
+      "mcp"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "Needs a licensed Adobe app (2024 or later) on macOS or Windows and Node.js 20+ (the Claude Desktop extension brings its own). The setup step installs an extension inside the Adobe apps and allows unsigned extensions; restart the apps afterward. Much of the README covers building layers and graphics from scratch in After Effects, Photoshop and Illustrator, which is generation rather than footage editing. A Read-only switch is available.",
+    "stars": 2,
+    "pushed": "2026-12-15",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "okaybhargav/Premiere-Pro-MCP-for-Antigravity",
+    "category": "editor",
+    "what": "Lets an agent control Premiere Pro through an MCP server and a panel extension, with 41 tools to inspect projects, import media, place, split and trim clips, animate motion and opacity, and start exports.",
+    "input": "An open Premiere Pro project with your footage",
+    "output": "Edits made in the open Premiere project, plus exports",
+    "needs": [
+      "desktop-app",
+      "node"
+    ],
+    "works_with": [
+      "mcp",
+      "cursor"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Windows 10 or 11 only. Needs Premiere Pro CC 2019 or later and Node.js 18+. Setup means cloning the repo, installing dependencies, turning on Adobe's CEP developer mode (PlayerDebugMode) and installing the panel with a PowerShell script. The README says it saves a timestamped project backup before destructive edits.",
+    "stars": 1,
+    "pushed": "2026-10-18",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "quadlzzz/premiere-mcp",
+    "category": "editor",
+    "what": "Lets an agent edit inside an open Premiere Pro project by reading the timeline, cutting in place, removing filler words and pauses from Premiere's transcript, assembling a cutlist and checking results with rendered frames.",
+    "input": "An open Premiere Pro project with transcribed footage",
+    "output": "Edits made in the open Premiere project",
+    "needs": [
+      "desktop-app",
+      "node",
+      "ffmpeg"
+    ],
+    "works_with": [
+      "claude-code",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Needs Premiere Pro 26.3 or later, Node.js 20+, FFmpeg and Adobe's UXP Developer Tool to load the panel by hand, plus a local proxy you start yourself. The README calls it a working prototype and lists unverified cases (ripple cleanup under B-roll, audio verification). It warns that some Premiere API calls can corrupt a project, so snapshots are made before edits.",
+    "stars": 2,
+    "pushed": "2026-09-04",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "zahediamrei/prmcp",
+    "category": "editor",
+    "what": "Gives an agent 162 tools to edit a running Premiere Pro timeline, covering cuts, trims, speed changes, effects, keyframes, transitions, titles, captions, audio levels, rendered frame previews and exports, with a skill that sets the order of work.",
+    "input": "An open Premiere Pro project with your footage",
+    "output": "Edits made in the open Premiere project, plus exports",
+    "needs": [
+      "desktop-app",
+      "node"
+    ],
+    "works_with": [
+      "claude-code",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Needs Premiere Pro 2023 or later, Adobe Media Encoder, and Node.js 18+, on macOS or Windows (tested on macOS Apple Silicon). The installer builds the server, downloads Adobe's ZXPSignCmd to self-sign the panel and registers the server with Claude. Risky edits are saved as checkpoints, and edits can be tried first as a dry run. Started from antipaster/Adobe-Premiere-Pro-MCP.",
+    "stars": 2,
+    "pushed": "2026-10-27",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "Jashanxd/premiere-mcp",
+    "category": "editor",
+    "what": "Lets an agent cut, trim, jump-cut, add editable subtitles from a local Whisper transcript, apply presets and Lumetri looks, and export inside an open Adobe Premiere Pro project.",
+    "input": "An open Premiere Pro project with your footage",
+    "output": "Edits in the Premiere timeline, plus exported sequences, SRT files and frames",
+    "needs": [
+      "desktop-app",
+      "node",
+      "ffmpeg",
+      "python"
+    ],
+    "works_with": [
+      "claude-code",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Needs Adobe Premiere Pro (a paid Adobe subscription). Setup clones the repo, runs npm run setup, turns on Adobe CEP debug mode for an unsigned panel and adds the server to your MCP client by hand. Whisper is optional and needs a model file you download. Tested on macOS; Windows support is described as beta and untested on a real PC. The screen-capture UI tools are macOS only.",
+    "stars": 1,
+    "pushed": "2026-12-06",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "au-yong/premiere-pro-mcp",
+    "category": "editor",
+    "what": "Lets an agent control Adobe Premiere Pro through an in-app panel to inspect projects, split and ripple-delete clips, set keyframes and Lumetri values, add markers and titles, and export.",
+    "input": "An open Premiere Pro project with your footage",
+    "output": "Edits in the Premiere timeline, markers and exported sequences",
+    "needs": [
+      "desktop-app",
+      "node"
+    ],
+    "works_with": [
+      "cursor",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Needs Adobe Premiere Pro (a paid Adobe subscription). Setup clones the repo, runs npm install and an installer script that copies a panel into Premiere and turns on Adobe CEP debug mode. The README names Claude, Cursor and Antigravity as clients. It also lists a macOS AppleScript fallback and Windows 10/11 support.",
+    "stars": 1,
+    "pushed": "2026-10-06",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "kasseditor-oss/premiere-pro-mcp-plus",
+    "category": "editor",
+    "what": "Lets an agent edit in Adobe Premiere Pro: place many clips at once, remove silences and filler words, add word-timed captions, balance loudness, cut Shorts and export, checking each write by reading it back.",
+    "input": "An open Premiere Pro project with your footage",
+    "output": "Edits in the Premiere timeline, captions, loudness-checked mixes and exported files",
+    "needs": [
+      "desktop-app",
+      "node"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "cursor",
+      "mcp"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "README is in Portuguese. Needs Adobe Premiere Pro (a paid Adobe subscription). Setup can be done by asking Claude to follow INSTALL.md, or with npm install and npm run setup. FFmpeg and faster-whisper (pip) are optional and needed for captions, filler removal and delivery checks. The README says it was tested live only on Premiere 26.5.2 on Windows 11; macOS is untested. GitHub does not detect the license; the LICENSE file is MIT text. Built on ideas from leancoderkavy/premiere-pro-mcp.",
+    "stars": 1,
+    "pushed": "2026-11-13",
+    "license": "See repo",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "skrfilms/premiere-mcp",
+    "category": "editor",
+    "what": "Lets an agent edit in Adobe Premiere Pro through a signed bridge, with more than 600 tools for sequences, effects, Lumetri color, audio, captions and export, each write confirmed by reading the result back.",
+    "input": "An open Premiere Pro project with your footage",
+    "output": "Edits in the Premiere timeline, SRT transcripts and exported sequences",
+    "needs": [
+      "desktop-app",
+      "node"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "cursor",
+      "mcp"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "Needs Adobe Premiere Pro (a paid Adobe subscription). Setup is one command (npx -y premiere-mcp@latest setup) that installs a signed bridge and registers the server in detected AI apps. Silence detection needs FFmpeg and transcription needs a local Whisper install; both are optional. Only 112 tools are advertised by default. It is derived from hetpatel-11/Adobe_Premiere_Pro_MCP; GitHub does not detect the license, but the LICENSE.md text is MIT. The README asks readers to star the repo.",
+    "stars": 1,
+    "pushed": "2026-11-17",
+    "license": "See repo",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "shotbyx-dev/premiere-mcp-server",
+    "category": "editor",
+    "what": "Lets a chat assistant drive Adobe Premiere Pro and After Effects from a Windows PC to import footage, build timelines, split and trim clips, add transitions and markers, and export.",
+    "input": "Footage and projects on a Windows PC with Premiere Pro or After Effects",
+    "output": "Edits in the Premiere timeline or After Effects composition, plus exported video",
+    "needs": [
+      "desktop-app",
+      "node",
+      "ffmpeg"
+    ],
+    "works_with": [
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Windows-first and needs Adobe Premiere Pro and After Effects (paid Adobe subscription) on a PC that stays awake. It is a remote HTTP server with OAuth or a bearer token, and the README sets it up with a Cloudflare Tunnel so ChatGPT or Claude connectors can reach it. The installer adds Node, FFmpeg and cloudflared. Its bridge panels are adapted from other MIT projects.",
+    "stars": 1,
+    "pushed": "2026-09-26",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "MarvelCollin/adobe-premiere-cc-mcp",
+    "category": "editor",
+    "what": "Lets an agent edit your open Adobe Premiere Pro project through 64 MCP tools that cut and arrange the timeline, grade and mix audio to a loudness target, check each change by reading it back, and export frames or video.",
+    "input": "A Premiere Pro project with your footage",
+    "output": "Edits in your Premiere timeline, plus exported frames or finished video",
+    "needs": [
+      "node",
+      "desktop-app"
+    ],
+    "works_with": [
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Needs a paid Adobe Premiere Pro (2020 or newer). You build the server and sign the Premiere panel yourself, which needs Adobe's ZXPSignCmd tool downloaded separately. The README says it was built and verified on Windows with Premiere 26.2.",
+    "stars": 1,
+    "pushed": "2026-09-03",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "apvlv/davinci-resolve-mcp",
+    "category": "editor",
+    "what": "Lets an MCP client control DaVinci Resolve to create projects and timelines, import media, build timelines from clips, add Fusion nodes and switch pages, with a tool for running your own Python or Lua.",
+    "input": "A running DaVinci Resolve project and media files",
+    "output": "Changes to the Resolve project",
+    "needs": [
+      "python",
+      "desktop-app"
+    ],
+    "works_with": [
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Needs DaVinci Resolve with its scripting API available (Resolve's own docs limit this to the paid Studio edition) and Python 3.10 or newer. The listed tools cover project, timeline, media pool and Fusion setup; no cut or trim tools are listed. The README names Claude Desktop as the example client.",
+    "stars": 80,
+    "pushed": "2026-10-22",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "barckley75/resolve-claude-mcp",
+    "category": "editor",
+    "what": "Lets an agent control DaVinci Resolve Studio to edit timelines, grade color, run Resolve's scene cut detection, reframing, subtitles and voice isolation, and queue renders, with local Whisper transcription on Apple Silicon.",
+    "input": "A running DaVinci Resolve Studio project and media files",
+    "output": "Changes to the Resolve project, SRT subtitle files and rendered files",
+    "needs": [
+      "python",
+      "desktop-app"
+    ],
+    "works_with": [
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Needs the paid DaVinci Resolve Studio 18 or newer. Setup means editing Claude Desktop's config file with paths. Tested only on macOS; the local transcription and screenshot tools are macOS-only, and the other 48 tools are unverified on Windows and Linux. The README says it is for testing, not production, and to work on backups.",
+    "stars": 411,
+    "pushed": "2026-05-14",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "hiteshK03/davinci-resolve-mcp",
+    "category": "editor",
+    "what": "Lets an agent control DaVinci Resolve Free or Studio through 162 MCP tools for timelines, clips, markers, color, titles and rendering, with local transcription, vocal isolation and background removal.",
+    "input": "A running DaVinci Resolve project and media files",
+    "output": "Changes to the Resolve project, plus rendered files",
+    "needs": [
+      "python",
+      "desktop-app"
+    ],
+    "works_with": [
+      "mcp",
+      "cursor"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Works on the free edition through a bridge script you copy into Resolve and start from the Scripts menu. Smart Reframe and Stabilization need Studio. Local Whisper, Demucs and background-removal models download on first use. The README lists keyframe animation and transitions as unsupported.",
+    "stars": 190,
+    "pushed": "2026-03-28",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "nguyenph88/Media-Editor-MCP",
+    "category": "editor",
+    "what": "Gives an agent MCP servers and skills to edit CapCut drafts and drive Adobe Premiere Pro, with beat detection, transcription and stock-clip search, so it can cut a reel to a music track and add effects, captions and transitions.",
+    "input": "A music track or video, your clips, and a CapCut draft or Premiere project",
+    "output": "Edited CapCut drafts or Premiere sequences",
+    "needs": [
+      "python",
+      "node",
+      "desktop-app",
+      "free-api-key"
+    ],
+    "works_with": [
+      "claude-code",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Needs Premiere Pro 25.6 or newer with Adobe's UXP Developer Tools, and/or CapCut; CapCut must be closed while a draft is written. Verified on Windows; the README also lists macOS. Stock clip search needs a free Pexels or Pixabay key. The analysis server pulls in Whisper and torch, which are large.",
+    "stars": 1,
+    "pushed": "2026-11-18",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "per-simmons/opus-premiere-editing",
+    "category": "editor",
+    "what": "Gives Claude Code an editing skill and a Premiere Pro bridge so it can rough-cut a folder of takes in your open project, removing pauses and bad takes and building a review sequence per section.",
+    "input": "A folder of video takes and a Premiere Pro project",
+    "output": "A rough-cut sequence in Premiere",
+    "needs": [
+      "python",
+      "node",
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Needs Adobe Premiere Pro. The installer copies an unsigned Premiere extension, so you turn on Adobe's debug mode. Running your own scripts needs an opt-in setting. Premiere's Transcribe and Pauses steps have no scripting API, so the agent clicks them through computer use. The repo has no license file.",
+    "stars": 1,
+    "pushed": "2026-10-09",
+    "license": "See repo",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "samuelgursky/davinci-resolve-mcp",
+    "category": "editor",
+    "what": "Lets an agent control DaVinci Resolve Studio through its scripting API to edit timelines, organize the media pool, set up renders, grade color, work in Fusion and Fairlight, and analyze media without changing source files, with agent skills for Claude Code and Codex.",
+    "input": "A running DaVinci Resolve Studio project and media files",
+    "output": "Changes to the Resolve project, plus rendered files",
+    "needs": [
+      "python",
+      "node",
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "mcp"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "Needs DaVinci Resolve Studio with external scripting set to Local. The free edition needs an in-app bridge script that the README says works on 21.0.x, while 21.1 moved Python scripting to Studio. Setup is one npx command. The server has 37 tools in default mode and 390 in full mode.",
+    "stars": 4828,
+    "pushed": "2026-12-15",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "emircbngl/davinci-resolve-mcp-free",
+    "category": "editor",
+    "what": "Lets an agent plan a rough cut from transcripts, scene or beat detection, then bring it into DaVinci Resolve as a timeline, add markers and subtitles, grade clips, make a 9:16 copy and queue renders.",
+    "input": "Video files, and a DaVinci Resolve project",
+    "output": "FCPXML timelines, SRT subtitles, and changes to the open Resolve project",
+    "needs": [
+      "python",
+      "ffmpeg",
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "cursor",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Aimed at the free Resolve edition. Live control needs a bridge script started from the Scripts menu, and the README says it cannot start on Resolve 21.2.0 Free on macOS, so some steps are pasted by hand. UI-automation tools are macOS-only. Local Whisper models download on first use. Not run on Windows, Linux or the Studio API by the maintainers.",
+    "stars": 39,
+    "pushed": "2026-12-14",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "flamexnreal/davinci-resolve-ai-bridge-mcp",
+    "category": "editor",
+    "what": "Lets an agent inspect and edit the open DaVinci Resolve timeline, placing media, splitting clips, animating zooms, adjusting color, marking silence cuts on a duplicate timeline and queuing renders.",
+    "input": "A running DaVinci Resolve project and media files",
+    "output": "Changes to the Resolve project, plus rendered files",
+    "needs": [
+      "python",
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "cursor",
+      "mcp"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "Works with Resolve Free or Studio through a bridge you start from the Scripts menu; the Lua route is live-tested only on macOS Free 21.1.2, and Windows and Linux are unverified. FFmpeg is optional, for source frames and audio. Studio-only AI features stay Studio-only. Install is one npx or shell command.",
+    "stars": 83,
+    "pushed": "2026-11-24",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "wassermanproductions/unofficial-davinci-mcp",
+    "category": "editor",
+    "what": "Lets an agent build and edit DaVinci Resolve timelines by cutting clips to the beat, matching a reference color look, tightening dialogue and setting loudness targets.",
+    "input": "Video and audio clips plus a plain-language edit request",
+    "output": "Edits in a running Resolve Studio project, or FCPXML, EDL, marker and .cube LUT files to import into Resolve",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "cursor",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Driving the app live needs DaVinci Resolve Studio. With the free edition it writes import files instead. The README lists macOS and Linux only. Beat tracking and the push-to-talk voice bridge are optional extra installs.",
+    "stars": 39,
+    "pushed": "2026-07-20",
+    "license": "Apache-2.0",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "guycochran/resolve-mcp-server",
+    "category": "editor",
+    "what": "Lets an agent read and edit timelines in DaVinci Resolve Studio, including tightening silence, cutting by transcript, replacing B-roll, adding captions and starting renders.",
+    "input": "An open DaVinci Resolve Studio project with your footage",
+    "output": "Edited copies of timelines, transcripts and SRT captions, and local renders",
+    "needs": [
+      "python",
+      "desktop-app"
+    ],
+    "works_with": [
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Needs DaVinci Resolve Studio 21 with external scripting set to Local, plus AI packages from Resolve's Extras Download Manager. FFmpeg is optional and only used for silence detection. A Moondream API key is optional and only for cloud vision tools. Tested on Windows and macOS; Linux is untested. It can also run as a remote server with a shared token.",
+    "stars": 18,
+    "pushed": "2026-09-16",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "hoyt-harness/davinci-mcp-professional",
+    "category": "editor",
+    "what": "Exposes the DaVinci Resolve scripting API to an agent as an MCP server that loads tool groups only when asked, so the agent can manage projects, timelines and the media pool.",
+    "input": "An open DaVinci Resolve Studio project",
+    "output": "Changes made in the Resolve project, such as tracks, markers, imports and exports",
+    "needs": [
+      "python",
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Needs DaVinci Resolve Studio; the free edition cannot be scripted. On Windows the README says the virtual environment must come from a system-wide Python, because a uv-managed Python crashes Resolve at connection time. License is GPL-3.0.",
+    "stars": 27,
+    "pushed": "2026-11-14",
+    "license": "GPL-3.0",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "mhadifilms/dvr",
+    "category": "editor",
+    "what": "Wraps the DaVinci Resolve scripting API as a command-line tool, a Python library and an MCP server so an agent can inspect and change timelines, grade color and render.",
+    "input": "An open DaVinci Resolve Studio project, or a YAML spec describing the project",
+    "output": "Changes in the Resolve project and rendered files, with structured JSON results",
+    "needs": [
+      "python",
+      "desktop-app"
+    ],
+    "works_with": [
+      "mcp",
+      "cursor"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "Needs DaVinci Resolve Studio 18.5 or newer, which the README prices at a one-time $295 or $30 a month; the free edition cannot be scripted from outside the app. It also works as a plain CLI and Python library. Installs with pip, pipx, uv or Homebrew.",
+    "stars": 16,
+    "pushed": "2026-10-21",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "Simbastack-hq/resolve-edit-kit",
+    "category": "engine",
+    "what": "Gives an agent a written runbook and scripts to turn raw talking-head and screen-recording footage into a finished cut in DaVinci Resolve, with paper-edit cuts, pause tightening, A/B take review, motion graphics, music, captions and a 4K export.",
+    "input": "A folder of raw footage",
+    "output": "A DaVinci Resolve project with the edited timeline, a rendered video and an SRT caption file",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "node",
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code",
+      "any-agent"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Needs DaVinci Resolve Studio 21.1 or newer, and Whisper installed separately (mlx-whisper on Apple silicon). Motion graphics need npm install and a Chromium download. Some scripts are macOS only. Tested on English speech at 29.97 fps. One Resolve playback setting must be changed by hand. The author says the result is a decent video, not a great one.",
+    "stars": 18,
+    "pushed": "2026-10-08",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "Tooflex/davinci-resolve-mcp",
+    "category": "editor",
+    "what": "Lets an agent control DaVinci Resolve Studio through 32 MCP tools for creating projects, importing clips, building timelines, adding markers, setting audio volume, adding Fusion and color nodes and starting renders.",
+    "input": "An open DaVinci Resolve Studio project and media files",
+    "output": "Timelines, markers, grades and renders in the Resolve project",
+    "needs": [
+      "python",
+      "desktop-app"
+    ],
+    "works_with": [
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Needs DaVinci Resolve Studio 18 or newer and 64-bit Python 3.10 or 3.11; the free edition does not expose the scripting connection. Windows, macOS and Linux are covered, with a launcher script required on Windows. One tool runs Lua code inside Resolve. No license file, so reuse terms are not stated.",
+    "stars": 22,
+    "pushed": "2026-07-25",
+    "license": "See repo",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "allwavemedia/resolve-ai-toolkit",
+    "category": "editor",
+    "what": "Lets an agent work in DaVinci Resolve Studio through 21 MCP tools covering Fusion compositions, pacing analysis, color looks, audio presets and clip organization.",
+    "input": "An open DaVinci Resolve Studio project and its timeline",
+    "output": "Changes in the Resolve project, plus pacing analysis of the edit",
+    "needs": [
+      "python",
+      "desktop-app",
+      "mac"
+    ],
+    "works_with": [
+      "claude-code",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Needs DaVinci Resolve Studio and Python 3.10 to 3.12; the README lists macOS only. The install steps clone a different repo name (InfiniviewStudios/resolve-ai-toolkit), which returned not found. No license file, so reuse terms are not stated.",
+    "stars": 11,
+    "pushed": "2026-03-16",
+    "license": "See repo",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "saadk408/davinci-resolve-lua-mcp",
+    "category": "editor",
+    "what": "Lets Claude Desktop read and control the free edition of DaVinci Resolve 21.1 through a Lua script running inside Resolve, covering timelines, markers, project switching and renders.",
+    "input": "An open DaVinci Resolve project with your footage",
+    "output": "Markers, timeline changes and renders in the Resolve project",
+    "needs": [
+      "desktop-app"
+    ],
+    "works_with": [
+      "mcp"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "Works on the free edition of Resolve 21.1, with no Studio license. Measured on macOS; Windows is marked experimental. Install is a downloaded .mcpb file opened in Claude Desktop, and the bridge script must be started from Resolve's Scripts menu after every launch. Most purpose-built tools only read state, set markers or render; the rest goes through a tool that runs any Lua code.",
+    "stars": 16,
+    "pushed": "2026-12-10",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "2sem/davinci-resolve-lite-mcp",
+    "category": "editor",
+    "what": "Lets an agent control DaVinci Resolve through 163 MCP tools for editing, color, rendering and Fusion titles, by running the server inside Resolve's own Scripts menu.",
+    "input": "Prompts plus media in an open DaVinci Resolve project",
+    "output": "Changes to the Resolve project, plus rendered files",
+    "needs": [
+      "python",
+      "desktop-app",
+      "mac"
+    ],
+    "works_with": [
+      "claude-code",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "The README says it does not work on the free Resolve Lite 21.1 and later from the App Store, because Python menu scripts are blocked there; it works on older Lite builds or on Studio. The server must be started from Workspace > Scripts in each Resolve session. macOS only.",
+    "stars": 8,
+    "pushed": "2026-11-25",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "CelaviiHQ/cutmaster-ai",
+    "category": "editor",
+    "what": "Lets an agent drive DaVinci Resolve Studio through MCP tools and Claude Code skills, including cutting a timeline from a word-timed transcript.",
+    "input": "Prompts plus media in a DaVinci Resolve Studio project",
+    "output": "Changes to the Resolve project, plus rendered files",
+    "needs": [
+      "python",
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code",
+      "cursor",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Needs DaVinci Resolve Studio (paid); the free edition is listed as unsupported. Cutting from chat needs a Deepgram API key for speech to text. A Gemini key is optional for the AI tools, and ffmpeg is optional. The same authors sell a separate paid macOS app.",
+    "stars": 5,
+    "pushed": "2026-12-17",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "CiprianSpiridon/davinci-resolve-mcp",
+    "category": "editor",
+    "what": "Lets an agent control DaVinci Resolve through 334 MCP tools covering editing, media, color, Fusion, audio and rendering, and includes a skill for removing silences and bad takes.",
+    "input": "Prompts plus media in a running DaVinci Resolve project",
+    "output": "Changes to the Resolve project, plus rendered files",
+    "needs": [
+      "python",
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code",
+      "cursor",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Resolve Studio is recommended; some tools are Studio-only and return an error on the free edition. External scripting must be enabled in Resolve. Local Whisper transcription is an optional extra install. 18 offline tools read and write Resolve project files without Resolve running.",
+    "stars": 8,
+    "pushed": "2026-08-14",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "DigitalWorkflowCompany/resolve-mcp",
+    "category": "editor",
+    "what": "Lets an agent control DaVinci Resolve 21 through 88 MCP tools for timelines, media import, color grading, rendering and dailies, plus Resolve's built-in AI analysis such as transcription.",
+    "input": "Prompts plus media in a running DaVinci Resolve Studio project",
+    "output": "Changes to the Resolve project, plus rendered files and exports",
+    "needs": [
+      "python",
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "There is no license file in the repo, although the README ends with MIT. The README says it is built for macOS and needs Resolve Studio 21 with scripting enabled. The AI analysis tools usually need extra packages from Resolve's download manager. The install step clones a different account (apvlv/resolve-mcp).",
+    "stars": 5,
+    "pushed": "2026-06-06",
+    "license": "See repo",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "Iamkewl/Davinci-MCP",
+    "category": "editor",
+    "what": "Builds a beat-synced timeline in DaVinci Resolve Studio from your clips and a music track, with agents that plan, review and execute each cut over MCP.",
+    "input": "A folder of video clips, a music track and a short brief",
+    "output": "A timeline in DaVinci Resolve, plus rendered files",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "desktop-app",
+      "free-api-key"
+    ],
+    "works_with": [
+      "claude-code",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Needs Resolve Studio; the free edition has no external scripting. The key is for Gemini or an OpenAI-compatible model and is not needed in offline mode. The README says the live Resolve path has not yet been tested on real hardware. Fades, retimes and transitions are not available on live Resolve.",
+    "stars": 7,
+    "pushed": "2026-09-13",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "Mun1to/vidorq",
+    "category": "engine",
+    "what": "Edits an existing video from a plain-English request, removing dead air, filler and repeated takes, adding animated captions, reframing to vertical and exporting an MP4 or a DaVinci Resolve timeline.",
+    "input": "A video file plus a typed request or preset",
+    "output": "An MP4, or an editable timeline in DaVinci Resolve",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "cursor"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Tested on Windows only. Works with the free DaVinci Resolve and needs a second repo (hiteshK03/davinci-resolve-mcp) cloned beside it. Transcription runs locally with Whisper; an NVIDIA GPU is optional but much faster. Prompts use a local Ollama model by default, or a key you add. Some docs are in Spanish.",
+    "stars": 6,
+    "pushed": "2026-11-18",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "SpaceWasTaken/Davinci-Claude-MCP",
+    "category": "editor",
+    "what": "Lets an agent control DaVinci Resolve Studio through MCP tools, with added actions that tag clips using AI vision and cut a timeline at a moment described in plain language.",
+    "input": "Prompts plus media in a running DaVinci Resolve Studio project",
+    "output": "Changes to the Resolve project, plus rendered files",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code",
+      "cursor",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Built on samuelgursky/davinci-resolve-mcp and the README is mostly the original's. The added AI tagging and smart_cut actions need an OpenAI API key and ffmpeg. Needs Resolve Studio 18.5 or later; the free edition is not supported. Python 3.10 to 3.12.",
+    "stars": 5,
+    "pushed": "2026-05-04",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "ahmedsalman74/vods-editor",
+    "category": "shorts",
+    "what": "Turns a stream recording from a link or local file into reviewed highlights, vertical clips and a montage, with an agent that downloads, transcribes, proposes moments and builds the edit.",
+    "input": "A Twitch, YouTube, TikTok or Instagram video link, or a local recording",
+    "output": "A 16:9 montage and 9:16 short clips",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "node",
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "mcp"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "Edits default to ChatCut: chosen clips are uploaded to its servers and an account is needed. DaVinci Resolve is the local alternative. Windows is the only setup path the README supports. Whisper and PyTorch analysis is a large download. The repo license excludes one skill folder, which has no license grant.",
+    "stars": 5,
+    "pushed": "2026-10-25",
+    "license": "See repo",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "znznzna/davinci-cli",
+    "category": "editor",
+    "what": "Lets an agent control DaVinci Resolve through about 90 CLI commands or MCP tools covering projects, timelines, clips, color grading, media import and rendering.",
+    "input": "Prompts plus media in a running DaVinci Resolve project",
+    "output": "Changes to the Resolve project, plus rendered files",
+    "needs": [
+      "python",
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Works with Resolve Free or Studio, but Resolve must be running, and some operations need Studio. macOS and Windows only. The README says color grading changes cannot be undone, so add a color version first. MCP write tools default to dry run.",
+    "stars": 6,
+    "pushed": "2026-03-11",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "ET-sec/resolve-console-bridge",
+    "category": "editor",
+    "what": "Lets an MCP client drive the free edition of DaVinci Resolve 21.1 through a Lua bridge pasted into Resolve's Console, so an agent can work with projects, timelines and render jobs.",
+    "input": "A DaVinci Resolve project and your instructions",
+    "output": "Changes in the open Resolve project and queued renders",
+    "needs": [
+      "python",
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code",
+      "cursor",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Needs the separate davinci-resolve-mcp server (v4.7.9 or later) plus one config variable added by hand. The Console line must be pasted again each time Resolve starts. Color wheels, curves and most Inspector sliders are not exposed to scripting. GitHub does not detect the license; the README says MIT. Tested on macOS; Windows and Linux are untested.",
+    "stars": 5,
+    "pushed": "2026-11-08",
+    "license": "See repo",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "EddieRivers/davinci-resolve-mcp-free",
+    "category": "editor",
+    "what": "Lets an AI assistant control DaVinci Resolve, including the free edition, through a bridge script that runs inside Resolve, covering timelines, media pool, color, Fusion comps and rendering.",
+    "input": "A DaVinci Resolve project and your instructions",
+    "output": "Changes in the open Resolve project and rendered files",
+    "needs": [
+      "python",
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code",
+      "cursor",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Fork of hiteshK03/davinci-resolve-mcp with a small security patch and notes for AI assistants. The bridge must be started from Resolve's Scripts menu each session. Optional local AI extras (voice isolation, background removal, subtitles) install PyTorch and download model weights, and need FFmpeg. No keyframe animation or Fusion node values through the API.",
+    "stars": 4,
+    "pushed": "2026-07-02",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "SergioCZ28/Resolve-fusion-mcp",
+    "category": "editor",
+    "what": "Lets Claude Code build and edit Fusion compositions in DaVinci Resolve, including the free version, by adding nodes, setting parameters, connecting them and adding text, masks and keyframes.",
+    "input": "A Fusion composition in an open Resolve project and your instructions",
+    "output": "Changes to the Fusion composition",
+    "needs": [
+      "python",
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Covers the Fusion page only, not the Edit or Color pages. A one-line command must be pasted into the Fusion console each time Resolve starts, with a file path edited to match your machine. Needs Python 3.11 or later and the fastmcp package.",
+    "stars": 4,
+    "pushed": "2026-04-24",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "lastpack/claude-resolve-mcp",
+    "category": "editor",
+    "what": "Lets Claude Code assemble timelines in DaVinci Resolve, including the free version, cut to the beat, add Fusion motion effects and kinetic text, balance and duck audio, render, and check the result.",
+    "input": "Footage in a DaVinci Resolve Media Pool and your instructions",
+    "output": "An edited timeline and rendered video",
+    "needs": [
+      "python",
+      "node",
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "README is in English and Russian, and code comments are mostly Russian. Tested on Windows 11 with Resolve 21.1 Free; macOS and Linux are untested. Node.js is only needed for the optional Remotion text and graphics. The bridge must be started from Resolve's Lua console after each launch. Remotion needs a paid license for larger companies. License is GPL-3.0.",
+    "stars": 4,
+    "pushed": "2026-10-14",
+    "license": "GPL-3.0",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "hiteshK03/video-production-skill",
+    "category": "editor",
+    "what": "Teaches a Cursor agent which tools to call and in what order to edit timelines, grade color, transcribe, remove backgrounds and render in DaVinci Resolve, and to process video files with ffmpeg through a second MCP server.",
+    "input": "A DaVinci Resolve project or video files, and your instructions",
+    "output": "Changes in Resolve and rendered or processed video files",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "desktop-app"
+    ],
+    "works_with": [
+      "cursor",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "This repo holds only the skill and workflow notes. The Resolve, video editor and image generation MCP servers it relies on are separate projects that must be installed and configured in .cursor/mcp.json. The README describes it as a Cursor skill, mentions WSL path conversion, and counts the tools inconsistently (241 to 243). No license file or license field is present.",
+    "stars": 4,
+    "pushed": "2026-03-28",
+    "license": "See repo",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "flowsai/davinci-resolve-mcp",
+    "category": "editor",
+    "what": "Lets Claude control DaVinci Resolve over MCP to create timelines, import media, add and delete clips, add transitions and effects, apply color grades, add markers and export.",
+    "input": "A DaVinci Resolve project and your instructions",
+    "output": "Changes in the open Resolve project and exported timelines",
+    "needs": [
+      "python",
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code",
+      "cursor",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "README says the project is in development and may not cover all Resolve features. It says Resolve free or Studio works, but it calls Resolve's external scripting API, which other Resolve MCP READMEs say the free edition blocks. The README's file names and clone address do not match the repo layout. Last pushed in March 2025.",
+    "stars": 3,
+    "pushed": "2025-03-22",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "sandraschi/davinci-resolve-mcp",
+    "category": "editor",
+    "what": "Lets an MCP client such as Claude or Cursor drive a running DaVinci Resolve session to manage projects, media, timelines, color, Fairlight audio, subtitles and rendering through nine grouped tools.",
+    "input": "A DaVinci Resolve project and your instructions",
+    "output": "Changes in the open Resolve project and rendered files",
+    "needs": [
+      "python",
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code",
+      "cursor",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Uses Resolve's external Python scripting, which needs External scripting set to Local in Preferences. The docs say Studio or free, but other Resolve MCP READMEs say recent free versions block external scripting. Has an optional web dashboard and a just-based setup. README sample paths are Windows paths.",
+    "stars": 3,
+    "pushed": "2026-12-16",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "Thefrizzy1/Davinci-resolve-mcp-bridge",
+    "category": "editor",
+    "what": "Lets an AI assistant, including local models, drive DaVinci Resolve, and adds a lean editor tool that builds a timeline from transcribed sentences with covers, music and color, plus Whisper transcription and frame descriptions.",
+    "input": "Footage in a DaVinci Resolve project and your instructions",
+    "output": "A built timeline, SRT files and markers in Resolve",
+    "needs": [
+      "python",
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code",
+      "cursor",
+      "codex",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Personal fork of samuelgursky/davinci-resolve-mcp. The installer asks whether you have the free or Studio edition. On the free edition the in-app bridge must be started from Resolve's Scripts menu. Optional faster-whisper models are downloaded at install, a vision model needs LM Studio or Ollama running, and the optional motion graphics extra needs Node.js 18.18 or later and Remotion, which needs a paid license for larger companies.",
+    "stars": 3,
+    "pushed": "2026-12-10",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "Seiger/DaVinci-Resolve-Agent",
+    "category": "editor",
+    "what": "Lets Codex or another MCP client inspect DaVinci Resolve projects, import approved media, assemble timelines, import subtitles, apply color presets and render H.264 with confirmation steps and project backups.",
+    "input": "A saved DaVinci Resolve project and your instructions",
+    "output": "Changes in the Resolve project and rendered H.264 files",
+    "needs": [
+      "python",
+      "desktop-app"
+    ],
+    "works_with": [
+      "codex",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Windows only for the free edition; macOS and Linux are not validated. Needs Python 3.10 to 3.12 and a hand-edited MCP config. The README says not all of its 160 tools work in every installation, and live checks are still pending on some setups. No license file is present. Its MCP instructions invite the assistant to mention starring the repo.",
+    "stars": 3,
+    "pushed": "2026-12-10",
+    "license": "See repo",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "justhung69/resolve-mcp",
+    "category": "editor",
+    "what": "Lets Claude control DaVinci Resolve 21.0.x Free or Studio on Windows through a bridge started from the Scripts menu, covering media pool, timelines, color grades, Fusion keyframes and render queue, and reads back every change to confirm it.",
+    "input": "A DaVinci Resolve project and your instructions",
+    "output": "Changes in the open Resolve project, rendered files and frame previews",
+    "needs": [
+      "python",
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Windows 11 only as tested. Needs Resolve 21.0.x Free; Resolve 21.1 and later Free removed Python from the Scripts menu, so the bridge cannot start there. The bridge must be started from the Scripts menu each session. Optional Color-page grades with power windows need Node.js and a separate clone of samuelgursky/davinci-resolve-mcp. Includes a SKILL.md and a Claude Desktop extension. README is in English and Vietnamese.",
+    "stars": 3,
+    "pushed": "2026-10-17",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "nishanthsr7-eng/framewright",
+    "category": "engine",
+    "what": "Gives an agent 45 local tools to find beats, shots and speech in your clips, cut them to the music, add captions, cutouts, LUTs and speed ramps, preview the edit and build the same timeline in DaVinci Resolve.",
+    "input": "Video clips plus a music track",
+    "output": "An edit plan JSON, a preview MP4 and a DaVinci Resolve timeline script",
+    "needs": [
+      "ffmpeg",
+      "python"
+    ],
+    "works_with": [
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Setup runs a script that downloads about 0.5 GB of models. An NVIDIA GPU is optional; subject cutouts run on CPU on macOS, and Real-ESRGAN upscaling needs a Vulkan GPU. DaVinci Resolve is optional and the free edition is enough, but you run the generated script from Resolve's Scripts menu yourself. Works on Windows, Linux and macOS.",
+    "stars": 3,
+    "pushed": "2026-10-09",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "rick8393/reference-color-match",
+    "category": "audio-color",
+    "what": "Matches the color style of a reference image or film still to a frame of your footage, writes a .cube 3D LUT, and applies it to the current clip in DaVinci Resolve through a Resolve MCP.",
+    "input": "A reference image and a frame from your footage",
+    "output": "A .cube LUT file, a preview image and the LUT applied to the clip in Resolve",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "desktop-app"
+    ],
+    "works_with": [
+      "any-agent"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "README is in Chinese and uses the Doubao app for install. It expects a separate DaVinci Resolve MCP bridge that this repo does not include; without one it only delivers the LUT and preview image. The repo has no license file.",
+    "stars": 3,
+    "pushed": "2026-09-17",
+    "license": "See repo",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "kingjamesch/davinci-resolve-mcp",
+    "category": "editor",
+    "what": "Lets Claude Code control DaVinci Resolve 21.1 (free or Studio) to import media, build timelines, add markers, export timelines and render, using a Lua bridge that runs inside Resolve.",
+    "input": "Media files and a DaVinci Resolve project",
+    "output": "Timelines, markers and rendered video files",
+    "needs": [
+      "python",
+      "desktop-app",
+      "mac"
+    ],
+    "works_with": [
+      "claude-code",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "macOS only; Windows is listed as not included yet. Needs the system Python 3 at /usr/bin/python3 with no pip installs. You must restart Resolve once after install and click Workspace > Scripts > Claude_MCP_Bridge every session. Color-page tools, Fairlight and Fusion clips are not included yet. Studio-only features can open an upgrade dialog that blocks the bridge.",
+    "stars": 2,
+    "pushed": "2026-10-31",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "robgallardof/davinci-resolve-mcp",
+    "category": "engine",
+    "what": "Gives an agent 69 tools to edit in DaVinci Resolve: reframe to vertical or horizontal, add zooms and animated captions, cut to beats, frame the active speaker, grade color, clean dialogue, and check the render.",
+    "input": "Video footage in a DaVinci Resolve project",
+    "output": "Edited Resolve timelines and rendered files with a review sheet",
+    "needs": [
+      "python",
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "cursor",
+      "mcp"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "Setup is one bootstrap script, then you start the bridge from Resolve's Scripts menu each time Resolve opens; Studio needs External scripting set to Local. The README names Resolve Free 21.0.x for the free bridge. Includes speech and vision extras, so the install is large. The repo has no license file. Runs on Windows, macOS and Linux.",
+    "stars": 2,
+    "pushed": "2026-11-02",
+    "license": "See repo",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "VideoFrameExpedition/video-frame-expedition-resolve",
+    "category": "editor",
+    "what": "Analyses your footage with a local vision model so an agent can search shots by what they show, then build a new reframed timeline with subtitles and markers in DaVinci Resolve.",
+    "input": "Folders of video footage and a DaVinci Resolve timeline",
+    "output": "A searchable library of shots and a new Resolve timeline with markers and subtitle files",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "node",
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "cursor",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Needs a local vision model in LM Studio (or another model server) and about 2 GB of downloaded models. Linking to Resolve needs DaVinci Resolve Studio 21.1 or later. Built for Windows 11 with an NVIDIA GPU and for Apple Silicon Macs; without a GPU the work runs on the processor. Contacts two network services for place and weather unless you turn that off. Includes a Claude Code plugin in a separate repo.",
+    "stars": 2,
+    "pushed": "2026-12-12",
+    "license": "Apache-2.0",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "Aedelon/davinci-mcp",
+    "category": "editor",
+    "what": "Lets an agent edit, grade and render in DaVinci Resolve through about 300 typed actions, checking each change by reading it back and asking for confirmation before deletes.",
+    "input": "Footage and a DaVinci Resolve Studio project",
+    "output": "Edited timelines, grades, and rendered or exported files",
+    "needs": [
+      "python",
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code",
+      "cursor",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Requires DaVinci Resolve Studio 21.1 or later with External scripting set to Local; the free 21.1 edition is not supported. Needs Python 3.13 or newer and uv, and you edit your client's MCP config for some clients.",
+    "stars": 2,
+    "pushed": "2026-11-25",
+    "license": "Apache-2.0",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "Mandrilsquad1441/codex-davinci-resolve-mcp",
+    "category": "editor",
+    "what": "Lets Codex inspect and edit DaVinci Resolve projects: import media, place clips, add markers and titles, export timelines, render, and check the output file, working on a backed-up copy of the timeline.",
+    "input": "Media files and a DaVinci Resolve project",
+    "output": "Versioned timelines, exports and rendered files with a media check report",
+    "needs": [
+      "python",
+      "desktop-app"
+    ],
+    "works_with": [
+      "codex",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Needs DaVinci Resolve 21 and Python 3.11 with uv. The README verifies it on Resolve Lite from the Mac App Store; it works with Studio directly or through a local authenticated bridge you start from Resolve's Scripts menu. Windows is not mentioned. FFmpeg is only needed for the repo's own test.",
+    "stars": 2,
+    "pushed": "2026-07-14",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "MDizzleZA/davinci-resolve-mcp-free",
+    "category": "editor",
+    "what": "Lets an agent control DaVinci Resolve through 162 tools for timelines, clips, color, audio and rendering, and adds local transcription, voice isolation and background removal.",
+    "input": "Footage and a DaVinci Resolve project",
+    "output": "Edited timelines, subtitles, isolated voice tracks and rendered files",
+    "needs": [
+      "python",
+      "desktop-app"
+    ],
+    "works_with": [
+      "cursor",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Runs a bridge script from Resolve's Scripts menu each session and needs you to edit your client's MCP config. The local AI tools download models on first use and run on CPU. The README says it is a fork of another project and targets Resolve 18 or later, free or Studio.",
+    "stars": 2,
+    "pushed": "2026-08-16",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "joshp123/reframe360",
+    "category": "broll",
+    "what": "Turns raw Insta360 360-degree footage into stabilized 16:9 or 9:16 shots, letting an agent preview the sphere, choose camera moves, render them, and export the moves to DaVinci Resolve.",
+    "input": "Insta360 X4, X5 or X6 .lrv or .insv files",
+    "output": "Reframed MP4 clips and a DaVinci Resolve Fusion .setting file",
+    "needs": [
+      "ffmpeg",
+      "python"
+    ],
+    "works_with": [
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Only supports Insta360 dual-fisheye files. Camera moves are given as keyframe values in JSON. The Resolve export is optional and not an editor connection.",
+    "stars": 2,
+    "pushed": "2026-11-23",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "nuzkyapp/nuzky",
+    "category": "engine",
+    "what": "Edits talking videos in a desktop editor by deleting words from the transcript, adds local Whisper captions, finds reels in long videos and lets an agent run the same edits over MCP.",
+    "input": "Video and audio files on your computer",
+    "output": "MP4 video (or WAV, FLAC, M4A, MP3 audio) exported from a Nuzky project",
+    "needs": [
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "mcp"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "README calls it alpha. Prebuilt installers exist for macOS 15+ on Apple silicon, Windows 10/11 x64 and Linux x86_64; Intel Macs are not supported. Whisper speech models download on first transcription. MP4 is the only video export format. An optional account syncs caption styles and style notes. Agents can send transcripts and frames to their own provider. License is GPL-3.0.",
+    "stars": 36,
+    "pushed": "2026-12-17",
+    "license": "GPL-3.0",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "nodemode-dev/formcut",
+    "category": "engine",
+    "what": "Gives an agent an MCP server with 48 tools to build and edit a multi-track timeline in the FormCut desktop editor, then grade, caption and render the footage.",
+    "input": "Video, audio and image files imported into a FormCut project",
+    "output": "Rendered MP4, WebM or GIF from the edited FormCut project",
+    "needs": [
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "cursor",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Prebuilt apps for macOS, Windows, Linux and Android come from the maker's download site; running from source needs Node 18+, Python 3.11+ and FFmpeg. The app asks you to allow each agent write (Deny, Allow once, Always allow). Captions use a local Whisper model that downloads on first use. License is Apache-2.0; the README also points to a separate use policy.",
+    "stars": 19,
+    "pushed": "2026-12-16",
+    "license": "Apache-2.0",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "mrbuslov/capcut-ai-editor",
+    "category": "cut",
+    "what": "Reads the auto-generated captions in a CapCut project, then cuts out pauses longer than one second and earlier repeated takes so only the last attempt stays.",
+    "input": "A CapCut project that already has auto captions",
+    "output": "The same CapCut project with silences and duplicate takes cut out",
+    "needs": [
+      "python",
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Edits the CapCut project in place with no backup, so copy the project first. CapCut must be closed while it runs, and the captions must be generated in CapCut beforehand. Setup means a Python virtual environment and an MCP config entry. An OpenAI key is optional and only used for better duplicate detection.",
+    "stars": 133,
+    "pushed": "2026-10-27",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "JmsLdrn/capcut-mcp",
+    "category": "editor",
+    "what": "Lets an agent read a saved CapCut desktop project and then place, move, trim, split and delete clips, text and audio, with backups and a check before saving.",
+    "input": "A saved CapCut desktop draft and your media files",
+    "output": "The edited CapCut draft, ready to reopen in CapCut",
+    "needs": [
+      "node",
+      "ffmpeg",
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "CapCut must be closed before saving. CapCut's draft format is undocumented, so a CapCut update can break it; the tool keeps a backup of each draft it saves. Effects, transitions and rich text styling may not carry over fully. Adding text needs a template draft that you set in an environment variable. Windows paths are the main layout; macOS paths are auto-detected. A companion reels skill is included.",
+    "stars": 33,
+    "pushed": "2026-08-07",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "ericabooth/multicam-resolve-skill",
+    "category": "editor",
+    "what": "Syncs several camera angles to a separate audio recording, masters that audio, then builds a stacked DaVinci Resolve timeline with markers, a base grade and a rough cut that switches angles on the beat.",
+    "input": "A folder of multi-camera clips plus one master audio recording, described in a TOML config",
+    "output": "A DaVinci Resolve project with a synced multicam timeline, a beat-cut timeline and an exported .drp file",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Needs DaVinci Resolve Studio (paid) running with local scripting turned on. Python must be 3.11 or 3.12, not 3.14. Default paths in the README are for macOS. Noise reduction and sharpening cannot be scripted and stay a manual grade template. A second small skill in the repo cuts any timeline at random marks.",
+    "stars": 2,
+    "pushed": "2026-08-17",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "Atx-Guy/capcut-mcp-server",
+    "category": "editor",
+    "what": "Exposes 11 MCP tools that build a CapCut draft from video, audio, text, subtitles, effects and keyframes, then save it for import into CapCut.",
+    "input": "Video, audio and image files or links, plus subtitle and text content",
+    "output": "A saved CapCut draft to open in the CapCut app",
+    "needs": [
+      "node",
+      "python",
+      "desktop-app"
+    ],
+    "works_with": [
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Needs a separate VectCutAPI server (cloned and run with Python) running on localhost first. The npm package is marked as not yet published, so it is built from source. The README says MIT but the repo has no license file. The README examples use media links rather than local paths.",
+    "stars": 121,
+    "pushed": "2026-01-13",
+    "license": "See repo",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "MigueDuque/capcut-mcp-server-extended",
+    "category": "editor",
+    "what": "Extends a CapCut MCP server with font, size and position controls, animation presets, a one-command talking-head setup and a Reels or Shorts workflow.",
+    "input": "A talking-head recording or other clips, plus an SRT file or style settings",
+    "output": "A saved CapCut draft with text, subtitles and effects applied",
+    "needs": [
+      "node",
+      "python",
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Built on Atx-Guy/capcut-mcp-server and, like it, relies on a separate VectCutAPI server for the CapCut draft files. The install steps use placeholder repository names and the usage example is in Spanish. Helper Python scripts for transcription and subtitle layout are included.",
+    "stars": 15,
+    "pushed": "2026-03-17",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "Mal-Suen/JianYing-AutoEdit-MCP",
+    "category": "editor",
+    "what": "Lets an agent build a JianYing draft from clips, audio and SRT subtitles, or generate a full draft with transitions from one storyboard file.",
+    "input": "Video and audio clips, SRT subtitles or a storyboard JSON file",
+    "output": "A JianYing draft saved in the JianYing drafts folder",
+    "needs": [
+      "python",
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "README is in Chinese. Draft creation works on Windows, Linux and macOS, but drafts made elsewhere still need the Windows version of JianYing to open and export. Appending clips to a track in an existing draft is not supported yet. Runs from source until a PyPI release; License is GPL-3.0.",
+    "stars": 15,
+    "pushed": "2026-10-30",
+    "license": "GPL-3.0",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "Altergom/capcut-claude-skill",
+    "category": "editor",
+    "what": "Lets Claude upload local media to CapCut and build or edit cloud drafts with clips, music, text, captions, filters and transitions through CapCut's own MCP server.",
+    "input": "Local video and audio files plus a plain-language edit request",
+    "output": "An edited CapCut cloud draft that you open and export in the CapCut web editor",
+    "needs": [
+      "python",
+      "node",
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Needs the Claude desktop app, a CapCut account (Pro for automatic captions) and two mcp-remote entries added to the Claude config file. AI generation spends CapCut credits. Video effects are dropped when a draft is saved to the cloud, and export is done in the web editor. CapCut's own plugin files are downloaded by a script, not included. Unofficial.",
+    "stars": 5,
+    "pushed": "2026-10-27",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "BryceOB13/cutscene",
+    "category": "engine",
+    "what": "Lets an agent edit your own footage by writing an edit list that cutscene checks, renders with FFmpeg and measures, with exports for OpenTimelineIO, Final Cut XML and subtitle files.",
+    "input": "A folder of video, image and audio clips plus an edit request",
+    "output": "Rendered videos in the sizes you ask for, the edit list, a frame-source table, check results and optional editor exports",
+    "needs": [
+      "ffmpeg",
+      "python"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "mcp",
+      "any-agent"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "Runs on macOS and Linux only, with no Windows build. Needs uv to install. Not on PyPI and marked version 0.1.0.dev0. Speech editing is measured but has no demo or recorded agent session. Does not drive Premiere, Resolve or CapCut. Sample media is CC BY-NC-ND 4.0, not MIT.",
+    "stars": 5,
+    "pushed": "2026-12-04",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "EastMG/dsh-jianying-mcp",
+    "category": "editor",
+    "what": "Connects an agent to JianYing Pro (the Chinese edition of CapCut) so it can list and open projects, write subtitles and export finished videos.",
+    "input": "An existing JianYing Pro project and an edit request",
+    "output": "An edited JianYing project and an exported MP4",
+    "needs": [
+      "node",
+      "desktop-app"
+    ],
+    "works_with": [
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "README is in Chinese. Needs JianYing Pro 11.9.1 or newer, kept running, on Windows x64 or macOS. Checked only against one connector and client version pair. Installs as a DeepSeek Harness bundle; other MCP clients can launch it with a config block. The editing connector is CapCut's own @capcut/jianying-mcp package.",
+    "stars": 5,
+    "pushed": "2026-12-16",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "LogicCuteGuy/capcut-mcp",
+    "category": "editor",
+    "what": "Lets an agent control the CapCut PC window in the background or edit its project files to trim, split, retime and add effects, filters and transitions to clips.",
+    "input": "CapCut PC projects or local media plus an edit request",
+    "output": "An edited CapCut project and, through the Export dialog, a finished MP4",
+    "needs": [
+      "python",
+      "ffmpeg",
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Windows 10 or 11 with CapCut PC 9.x only; tested on CapCut PC 9.9. File edits need CapCut closed, and you click the project once after it is rewritten. Keyboard shortcuts do not work in the background mode. FFmpeg is only needed for the media helper tools. Unofficial.",
+    "stars": 5,
+    "pushed": "2026-12-06",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "burnshall-ui/capcut-mcp",
+    "category": "editor",
+    "what": "Lets an agent read and change CapCut desktop projects by editing their local JSON files, including trimming and moving clips, adding text, setting volume and keyframes.",
+    "input": "Existing CapCut desktop projects and an edit request",
+    "output": "A modified CapCut project with a backup of the original file",
+    "needs": [
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Needs Erlang/OTP 28 and Elixir 1.19 or newer to build the server, plus the CapCut desktop app, on Windows or macOS. Close the project in CapCut before editing. Tested against CapCut 8.3.0 on Windows; creating new projects on macOS is untested. CapCut updates may change the file format.",
+    "stars": 6,
+    "pushed": "2026-12-01",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "iamtatenda/Capcut-MCP",
+    "category": "editor",
+    "what": "Connects an agent to CapCut's cloud editing MCP and desktop drafts so it can upload your footage, assemble a timeline, level audio and return a draft to export.",
+    "input": "Local video and image files, optionally a reference image, plus an edit brief",
+    "output": "A CapCut timeline draft ready for export",
+    "needs": [
+      "python",
+      "node",
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code",
+      "cursor",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Also bundles a Google Flow MCP that generates new clips and needs a signed-in Google account; editing existing footage is only part of the toolkit. You copy a CapCut bearer token from your browser's developer tools and paste it into the config. The README says CapCut's API blocks US IP addresses. Includes copies of CapCut skill files.",
+    "stars": 4,
+    "pushed": "2026-09-13",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "mane23-ai/claude-capcut-skill",
+    "category": "editor",
+    "what": "Lets Claude Code edit CapCut and JianYing projects through capcut-cli, with timecode cuts, scene search, silence removal, long-to-short clipping and subtitle styling.",
+    "input": "An existing CapCut or JianYing desktop project and a plain-language edit request",
+    "output": "An edited CapCut project, with a dry-run preview and a backup you can restore",
+    "needs": [
+      "node",
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "README is in Korean and English. Depends on the unofficial capcut-cli package, which can break when CapCut changes its file format. Desktop only; the CapCut web editor is not supported. FFmpeg and Whisper are optional, and an Anthropic API key is optional for caption translation. Some Pro-only effects are not applied.",
+    "stars": 13,
+    "pushed": "2026-06-04",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "mynrd/capcut_mcp",
+    "category": "editor",
+    "what": "Lets an agent edit CapCut desktop projects by rewriting their project files, with trimming, splitting, silence removal, captions, keyframes, masks and chroma key.",
+    "input": "Video and audio files or existing CapCut projects plus an edit request",
+    "output": "An edited CapCut project to open and export in CapCut, plus rough preview renders",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Built for CapCut desktop 8.3.0 on Windows; macOS is untried and versions from 10 on are refused. Close the project in CapCut before editing, and export from CapCut because previews are low resolution. Built-in text-to-speech works on Windows only. CapCut's own AI features are not available. Optional speech package for captions.",
+    "stars": 5,
+    "pushed": "2026-11-22",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "yabdulaziz2009-dev/capcut-mcp",
+    "category": "editor",
+    "what": "Lets an agent read your CapCut International projects over MCP, restyle every caption at once, import SRT subtitles and place rendered transparent overlays such as lower thirds on a new track.",
+    "input": "An existing CapCut International project, plus an optional SRT file",
+    "output": "The same CapCut project with restyled captions, imported subtitles or overlay tracks added",
+    "needs": [
+      "node",
+      "ffmpeg",
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Marked early status and checked by hand only on CapCut 9.1.0 for Windows. It reads and writes CapCut's private project files, so back up projects first and close CapCut before writing. JianYing is not supported. FFmpeg is required for overlays, and the overlay renderer pulls a headless browser of several hundred MB. It cannot use CapCut's cloud AI features, and it does not set caption font or position.",
+    "stars": 3,
+    "pushed": "2026-11-03",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "Msh4i/ccut",
+    "category": "engine",
+    "what": "Runs a free desktop video editor with GPU effects, filters, local captions and beat-synced cuts, and exposes the timeline to an AI assistant through a built-in MCP server.",
+    "input": "Video clips and music on the editor timeline",
+    "output": "An edited video exported from the desktop app",
+    "needs": [
+      "desktop-app",
+      "gpu",
+      "node"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "MCP server is part of the desktop app only and uses a local token. Windows installer is a pre-release and not code-signed; Linux must be built from source; macOS builds are on the roadmap. Whisper, Demucs and cutout models are downloaded on first use. Built on OpenCut.",
+    "stars": 3,
+    "pushed": "2026-10-15",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "Rajbagus/rabbitorial-capcut-mcp",
+    "category": "editor",
+    "what": "Lets an agent build CapCut projects by adding video, audio, images, text, subtitles, effects and keyframes, then opens them in the CapCut desktop app.",
+    "input": "A request to the agent plus local media files",
+    "output": "A CapCut draft project that opens in CapCut",
+    "needs": [
+      "python",
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Modified copy of CapCutAPI with the remote endpoints turned off, as stated in the README. Works on Windows or macOS. README has an AI-assisted setup step plus a manual install.py script.",
+    "stars": 2,
+    "pushed": "2026-07-05",
+    "license": "Apache-2.0",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "baizo7/capcut_MCP_server-",
+    "category": "editor",
+    "what": "Lets an AI assistant create CapCut projects, import clips, add subtitles and audio, and trim timeline segments by editing CapCut's draft files directly.",
+    "input": "A request to the assistant plus local video and audio files",
+    "output": "A CapCut draft project to open in CapCut",
+    "needs": [
+      "python",
+      "desktop-app"
+    ],
+    "works_with": [
+      "cursor",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "CapCut does not reload an open project, so you must return to the home screen and reopen it to see changes. On Windows with Microsoft Store Python, drafts may be hidden from CapCut unless the drafts folder path is changed. README setup examples are for Claude Desktop, Cursor and Gemini.",
+    "stars": 2,
+    "pushed": "2026-06-04",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "batuhantncr16/capcut-mcp",
+    "category": "editor",
+    "what": "Lets Claude cut clips, add B-roll, captions, effects, keyframes and music into a real CapCut project, guided by a bundled short-form editing skill.",
+    "input": "A request to Claude plus local video, audio and optional SRT files",
+    "output": "A CapCut project (native draft or FCPXML) to review and export in CapCut",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code",
+      "mcp"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "Installs as a Claude Code plugin with two commands; first start sets up a Python environment and fetches VectCutAPI, which takes about a minute and needs git. Tested on macOS with CapCut 9.8; Windows needs the drafts path set by hand. The README also exists in Turkish.",
+    "stars": 2,
+    "pushed": "2026-11-21",
+    "license": "Apache-2.0",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "bchenner/capcut-mcp",
+    "category": "editor",
+    "what": "Lets coding agents assemble vertical CapCut projects with background removal, music ducking, punch-in zooms, karaoke captions and audio cleanup on the local timeline.",
+    "input": "A request to the agent plus video, voiceover, music and word-timed transcripts",
+    "output": "A CapCut draft project, plus an optional FFmpeg preview proxy MP4",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code",
+      "cursor",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Needs CapCut Desktop 8.5 or newer on Windows or macOS. The neural voice isolation mode installs extra Python packages and uses Demucs. Background removal runs inside CapCut when the project is opened or exported.",
+    "stars": 2,
+    "pushed": "2026-09-11",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "dr-ashraf-s-MCP-LABS/video-editor-mcp",
+    "category": "engine",
+    "what": "Gives Claude ffmpeg-based tools to trim, merge, crop, color grade, stabilize, caption, beat-sync and re-cut footage to match a reference reel.",
+    "input": "Local video files or links, plus a chat request",
+    "output": "Edited MP4 files and optional SRT subtitles",
+    "needs": [
+      "ffmpeg",
+      "python"
+    ],
+    "works_with": [
+      "claude-code",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Whisper base model (about 150 MB) downloads on first caption use. The share_file tool uploads a result to a public file host to create a link. DaVinci Resolve and CapCut tools are optional and only active when those apps are installed.",
+    "stars": 2,
+    "pushed": "2026-08-19",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "drhema/mcp-cut",
+    "category": "editor",
+    "what": "Builds CapCut projects for macOS from an agent, with tools to place clips, trim and move segments, remove time ranges, cut silences and repeated takes, and add styled captions.",
+    "input": "A request to the agent plus local or URL media, audio and SRT files",
+    "output": "A CapCut draft project to open in CapCut",
+    "needs": [
+      "python",
+      "desktop-app",
+      "mac"
+    ],
+    "works_with": [
+      "claude-code",
+      "cursor",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Tested against CapCut for macOS 8.5. Built-in CapCut filters, effects, transitions and Pro caption templates are not supported yet. Smart cut relies on captions auto-generated inside CapCut. Server runs locally over HTTP on port 5656.",
+    "stars": 3,
+    "pushed": "2026-05-08",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "furkancavlak/claude-edit-yarisi",
+    "category": "editor",
+    "what": "Provides a fixed and extended CapCut MCP server with a reels skill, so an agent can build and edit CapCut projects, alongside notes from a Claude edit comparison.",
+    "input": "A request to the agent plus raw video clips",
+    "output": "A CapCut draft project for a person to review and export",
+    "needs": [
+      "ffmpeg",
+      "node",
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "README is in Turkish; the agent instructions are in English. License is a custom MIT variant that requires credit to the author when you share it publicly; read it before reuse. Setup asks you to prepare one template project in CapCut first. Works on Windows or macOS.",
+    "stars": 2,
+    "pushed": "2026-11-24",
+    "license": "See repo",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "goransmoljanovic015-cell/capcut-mcp-server",
+    "category": "editor",
+    "what": "Lets Claude drive CapCut or Jianying editing by creating drafts and adding video, audio, text, subtitles, effects, stickers and keyframes through a local backend.",
+    "input": "A request to Claude plus local media and SRT files",
+    "output": "A draft folder you copy into CapCut's drafts directory",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "node",
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Does not include its backend: you must clone and run VectCutAPI separately and keep it running. The generated draft folder must be copied into CapCut's drafts folder by hand. Not usable from Cowork without a public HTTPS deployment.",
+    "stars": 2,
+    "pushed": "2026-08-05",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "simopa/capcut-mcp-kit",
+    "category": "editor",
+    "what": "Lets an agent transcribe footage locally, cut pauses, add synced subtitles, ducked music, titles and camera moves, and save a CapCut project that can also edit existing projects.",
+    "input": "Raw footage or an existing CapCut project plus a chat request",
+    "output": "A CapCut desktop project to open, adjust and export",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "node",
+      "desktop-app",
+      "mac"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "cursor",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "macOS with CapCut 9.1 only; Windows is untested. About 3 GB of downloads for Whisper packages and model. Status is version 0.8. CapCut must be restarted to show a new project, and saving waits until CapCut is closed.",
+    "stars": 3,
+    "pushed": "2026-11-14",
+    "license": "See repo",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "FullFran/vertir",
+    "category": "shorts",
+    "what": "Lets an agent turn a talking-head clip and its word-level transcript into a vertical 9:16 short by cutting filler and silences, reframing, adding word-highlight subtitles and rendering with FFmpeg.",
+    "input": "A source video plus a transcript file with word timings",
+    "output": "A 9:16 MP4 and a proxy render, plus an editable timeline file",
+    "needs": [
+      "ffmpeg",
+      "python"
+    ],
+    "works_with": [
+      "claude-code",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "README is in Spanish. You supply the transcript yourself as a words.json file. The README says B-roll, logo, intro/outro and loudness stages are planned or still being added. CapCut export is optional and needs the separate capcut-cli tool and Node 18 or newer.",
+    "stars": 2,
+    "pushed": "2026-08-31",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "alfredang/LahLahVideo",
+    "category": "engine",
+    "what": "Gives an agent a local CapCut-style timeline editor it can drive over MCP to trim, split, add transitions, captions and music to your clips and export MP4s for TikTok or YouTube.",
+    "input": "Video clips, photos and music you import, or a lahlah-edit.json hand-off file",
+    "output": "An edited project and an MP4 export (720p to 4K)",
+    "needs": [
+      "desktop-app",
+      "node",
+      "ffmpeg"
+    ],
+    "works_with": [
+      "claude-code",
+      "mcp"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "The main workflow assembles clips made in Higgsfield, though any imported clips can be edited, and the repo also holds a separate topic-to-video generator. Auto-captions need your own OpenAI key. FFmpeg is bundled with the app. The Windows installer is unsigned. License is custom; read it before company use.",
+    "stars": 2,
+    "pushed": "2026-11-13",
+    "license": "See repo",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "gAlexander77/openframe",
+    "category": "engine",
+    "what": "Provides a desktop video editor with 156 MCP tools so an agent can import, cut, caption, color, add music and export a project while you watch the timeline change.",
+    "input": "Video, audio and image files in an OpenFrame project",
+    "output": "An edited project exported as H.264, HEVC, AV1 or VP9 video, including vertical versions",
+    "needs": [
+      "desktop-app",
+      "node"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "There is no packaged release yet; you build it from source with Node.js, Rust and the Tauri prerequisites. FFmpeg on your PATH is optional and adds media formats. Local AI models for speech, background removal and the assistant run on your computer. License is GPL-3.0. The README says it was written mostly by AI coding agents.",
+    "stars": 2,
+    "pushed": "2026-12-12",
+    "license": "GPL-3.0",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "coreselfmastery/FUNCUT",
+    "category": "engine",
+    "what": "Offers a Linux desktop video editor with a built-in MCP server and an editing skill, so an agent can transcribe, cut, caption, add motion, music and effects to your footage and export it.",
+    "input": "Video and audio files in a project on your Linux machine",
+    "output": "An editable timeline and a rendered video",
+    "needs": [
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Linux only (x86_64 and aarch64). Fork of jub0t/Concat with an added agent layer. License is AGPL-3.0. Local AI models download on first use. The window uses Vulkan; without a GPU it falls back to software rendering, which is slower. It also has a one-click mode that starts a faceless video from a script. The bundled skill file is in Chinese.",
+    "stars": 2,
+    "pushed": "2026-12-12",
+    "license": "AGPL-3.0",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "oknehcvark/capcut-mcp",
+    "category": "editor",
+    "what": "Lets an agent build CapCut desktop projects from your clips by adding video with trims and transitions, audio with fades, text, captions, effects and keyframes, then saving the draft into CapCut.",
+    "input": "Video, audio and image files plus SRT or text for captions",
+    "output": "A CapCut draft project that opens in CapCut desktop",
+    "needs": [
+      "python",
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Fork of sun-guannan/VectCutAPI with added tools and fixes. Tested by the author on macOS with CapCut 9.8 and 9.9; the README says Windows is not tested yet. CapCut must be closed before saving a draft. Setup means cloning the repo and copying a config file. License is Apache-2.0.",
+    "stars": 1,
+    "pushed": "2026-12-03",
+    "license": "Apache-2.0",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "yuta-okkotsu-007/Capcut_mcp",
+    "category": "editor",
+    "what": "Lets an agent drive CapCut Desktop on Windows through screen automation to create a project, import media, arrange clips, add text, subtitles, transitions and music, and export.",
+    "input": "Video, audio and image files on a Windows PC with CapCut Desktop",
+    "output": "An edited CapCut project exported as a video",
+    "needs": [
+      "python",
+      "desktop-app"
+    ],
+    "works_with": [
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Windows 10 or 11 only. It controls the CapCut window with PyAutoGUI and OpenCV, so you need to edit config.json with your CapCut path. The README is written for OpenCode and gives no license; the repo has no license file. Subtitles are described as generated with Whisper.",
+    "stars": 1,
+    "pushed": "2026-11-21",
+    "license": "See repo",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "elliotttate/SpliceKit",
+    "category": "editor",
+    "what": "Adds an MCP server of about 200 tools to a patched copy of Final Cut Pro so an agent can read the timeline, blade, retime, remove silences, color, add effects and export.",
+    "input": "Your footage and projects inside Final Cut Pro",
+    "output": "Edits made live in the Final Cut Pro timeline, then exported by Final Cut Pro",
+    "needs": [
+      "desktop-app",
+      "mac",
+      "python"
+    ],
+    "works_with": [
+      "claude-code",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Needs Final Cut Pro. The installer makes a copy of Final Cut Pro in your home Applications folder, injects code into it and re-signs it. The README says this repo is maintained slowly and points to a more active SpliceKit v4 fork on FCP Cafe. The Command Palette uses Apple Intelligence on supported Macs.",
+    "stars": 244,
+    "pushed": "2026-11-25",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "DareDev256/fcp-mcp-server",
+    "category": "editor",
+    "what": "Lets an agent read and edit Final Cut Pro timelines through exported FCPXML files, cutting silences, splitting clips, adding markers, editing from a transcript and checking each cut against the source media.",
+    "input": "An FCPXML file exported from Final Cut Pro, plus its media",
+    "output": "Edited FCPXML you import back into Final Cut Pro, with each change journaled and undoable",
+    "needs": [
+      "python",
+      "desktop-app",
+      "mac",
+      "ffmpeg"
+    ],
+    "works_with": [
+      "claude-code",
+      "mcp"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "Needs Final Cut Pro for Mac. FFmpeg is optional but required for silence removal and preview frames. Local Whisper transcription, beat detection and scene detection are optional extras. The optional B-roll generation tool uses an outside provider and asks for confirmation under a per-call cost cap.",
+    "stars": 186,
+    "pushed": "2026-12-14",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "AFangTeam/chatcut-to-fcpxml",
+    "category": "editor",
+    "what": "Turns a ChatCut timeline into an editable Final Cut Pro project that keeps cuts, zoom keyframes, audio levels and captions.",
+    "input": "A ChatCut project, or a manifest file you write yourself",
+    "output": "FCPXML project file to import into Final Cut Pro",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Reads the timeline through ChatCut's MCP tools; the README does not say whether ChatCut is free. Shaders, LUTs and plugin transitions do not carry over, and captions use Final Cut's own caption style. The conversion scripts run without Final Cut, but importing the result needs it. README also has a Chinese version.",
+    "stars": 11,
+    "pushed": "2026-11-26",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "JackLee992/invisible-cut-auto-editor",
+    "category": "editor",
+    "what": "Guides a Codex agent through planning and assembling a rough cut in Final Cut Pro using editing principles from a book, with a manifest check before any timeline change.",
+    "input": "Source media and an edit brief",
+    "output": "Validated edit manifest and a rough cut in Final Cut Pro",
+    "needs": [
+      "python",
+      "desktop-app",
+      "mac"
+    ],
+    "works_with": [
+      "codex",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Needs a separately installed SpliceKit MCP server and a patched copy of Final Cut Pro; the README lists the author's own file paths as the example setup. No license file.",
+    "stars": 1,
+    "pushed": "2026-07-06",
+    "license": "See repo",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "Poechant/final-cut-pro-cli",
+    "category": "editor",
+    "what": "Lets an agent create Final Cut Pro libraries, events and projects, import media, and add, cut, move, trim and delete timeline clips through a command line or MCP server.",
+    "input": "Video files and commands naming a library, event and project",
+    "output": "Final Cut Pro library with a rough-cut timeline",
+    "needs": [
+      "python",
+      "desktop-app",
+      "mac"
+    ],
+    "works_with": [
+      "claude-code",
+      "cursor",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Needs Final Cut Pro 10.7 or newer. Version 0.1: subtitle commands are reserved but not implemented, and exporting a movie is not available from the tool, so export is done by hand in Final Cut Pro.",
+    "stars": 6,
+    "pushed": "2026-05-27",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "WUHAO19831214/fcp-teaching-editor-mcp",
+    "category": "cut",
+    "what": "Transcribes Chinese teaching videos locally, proposes pauses, filler words and repeats to cut for a person to approve, and exports a Final Cut Pro project with matching captions.",
+    "input": "One teaching video recording",
+    "output": "FCPXML project, SRT captions and an HTML review report",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "desktop-app"
+    ],
+    "works_with": [
+      "codex",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Built for Chinese-language teaching videos. First run downloads a speech recognition model, small by default. Tested on macOS with Apple Silicon; Windows is not verified. Final Cut Pro is needed to import the project and export the movie. README is mostly in Chinese with an English intro.",
+    "stars": 1,
+    "pushed": "2026-10-04",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "dreliq9/fcp-mcp",
+    "category": "editor",
+    "what": "Lets an agent inspect, repair and edit Final Cut Pro project files, with a review and approval step before changes are saved, and optionally hand the result to Final Cut Pro.",
+    "input": "FCPXML project files and media",
+    "output": "Edited FCPXML project handed off to Final Cut Pro",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "desktop-app",
+      "mac"
+    ],
+    "works_with": [
+      "claude-code",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Needs macOS 15.6 or later with Final Cut Pro. Apple Compressor is optional. The default profile does not change a live Final Cut Pro session or files without approval.",
+    "stars": 17,
+    "pushed": "2026-10-12",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "elliotttate/finalcutpro-mcp",
+    "category": "editor",
+    "what": "Lets an agent control a running Final Cut Pro, including cutting, trimming, effects, color, captions and retiming, through AppleScript and menu automation.",
+    "input": "Commands from an agent against an open Final Cut Pro project",
+    "output": "Edited timeline in Final Cut Pro",
+    "needs": [
+      "node",
+      "desktop-app",
+      "mac"
+    ],
+    "works_with": [
+      "claude-code",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Needs macOS 15.6 or later, Final Cut Pro 12 and Accessibility permission for System Events. Setup involves editing a config file. No license file.",
+    "stars": 18,
+    "pushed": "2026-03-19",
+    "license": "See repo",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "morshoto/framekit",
+    "category": "engine",
+    "what": "Lets MCP agents register local media, review a rough-cut plan before it is applied, and produce an MP4 and a Final Cut Pro FCPXML file.",
+    "input": "Local video files",
+    "output": "MP4 render and FCPXML file",
+    "needs": [
+      "node"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Installed as a Codex plugin; Claude Code setup is in the docs. Analysis uses configured providers, and the README does not say which are paid. Live Final Cut Pro control needs a separate Workflow Extension, native publishing is experimental, and the README says imports into Final Cut Pro are not guaranteed. No license file.",
+    "stars": 13,
+    "pushed": "2026-12-15",
+    "license": "See repo",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "teemukinos/creator-studio-mcp",
+    "category": "editor",
+    "what": "Lets an agent drive Apple creative apps on a Mac, including building a Final Cut Pro rough cut from clips, importing FCPXML, and transcoding with Compressor.",
+    "input": "Media files and commands from an agent",
+    "output": "Final Cut Pro timeline, transcoded files, and other app documents",
+    "needs": [
+      "node",
+      "desktop-app",
+      "mac"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Covers many apps (Keynote, Pixelmator Pro, Logic Pro, Blender and others); video editing is one part of it. Needs macOS, Accessibility permission, and your own copies of the Apple apps, which are a paid subscription bundle. Node.js 22 or later.",
+    "stars": 2,
+    "pushed": "2026-11-14",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "xhj-cloud/capcut-mcp",
+    "category": "editor",
+    "what": "Looks through a video with a local vision model, picks highlight segments, and writes them as a JianYing Pro (CapCut Pro) draft or a Final Cut Pro project.",
+    "input": "Local video files",
+    "output": "JianYing Pro draft or FCPXML project, plus cut clips",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "desktop-app"
+    ],
+    "works_with": [
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Needs a vision model served locally (LM Studio or another OpenAI-compatible endpoint) for the analysis features. JianYing needs a C++ compiler on first run on macOS. Final Cut Pro tools work on Mac only. The tool writes project files and does not render the final video. README is mostly in Chinese with an English summary.",
+    "stars": 1,
+    "pushed": "2026-12-08",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "abdulfatiraziz/fcp-mcp",
+    "category": "editor",
+    "what": "Lets an agent build Final Cut Pro timelines from your clips, import them, read them back clip by clip, and drive the app's menus and exports on a Mac.",
+    "input": "Video and audio files plus a plain-language edit request (cut points, markers, B-roll and music placement)",
+    "output": "A new Final Cut Pro project imported from validated FCPXML, plus timeline read-backs and exports",
+    "needs": [
+      "mac",
+      "desktop-app",
+      "python",
+      "ffmpeg"
+    ],
+    "works_with": [
+      "claude-code",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "macOS only, and Final Cut Pro must be installed. Setup is a git clone, uv sync and registering the MCP server by path. It needs Automation and Accessibility permissions, and Screen Recording for screenshots. Imports always add a new project and never change an existing one. The README says the Share export tool is not yet tested live. Also includes a Claude Code skill for match-cut and overlay effects.",
+    "stars": 1,
+    "pushed": "2026-11-06",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "alyssasworld/edit-twin-mcp",
+    "category": "editor",
+    "what": "Rough-cuts an open Final Cut Pro project by removing retakes, filler words and dead air, applies your saved color look and dialogue sound, adds word-timed captions, and returns a new project.",
+    "input": "An open Final Cut Pro project with speech footage",
+    "output": "A new Final Cut Pro project with the rough cut, plus optional captions as titles and an SRT file",
+    "needs": [
+      "mac",
+      "desktop-app",
+      "python",
+      "ffmpeg"
+    ],
+    "works_with": [
+      "claude-code"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "macOS only, with Final Cut Pro, Homebrew and a Claude subscription or API key. The installer script sets up ffmpeg, uv, Python packages and the skills, and needs about 3 GB of disk. The first transcription downloads a speech model from Hugging Face (about 1.5 GB for Whisper). Shows its cut plan and waits for approval. The original project is not changed. It also learns your style from your hand edits.",
+    "stars": 0,
+    "pushed": "2026-12-06",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "kks0488/fcp-mcp",
+    "category": "editor",
+    "what": "Lets an agent read Final Cut Pro timelines, trim, split, reorder, delete and retime clips, add markers and transitions, check for gaps and flash frames, and import the result back into the app.",
+    "input": "An exported Final Cut Pro timeline (FCPXML) and a plain-language edit request",
+    "output": "A new modified FCPXML file validated against Apple's DTD, plus timeline analysis and a quality-check score",
+    "needs": [
+      "mac",
+      "desktop-app",
+      "node"
+    ],
+    "works_with": [
+      "claude-code",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "macOS only. Final Cut Pro 10.6 or later is needed for live control, GUI automation and DTD validation; the file-based tools work without the app running. Setup is npm install, npm run build and registering the server by path. The menu automation needs Accessibility permission. Edits write a new file and never touch the original. A Korean README is also provided.",
+    "stars": 0,
+    "pushed": "2026-10-31",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "msfbeast/cutsmith",
+    "category": "cut",
+    "what": "Detects silence and loudness in recordings, then builds a new Final Cut Pro rough cut with the silences removed, per-track sync offsets, loudness-matched gain, glitch fixes and chunked captions.",
+    "input": "Podcast or interview recordings and an existing Final Cut Pro timeline (FCPXML), plus optional SRT captions",
+    "output": "A new FCPXML project that imports into Final Cut Pro, plus silence, loudness and glitch reports",
+    "needs": [
+      "mac",
+      "desktop-app",
+      "node",
+      "ffmpeg"
+    ],
+    "works_with": [
+      "claude-code",
+      "cursor",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "macOS only. Final Cut Pro 10.6 or later is needed only for the import and export tools. Setup is a git clone, npm install and build, then registering the server by path. Originals are never modified. The README lists limits: round-tripping complex timelines is lossy, captions are Basic Text titles with evenly spread word timing, and drop-frame timecode is not yet mapped.",
+    "stars": 0,
+    "pushed": "2026-11-10",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "nrh2855/fcpkit-mcp",
+    "category": "editor",
+    "what": "Turns a Final Cut Pro timeline into a compact text brief an agent can read and edit, checks transitions, effects and media links before import, and writes the changes to a new FCPXML file.",
+    "input": "An exported Final Cut Pro timeline (.fcpxml or .fcpxmld)",
+    "output": "A text brief, check reports and filmstrips, plus a new edited FCPXML file validated against Apple's DTD",
+    "needs": [
+      "mac",
+      "desktop-app",
+      "python"
+    ],
+    "works_with": [
+      "claude-code",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "macOS only, with Final Cut Pro installed for DTD validation and import. Alpha release (0.1.0). Python standard library only; ffmpeg is needed only for pictures and loudness checks. Edits are limited to small changes such as caption text, timing, lane, volume and deletions. The README describes the MCP server as read-only yet lists a brief-apply tool, so check which tools can write.",
+    "stars": 0,
+    "pushed": "2026-10-22",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "mikagosz/SpliceKit-FCP11",
+    "category": "editor",
+    "what": "Lets an agent edit an open Final Cut Pro 11.2 project over MCP, with 73 tools covering clip editing, transcript-based cuts, captions, export, dialogs and Magnetic Mask.",
+    "input": "An open Final Cut Pro 11.2 project and a plain-language edit request",
+    "output": "Edits applied live inside Final Cut Pro, plus transcripts and exports",
+    "needs": [
+      "mac",
+      "desktop-app",
+      "python"
+    ],
+    "works_with": [
+      "claude-code",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "A modified edition of elliotttate/SpliceKit, for Final Cut Pro 11.2 on Apple Silicon only; 12.x is not tested. Setup copies Final Cut Pro, injects a library into the copy and re-signs it with your own code-signing certificate, which needs Xcode and Python 3.10 or later. It removes upstream telemetry. Code comments are partly in Polish. Optional on-device transcription builds a Swift tool and downloads a model.",
+    "stars": 0,
+    "pushed": "2026-10-17",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "AlessandroB1989/fcp-live",
+    "category": "editor",
+    "what": "Lets an agent drive Final Cut Pro to import a clip, place brand-styled titles, add a voice-over lane and capture the viewer to check each frame.",
+    "input": "A video clip, a brand kit file and a short spec or brief",
+    "output": "A Final Cut Pro project with titles and audio, ready to export from the app",
+    "needs": [
+      "desktop-app",
+      "mac",
+      "python"
+    ],
+    "works_with": [
+      "claude-code",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Needs macOS 14+, Final Cut Pro 12, Xcode and an Apple Development signing identity. The default engine (Raccord) is a separate sibling project that is not in this repo; the repo's own SpliceKit path patches a copy of Final Cut Pro. Export stays manual. Caption styling and 16:9 calibration are listed as unfinished.",
+    "stars": 0,
+    "pushed": "2026-09-30",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "rhinorescuejason-cpu/video-edl-nle-mcp",
+    "category": "editor",
+    "what": "Turns a JSON cut list for a source video into a CMX 3600 EDL or FCPXML timeline for DaVinci Resolve, Premiere Pro or Final Cut Pro, and can draft a cut list from SRT or VTT captions.",
+    "input": "A JSON edit decision list or SRT/VTT captions, plus the source video name",
+    "output": "EDL or FCPXML timeline files, YouTube chapter timestamps and a shot sheet",
+    "needs": [
+      "node"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "cursor",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Does not cut or render video itself; it writes timeline files that you import into an editor. The README links to the author's other tools and a web converter.",
+    "stars": 0,
+    "pushed": "2026-12-15",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "nrh2855/multicam-audio-sync",
+    "category": "editor",
+    "what": "Lets an agent line up several camera recordings of the same event by audio, then writes a Final Cut Pro multicam FCPXML with frame-matched video files.",
+    "input": "Two or more recordings of one event, with one named as the main camera",
+    "output": "Synced video files, a multicam FCPXML for Final Cut Pro and a sync report",
+    "needs": [
+      "desktop-app",
+      "mac",
+      "ffmpeg"
+    ],
+    "works_with": [
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "macOS only; the app and MCP helper are built from source with Swift scripts. FFmpeg is used only as a fallback decoder. README is in Korean, with MCP docs in English. Original files are not modified.",
+    "stars": 0,
+    "pushed": "2026-12-08",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "terumitt-dev/scissaihands",
+    "category": "editor",
+    "what": "Finds highlight moments in footage from audio peaks and motion, then builds a draft Final Cut Pro FCPXML with cuts, slow motion, zooms, titles and markers that a person finishes in the editor.",
+    "input": "A video file and optionally an earlier FCPXML project to copy styles from",
+    "output": "A new draft FCPXML to import into Final Cut Pro",
+    "needs": [
+      "desktop-app",
+      "mac",
+      "python",
+      "ffmpeg"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Needs macOS and Final Cut Pro. Marked in development; the example is softball footage. The plan step needs human approval before the draft is built. The repo has no license file. README is in Japanese.",
+    "stars": 0,
+    "pushed": "2026-12-14",
+    "license": "See repo",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "hey-jian-wei/jianying-mcp",
+    "category": "editor",
+    "what": "Lets an agent build a Jianying (CapCut China) draft by adding video, audio and text segments, transitions, filters, masks and keyframes to tracks.",
+    "input": "Local video and audio files or URLs, plus the agent's instructions",
+    "output": "A Jianying draft project to open and export in Jianying",
+    "needs": [
+      "desktop-app",
+      "python"
+    ],
+    "works_with": [
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Needs Python 3.13 and uv, and two folder paths set in the MCP config. The README names Apache 2.0 but the repo has no license file. Last pushed August 2025. README is in Chinese.",
+    "stars": 350,
+    "pushed": "2025-08-22",
+    "license": "See repo",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "Xanthus-Sanslab/jianying-ai-mcp",
+    "category": "editor",
+    "what": "Lets an agent read a video's captions and sample frames, then build, copy or batch-produce Jianying drafts from a compact edit list or a reference draft.",
+    "input": "Local or online videos, a reference draft or an edit list",
+    "output": "Jianying draft projects (dry run by default)",
+    "needs": [
+      "desktop-app",
+      "python",
+      "ffmpeg"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Windows Jianying Pro 10.0.5.13816 is the tested version; other versions may differ. Reading encrypted drafts needs a locally built helper. Whisper transcription with a Groq or OpenAI key is optional and uploads audio. No export. The repo has no license file. README is in Chinese.",
+    "stars": 21,
+    "pushed": "2026-08-17",
+    "license": "See repo",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "18700922076/jianying-ai-mcp",
+    "category": "editor",
+    "what": "Lets an agent read a video's captions and sample frames, then build, copy or batch-produce Jianying drafts, with an option to render finished clips locally through FFmpeg.",
+    "input": "Local or online videos, a reference draft or an edit list",
+    "output": "Jianying draft projects, or an MP4 rendered by the included FFmpeg scripts",
+    "needs": [
+      "desktop-app",
+      "python",
+      "ffmpeg"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Windows Jianying Pro 10.0.5.13816 is the tested version. Appears to extend the Xanthus-Sanslab/jianying-ai-mcp code with a food-visit skill and FFmpeg render scripts. The render script uses NVENC by default and needs an edit for non-NVIDIA machines. Whisper transcription with a Groq or OpenAI key is optional and uploads audio. The repo has no license file. README is in Chinese.",
+    "stars": 2,
+    "pushed": "2026-11-01",
+    "license": "See repo",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "Capricornus-joe/jianying-local-mcp",
+    "category": "editor",
+    "what": "Lets an agent assemble Jianying drafts on a Mac with shot ordering, trims, SRT subtitles, keyframe animation and batch edits.",
+    "input": "Local videos and photos, plus SRT subtitles",
+    "output": "Jianying draft versions to preview and export in Jianying",
+    "needs": [
+      "desktop-app",
+      "mac",
+      "python"
+    ],
+    "works_with": [
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Mac draft compatibility is still being tested. It edits only plans it created, saves each change as a new version, and cannot decrypt or rewrite existing projects. No automatic export. README is in Chinese, with an English version.",
+    "stars": 17,
+    "pushed": "2026-09-18",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "ZhangYukwiver/JianYingAPI",
+    "category": "editor",
+    "what": "Exposes Windows Jianying through a local HTTP and MCP interface so an agent can build timelines with clips, subtitles, effects and keyframes, and write them to the draft box.",
+    "input": "Local media files, SRT subtitles and API or MCP calls",
+    "output": "Jianying draft files written to the draft box",
+    "needs": [
+      "desktop-app",
+      "python",
+      "ffmpeg"
+    ],
+    "works_with": [
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Windows only and described as experimental. Jianying must be closed before drafts are written. It does not export video or generate captions from speech. Some features read the Jianying window with OCR. The root has no license file. README is in Chinese.",
+    "stars": 3,
+    "pushed": "2026-10-23",
+    "license": "See repo",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "jedliuai/jianying-mcp",
+    "category": "editor",
+    "what": "Lets an agent open an existing Jianying project, copy it and add sound-effect tracks timed to the subtitles, keeping the original tracks and edits.",
+    "input": "An existing Jianying project and local or cached sound effects",
+    "output": "A copy of the project with editable sound-effect tracks",
+    "needs": [
+      "desktop-app",
+      "python"
+    ],
+    "works_with": [
+      "codex",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Windows only, tested with Jianying 11.5. Setup runs a PowerShell script with install paths, and the Codex plugin route needs the Codex CLI. No export; the copy is registered after Jianying is closed. The repo has no license file. README is in Chinese and starts with an advertisement for a third-party service.",
+    "stars": 7,
+    "pushed": "2026-12-05",
+    "license": "See repo",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "antianqi/jianying-plugin",
+    "category": "editor",
+    "what": "Lets an agent color-grade video and render it as a 10-bit file with the original audio, and read, patch and render JianYing drafts, including cutting spoken-word footage from a subtitle file.",
+    "input": "A video file or a JianYing draft, plus grading settings or an instruction",
+    "output": "A graded 10-bit MP4 or an edited JianYing draft with a verification report",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "node",
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Windows only. The README says it needs JianYing 11.6 running for draft features, Node 22 or newer, Python 3.9 or newer, FFmpeg 6.0 and a JYAI_HOME path to a separate toolchain. README is in Chinese.",
+    "stars": 2,
+    "pushed": "2026-10-24",
+    "license": "Apache-2.0",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "yufeiyufei888/jianying-MCP",
+    "category": "editor",
+    "what": "Lets an agent build and patch JianYing drafts from your existing footage, adding background music, transitions and mapped subtitles, with a preview before any change is written.",
+    "input": "Existing video clips, a reviewed clip list or a JianYing draft, local music and optional SRT files",
+    "output": "New or patched JianYing drafts saved as copies, with a verification result",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "desktop-app"
+    ],
+    "works_with": [
+      "codex",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Windows only; tested against JianYing 11.5.0.14471. Production writes stay blocked until you finish local acceptance tests. It needs a third-party backend and format converter that are not included. It does not do speech recognition or automatic export. README is in Chinese.",
+    "stars": 1,
+    "pushed": "2026-10-04",
+    "license": "Apache-2.0",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "Ppppan9/jianying-mcp",
+    "category": "editor",
+    "what": "Lets an agent assemble JianYing Pro drafts from existing video, audio and images, adding clips, subtitles and background music, with checks that reject overlapping clips or out-of-range cuts.",
+    "input": "Local video, audio and image files and a script or subtitle text",
+    "output": "A JianYing draft project you open and export by hand, plus an SRT export",
+    "needs": [
+      "ffmpeg",
+      "node",
+      "desktop-app"
+    ],
+    "works_with": [
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Runs on macOS and Windows. Export is manual inside JianYing. The README describes it as a MiniMax Code plugin or a standalone MCP server and has no Claude Code install steps. Build with npm for standalone use.",
+    "stars": 1,
+    "pushed": "2026-10-21",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "daaimengermengzhu/jianying-assets-handsfree",
+    "category": "editor",
+    "what": "Lets an agent edit encrypted JianYing drafts in the background, swapping subtitles and assets, adding official library effects and music, and exporting an MP4 with levelled loudness.",
+    "input": "An existing JianYing draft or source clips plus search keywords for library assets",
+    "output": "An edited draft in a new folder and an exported MP4",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Windows only; verified only on JianYing 11.5.0.14471 and it must be running and signed in. Voice-over and online assets make real requests that may use account credits. It needs the separate jy-draftc tool. Automatic subtitle recognition is not connected. README is in Chinese.",
+    "stars": 1,
+    "pushed": "2026-10-21",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "SiLeDeAnSha/jianying-auto",
+    "category": "editor",
+    "what": "Lets an agent build JianYing Pro drafts from your clips, with cuts, subtitles, transitions, filters, keyframes and background music, screening out poor takes first and driving the app for export.",
+    "input": "Video clips and an edit plan or brief",
+    "output": "A JianYing draft and an exported video",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Runs on macOS (Apple Silicon) and Windows 10 or 11, and needs JianYing Pro 11.8 or newer. The install scripts add pinned Python packages and the cua-driver tool. The footage screener can call an outside model API. README is in Chinese.",
+    "stars": 1,
+    "pushed": "2026-12-14",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "wanghao198822/jianying-mcp",
+    "category": "editor",
+    "what": "Lets an agent drive JianYing Pro on a Mac through its interface to assemble source clips with subtitles, effects and transitions, then export, and writes a report of each run.",
+    "input": "Local video clips, subtitle text and an edit plan",
+    "output": "An edited JianYing project, an exported video and an HTML, Markdown and JSON report",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "desktop-app",
+      "mac"
+    ],
+    "works_with": [
+      "claude-code",
+      "cursor",
+      "codex",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Experimental beta. Apple Silicon Macs only, JianYing Pro 11.8 or newer, and macOS Accessibility permission. Paid effects are blocked by default. License is MPL-2.0 for the main code and Apache-2.0 for parts under the native folder.",
+    "stars": 0,
+    "pushed": "2026-12-06",
+    "license": "MPL-2.0",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "Kesaramb/hirean-ai-mcp",
+    "category": "editor",
+    "what": "Lets an agent build CapCut or JianYing drafts from existing clips, adding video, audio, text, subtitles, effects and keyframes through a local backend, to finish and export in the app.",
+    "input": "Video, audio and image files and an edit brief",
+    "output": "An editable CapCut or JianYing draft",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Needs the separate VectCutAPI backend running in its own terminal. Export happens by hand inside CapCut or JianYing. Includes a skill that cuts a trimmed Shark Tank episode into a story video and uses Remotion for overlays. No license file in the repo.",
+    "stars": 0,
+    "pushed": "2026-09-28",
+    "license": "See repo",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "sdjvhbuw/jianying-draft-mcp",
+    "category": "editor",
+    "what": "Lets an agent read and edit JianYing draft files through 47 tools covering clips, subtitles, transforms, crops, keyframes, speed, voice change and color adjustments.",
+    "input": "An existing JianYing draft or source clips",
+    "output": "An edited JianYing draft",
+    "needs": [
+      "python",
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code",
+      "cursor",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Windows. Tested only on JianYing Pro 4.3.1; encrypted drafts from version 6 and later can be read but not edited. README is in Chinese and English.",
+    "stars": 0,
+    "pushed": "2026-11-01",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "G-GGbond/jianying-edit-mcp",
+    "category": "editor",
+    "what": "Lets an agent assemble your clips into a multi-track Jianying project with subtitles, music and transitions, then export an MP4 without opening the editor window.",
+    "input": "An edit plan (JSON) that points to your local video and audio files",
+    "output": "An editable Jianying draft and an exported MP4",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "desktop-app"
+    ],
+    "works_with": [
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "README is in Chinese. Windows only. Needs Jianying Pro pinned to a specific version (11.6.0.14552) with auto-update turned off, plus the separate jy-draftc.exe release matching that version, downloaded from another repo. Setup edits MCP client config. The one-step voice-over tool needs a speech engine; the README does not list its setup.",
+    "stars": 0,
+    "pushed": "2026-11-25",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "Angelo236/jianying-draft-mcp",
+    "category": "editor",
+    "what": "Turns a JSON cut plan with real clip paths and time ranges into a validated Jianying draft with a main video track, overlay clips and editable subtitles.",
+    "input": "A JSON edit plan referencing your local video files",
+    "output": "A new editable Jianying draft folder, optionally installed into your Jianying drafts directory",
+    "needs": [
+      "python",
+      "desktop-app"
+    ],
+    "works_with": [
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "README is in Chinese. Version 0.1.1 covers video tracks, overlays and subtitles only; it does not pick shots, transcribe, add music or export from Jianying. Python 3.11 to 3.13 and MediaInfo are needed. Windows compatibility is listed as unverified. Installs from GitHub, not PyPI.",
+    "stars": 0,
+    "pushed": "2026-09-21",
+    "license": "Apache-2.0",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "DeathKnight88/jianying-bridge",
+    "category": "editor",
+    "what": "Builds a new editable Jianying Pro draft on your Mac from one JSON manifest of video clips, background music, subtitles and transitions.",
+    "input": "A JSON edit manifest that points to your local video and audio files",
+    "output": "A new draft in the Jianying Pro project library",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "desktop-app",
+      "mac"
+    ],
+    "works_with": [
+      "codex",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "README is mostly in Chinese. Verified only on macOS with Jianying Pro 11.4.x. Needs uv. It only creates new drafts and cannot edit existing Jianying projects. Jianying must be closed when publishing, and preview and export still happen in Jianying.",
+    "stars": 0,
+    "pushed": "2026-09-16",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "xuboboo/dsh-opencut",
+    "category": "editor",
+    "what": "Lets an agent remove filler words and long pauses from talking-head footage using a local transcript, add subtitles and titles, and write the result as a Jianying Pro draft or an MP4.",
+    "input": "Local video files and a plain-language request",
+    "output": "An editable Jianying draft and a rendered MP4 with burned-in subtitles",
+    "needs": [
+      "ffmpeg",
+      "node",
+      "python",
+      "desktop-app"
+    ],
+    "works_with": [
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "README is in Chinese, with an English version. Windows only; it was built for the DSH agent app and exposes a stdio MCP server. The local speech models are not in the repo and must be set up from docs/local-asr-setup.md. GitHub shows no detected license, while the LICENSE file says MIT. Status is beta.",
+    "stars": 0,
+    "pushed": "2026-11-28",
+    "license": "See repo",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "yuchen0x1/AutoCut-AI",
+    "category": "engine",
+    "what": "Analyzes your local clips for scene changes, silence and speech, plans an edit, renders an MP4 with FFmpeg, and can write a separate Jianying draft, all driven through an MCP server and a Codex skill.",
+    "input": "Local video, audio and image files plus a plain-language edit request",
+    "output": "A rendered MP4 and, optionally, a new plaintext Jianying draft",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "desktop-app"
+    ],
+    "works_with": [
+      "codex",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Windows 10 or 11 only. FFmpeg is not bundled and speech recognition needs a faster-whisper model you download yourself. The Jianying drafts it writes are not confirmed to open in Jianying, per the README. An optional OpenAI-compatible planner needs your own key. A portable Windows build and a source install are both described.",
+    "stars": 0,
+    "pushed": "2026-12-05",
+    "license": "Apache-2.0",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "yufeiyufei888/vlogforge-ai-video-skill",
+    "category": "engine",
+    "what": "Reviews raw travel and food vlog footage clip by clip, plans the story, and produces either an editable Jianying draft or a versioned MP4 after a human approval step.",
+    "input": "A folder of raw travel or food footage",
+    "output": "A storyboard for review, then an editable Jianying draft or a rendered MP4",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "desktop-app"
+    ],
+    "works_with": [
+      "codex"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Windows 10 or 11 only. The setup script downloads two pinned upstream projects and a pinned FFmpeg build; one of those upstream projects has no root license file. Editable Jianying drafts also need the separate jianying-MCP repo. Speech recognition models are optional. Final export in Jianying is manual.",
+    "stars": 0,
+    "pushed": "2026-10-03",
+    "license": "Apache-2.0",
+    "checked": "2026-12-16"
   }
 ]
