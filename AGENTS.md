@@ -14,6 +14,7 @@ Build the most complete and most carefully noted list of open-source tools that 
 - `data/candidates.json`: the review queue. `status` is `todo`, `added` or `rejected` (with a `reason`).
 - `data/queries.txt`: GitHub searches used to find candidates.
 - `scripts/lib.mjs`: categories, allowed values and validation rules. Read it.
+- `scripts/scan-lists.mjs` and `data/sources.txt`: read other public lists and add repos we have not reviewed to `data/candidates.json`. `scripts/weekly-issue.mjs` writes the weekly review issue. All three run in `.github/workflows/discover.yml` every Monday; they never add anything to `data/repos.json`.
 - `scripts/build-readme.mjs`: validates `repos.json` and rebuilds README.md, `lists/` and `docs/repos.json`. It fails if any page grows past 400 KB.
 - `scripts/search.mjs`: adds new candidates from GitHub search.
 - `scripts/refresh-stats.mjs`: refreshes stars, dates and licenses.

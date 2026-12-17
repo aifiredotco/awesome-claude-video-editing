@@ -1,0 +1,11 @@
+# Other public lists to scan for repos we have not reviewed yet. One owner/name per line.
+# The weekly workflow reads each README, keeps links whose name or description is about
+# editing video, and adds them to data/candidates.json for review.
+zhuyansen/awesome-claude-video-skills
+AaronAust1n/awesome-video-skills
+Supersynergy/awesome-ai-video-editing
+ABO3SKRALMASAOODI/awesome-ai-video-editing
+chaojieY26/awesome-ai-video-editing
+11010tianyi/awesome-ai-video-editing
+ella-wang-opus/awesome-video-skills
+ishandutta2007/Awesome-Video-Editing-Agent-Media-Tools

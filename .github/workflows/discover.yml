@@ -1,0 +1,63 @@
+name: Find new repos
+
+# Every Monday, after the stats refresh: search GitHub with data/queries.txt,
+# scan the other lists in data/sources.txt, add anything new to
+# data/candidates.json, and open an issue listing what needs review.
+# Nothing is added to the list itself; every repo is still reviewed first.
+
+on:
+  schedule:
+    - cron: '0 5 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: find-new-repos
+  cancel-in-progress: false
+
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Search GitHub
+        run: node scripts/search.mjs --report "$RUNNER_TEMP/search.json"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Scan other lists
+        run: node scripts/scan-lists.mjs --report "$RUNNER_TEMP/lists.json"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - run: npm test
+      - run: npm run build
+      - name: Commit the new candidates
+        id: commit
+        run: |
+          git config user.name "AI Fire"
+          git config user.email "noreply@aifire.co"
+          git add data/candidates.json README.md lists docs/repos.json
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            n=$(node -e 'const f=require("fs");let n=0;for(const p of process.argv.slice(1))if(f.existsSync(p))n+=JSON.parse(f.readFileSync(p)).length;console.log(n)' "$RUNNER_TEMP/search.json" "$RUNNER_TEMP/lists.json")
+            git commit -m "Weekly search: $n new candidates to review"
+            git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Open the review issue
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          node scripts/weekly-issue.mjs "$RUNNER_TEMP/search.json" "$RUNNER_TEMP/lists.json" > "$RUNNER_TEMP/body.md"
+          if [ -s "$RUNNER_TEMP/body.md" ]; then
+            gh label create review-queue --color 4c6ef5 --description "Repos waiting for review" 2>/dev/null || true
+            gh issue create --title "Repos to review: week of $(date -u +%Y-%m-%d)" --label review-queue --body-file "$RUNNER_TEMP/body.md"
+          fi

@@ -15,6 +15,10 @@ How we keep this list growing with an AI agent on a spare machine.
 
 3. Optional but faster: create a GitHub token with no scopes (public data only) and set it as `GITHUB_TOKEN` in the shell. Without it, GitHub search is limited to about 10 requests a minute.
 
+## Where new repos come from
+
+Every Monday the "Find new repos" GitHub Action searches GitHub with `data/queries.txt`, scans the other lists in `data/sources.txt`, adds anything not yet reviewed to `data/candidates.json` as `todo`, and opens an issue labelled `review-queue` with the list. It does not add anything to the list itself. Run the agent below to review the queue, then close the issue. You can also start the Action by hand from the Actions tab.
+
 ## Start a run
 
 Open Claude Code in the repo folder and paste:
