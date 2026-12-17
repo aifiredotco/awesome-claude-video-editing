@@ -12527,7 +12527,7 @@
     ],
     "non_coder": true,
     "tested": false,
-    "note": "README is in Traditional Chinese. Written first for Antigravity, with Claude Code and Codex also named. Setup is a pasted prompt or one clone-and-run command, and needs Node 22.13 or newer. The whole bundle is GPL-3.0; the rules folder is MIT. The agent can read and write only the workspace folder you set.",
+    "note": "README is in Traditional Chinese. Written first for Antigravity, with Claude Code and Codex also named. Setup is a pasted prompt or one clone-and-run command, and needs Node 22.13 or newer. The whole bundle is GPL-3.0; the rules folder is MIT. The agent can read and write only the workspace folder you set. Upstream Editkin has since stopped publishing source; this bundle keeps a copy of its last GPL-3.0 release.",
     "stars": 2,
     "pushed": "2026-11-07",
     "license": "GPL-3.0",
@@ -13484,6 +13484,186 @@
     "note": "Windows 10 or 11 only, run from Claude Code for Windows, not WSL; a separate Mac repo exists. The install command pipes a PowerShell script from the repo and downloads about 800 MB, including a Whisper model of about 480 MB. Moment picking is done by the Claude Code session, or by a local Ollama model, whose picks the README says are rougher. Chrome and Edge cookies cannot be read for age-restricted streams, so use Firefox. Built for GTA 6 streams.",
     "stars": 56,
     "pushed": "2026-11-19",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "VideoFrameExpedition/video-frame-expedition-claude-plugin",
+    "category": "editor",
+    "what": "Connects Claude Code to a local video-analysis app and DaVinci Resolve so it can pick shots, build a new timeline, reframe clips and add markers.",
+    "input": "Footage already analysed by the Video Frame Expedition app, plus a request in plain words",
+    "output": "A new DaVinci Resolve timeline, reframed versions and markers",
+    "needs": [
+      "python",
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Needs the separate Video Frame Expedition for DaVinci Resolve app (Windows 11 or Apple Silicon Mac) running with a local vision model through LM Studio. Editing needs DaVinci Resolve Studio 21.1 or later (paid edition). The README is in English and French.",
+    "stars": 0,
+    "pushed": "2026-10-07",
+    "license": "Apache-2.0",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "chandler767/mcp-video-editor",
+    "category": "engine",
+    "what": "Gives an MCP client FFmpeg tools to trim, join, resize, color grade, add text and transitions, adjust audio and assemble selected takes of existing videos.",
+    "input": "Video files on disk",
+    "output": "Edited video files",
+    "needs": [
+      "ffmpeg"
+    ],
+    "works_with": [
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Built from source with Go 1.23 or later. The video-analysis tools need an OpenAI API key (paid). The README says MIT but the repo has no license file. README says the original source files are never modified.",
+    "stars": 5,
+    "pushed": "2026-02-14",
+    "license": "See repo",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "kerwilgil/davinci-resolve-mcp",
+    "category": "editor",
+    "what": "Lets an agent control DaVinci Resolve through an MCP server with tools for media, timelines, playhead, and render jobs.",
+    "input": "A request to an MCP client and an open DaVinci Resolve project",
+    "output": "Changes to the Resolve project and rendered files",
+    "needs": [
+      "python",
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Marked release candidate 1.0.0. The README says checks inside the Resolve application and the Free versus Studio feature list are still pending. Setup means installing a Python package, copying a bridge script into Resolve and setting a shared token.",
+    "stars": 1,
+    "pushed": "2026-11-18",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "sun-guannan/VectCutAPI",
+    "category": "editor",
+    "what": "Lets an agent build CapCut or Jianying drafts through an HTTP API, an MCP server and a skill, adding clips, subtitles, effects, keyframes and audio.",
+    "input": "Video, audio, image and SRT files or URLs, plus agent instructions",
+    "output": "CapCut or Jianying draft projects to open and refine in the desktop editor",
+    "needs": [
+      "python",
+      "ffmpeg",
+      "desktop-app"
+    ],
+    "works_with": [
+      "claude-code",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Setup means cloning the repo and copying a config file. The README also promotes a hosted VectCut cloud service with its own preview and rendering. Some documentation links are in Chinese.",
+    "stars": 2433,
+    "pushed": "2026-12-10",
+    "license": "Apache-2.0",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "maxazure/video-editing-skill",
+    "category": "engine",
+    "what": "Takes raw talking-head, tutorial or interview footage through transcription, filler and dead-air cuts, captions, B-roll planning, audio mixing, rendering and quality checks for short-form platforms.",
+    "input": "Raw voice-over or talking-head video or audio, optional transcript, B-roll and camera footage",
+    "output": "Rendered short videos with captions, platform exports, cover and post copy",
+    "needs": [
+      "ffmpeg",
+      "python"
+    ],
+    "works_with": [
+      "claude-code",
+      "codex",
+      "any-agent"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "README is in Chinese and tuned for Xiaohongshu, Douyin and WeChat Channels. Transcription needs a local Whisper package (mlx-whisper on Apple Silicon, faster-whisper otherwise). Optional steps use more Python packages. No license file in the repo. The README is very long.",
+    "stars": 226,
+    "pushed": "2026-10-18",
+    "license": "See repo",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "xixihhhh/hotclip",
+    "category": "shorts",
+    "what": "Finds highlight moments in long videos, livestream replays and podcasts and cuts them into vertical captioned clips through an MCP server that an agent can call.",
+    "input": "Long video, livestream replay, podcast, or a public video or podcast URL",
+    "output": "Vertical 9:16 clips with word-level captions, covers, post copy, and optional Jianying/CapCut drafts or EDL",
+    "needs": [
+      "node",
+      "ffmpeg"
+    ],
+    "works_with": [
+      "claude-code",
+      "cursor",
+      "mcp"
+    ],
+    "non_coder": true,
+    "tested": false,
+    "note": "License is AGPL-3.0. The main product is an Electron desktop app; the MCP server runs with npx -y hotclip-mcp. Highlight detection calls an LLM on transcript text only; a local Ollama model or a bring-your-own API key is used. Windows and macOS desktop builds are unsigned. Local speech models are downloaded on first use.",
+    "stars": 586,
+    "pushed": "2026-12-07",
+    "license": "AGPL-3.0",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "kajisho5/video-production-agent",
+    "category": "engine",
+    "what": "Plans, approves, renders and records a video edit of existing footage, covering silence trimming, loudness normalization, subtitles, color and delivery presets, with the chat model making each decision.",
+    "input": "Video or audio files plus a plain-language request",
+    "output": "Edited video, a reviewable plan, reports and provenance records, optional OTIO, FCPXML or EDL timelines",
+    "needs": [
+      "ffmpeg",
+      "python",
+      "node"
+    ],
+    "works_with": [
+      "claude-code",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "Runs on top of the separate ffmpeg-skill, which must be installed (npx ffmpeg-skill) and pointed to with an environment variable; other skills for transcription, subtitles and audio are optional. README is mostly in Japanese. Some listed features are design only, such as the conference pipeline. It can also make text-only motion videos without source footage, but that is not its main use.",
+    "stars": 8,
+    "pushed": "2026-12-11",
+    "license": "MIT",
+    "checked": "2026-12-16"
+  },
+  {
+    "repo": "majedphotos/majed-davinci",
+    "category": "editor",
+    "what": "Builds an editable vertical timeline of talking video inside DaVinci Resolve Studio, with video, graphics and captions on separate tracks that a person can adjust by hand.",
+    "input": "Talking-head video, with the base video editing plugin majed-video installed",
+    "output": "A DaVinci Resolve timeline project with editable captions and titles",
+    "needs": [
+      "desktop-app",
+      "mac",
+      "python",
+      "node"
+    ],
+    "works_with": [
+      "claude-code",
+      "mcp"
+    ],
+    "non_coder": false,
+    "tested": false,
+    "note": "README is in Arabic. Requires the separate majed-video plugin and a paid DaVinci Resolve Studio 21.1 or later bought from Blackmagic; the Mac App Store version and the free version do not allow scripting. macOS only for now.",
+    "stars": 7,
+    "pushed": "2026-10-14",
     "license": "MIT",
     "checked": "2026-12-16"
   }

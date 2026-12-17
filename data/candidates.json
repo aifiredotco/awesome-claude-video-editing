@@ -7490,67 +7490,78 @@
   },
   {
     "repo": "lilrepaer-glitch/Vedit",
-    "status": "todo",
-    "source": "Found while reviewing another candidate, 2026-12-16"
+    "status": "rejected",
+    "source": "Found while reviewing another candidate, 2026-12-16",
+    "reason": "Repository not found on GitHub (404)."
   },
   {
     "repo": "filmcademy/davinci-resolve-mcp",
-    "status": "todo",
-    "source": "Found while reviewing another candidate, 2026-12-16"
+    "status": "rejected",
+    "source": "Found while reviewing another candidate, 2026-12-16",
+    "reason": "already listed (renamed to flowsai/davinci-resolve-mcp)"
   },
   {
     "repo": "kerwilgil/davinci-resolve-mcp",
-    "status": "todo",
+    "status": "added",
     "source": "Found while reviewing another candidate, 2026-12-16"
   },
   {
     "repo": "chandler767/mcp-video-editor",
-    "status": "todo",
+    "status": "added",
     "source": "Found while reviewing another candidate, 2026-12-16"
   },
   {
     "repo": "VideoFrameExpedition/video-frame-expedition-claude-plugin",
-    "status": "todo",
+    "status": "added",
     "source": "Found while reviewing another candidate, 2026-12-16"
   },
   {
     "repo": "sun-guannan/VectCutAPI",
-    "status": "todo",
+    "status": "added",
     "source": "Found while reviewing another candidate, 2026-12-16"
   },
   {
     "repo": "GuanYixuan/pyJianYingDraft",
-    "status": "todo",
-    "source": "Found while reviewing another candidate, 2026-12-16"
+    "status": "rejected",
+    "source": "Found while reviewing another candidate, 2026-12-16",
+    "reason": "no agent angle"
   },
   {
     "repo": "maxazure/video-editing-skill",
-    "status": "todo",
+    "status": "added",
     "source": "Found while reviewing another candidate, 2026-12-16"
   },
   {
     "repo": "Hao0321/Editkin",
-    "status": "todo",
-    "source": "Found while reviewing another candidate, 2026-12-16"
+    "status": "rejected",
+    "source": "Found while reviewing another candidate, 2026-12-16",
+    "reason": "source frozen at 0.15.0 and later versions are closed-source; core is a closed-source binary"
   },
   {
     "repo": "Hao0321/video-autopilot-kit",
-    "status": "todo",
-    "source": "Found while reviewing another candidate, 2026-12-16"
+    "status": "rejected",
+    "source": "Found while reviewing another candidate, 2026-12-16",
+    "reason": "retired, no working code left"
   },
   {
     "repo": "xixihhhh/hotclip",
-    "status": "todo",
+    "status": "added",
     "source": "Found while reviewing another candidate, 2026-12-16"
   },
   {
     "repo": "kajisho5/video-production-agent",
-    "status": "todo",
+    "status": "added",
     "source": "Found while reviewing another candidate, 2026-12-16"
   },
   {
     "repo": "majedphotos/majed-davinci",
-    "status": "todo",
+    "status": "added",
     "source": "Found while reviewing another candidate, 2026-12-16"
+  },
+  {
+    "repo": "majedphotos/majed-plugins",
+    "status": "rejected",
+    "source": "Found while reviewing another candidate, 2026-12-16",
+    "reason": "Plugin marketplace whose video skills come from majedphotos/video-ad-editor, which is already listed."
   }
 ]
